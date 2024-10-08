@@ -173,7 +173,7 @@ function SectionThree() {
 
     return (
         <Box sx = {{display: 'flex', flexDirection: 'column'}}>
-            <Typography align = 'center'
+            {/* <Typography align = 'center'
         fontSize="40px"
         fontWeight="700"
         color="rgb(8,51,57)"
@@ -193,9 +193,9 @@ function SectionThree() {
         disableButtonsControls = {true}
         autoPlayInterval = '1000'
       />
-      </Box>
+      </Box> */}
       <Typography align = 'center'
-        fontSize="40px"
+        fontSize="60px"
         fontWeight="700"
         color="rgb(8,51,57)"
         sx={{ lineHeight: "50px", paddingBottom: "50px", paddingTop: "50px" }}

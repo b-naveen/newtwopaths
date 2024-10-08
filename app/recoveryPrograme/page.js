@@ -9,6 +9,7 @@ import SectionFive from '../components/recoverypage/sectionFive'
 import dynamic from 'next/dynamic'
  
 const SectionSix = dynamic(() => import('../components/recoverypage/sectionSix'), { ssr: false })
+const SectionSeven = dynamic(() => import('../components/recoverypage/sectionSeven'), { ssr: false })
 
 function RecoveryProgram() {
     return (
@@ -19,7 +20,8 @@ function RecoveryProgram() {
         <SectionFour/>
         <SectionThree/>
         <SectionFive/>
-        <SectionSix/>
+        {/* <SectionSix/> */}
+        <SectionSeven/>
         </Box>
     )
 }

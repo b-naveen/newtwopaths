@@ -220,7 +220,7 @@ function SectionSix() {
         Listen To Our Patients
             </Typography>
             <Typography fontSize="60px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '20px'}}>
-            Program Testimonials
+            Channel Testimonials
             </Typography>
       <AliceCarousel
         mouseTracking
@@ -233,7 +233,7 @@ function SectionSix() {
         disableButtonsControls = {true}
         autoPlayInterval = '800'
       />
-      <Button
+      {/* <Button
               variant="outlined"
               sx={{
                 borderRadius: "50px",
@@ -258,7 +258,7 @@ function SectionSix() {
               }}
             >
               Schedule a Free Call
-            </Button>
+            </Button> */}
     </Box>
   );
 }

@@ -5,21 +5,22 @@ import { Box } from '@mui/material'
 // import SectionThree from '../components/successStories/sectionThree'
 // import SectionFour from '../components/recoverypage/sectionFour'
 // import SectionFive from '../components/recoverypage/sectionFive'
-// // import SectionSix from '../components/recoverypage/sectionSix'
+// import SectionSix from '../components/recoverypage/sectionSix'
 import dynamic from 'next/dynamic'
  
 const SectionThree = dynamic(() => import('../components/successStories/sectionThree'), { ssr: false })
+const SectionSix = dynamic(() => import('../components/recoverypage/sectionSix'), { ssr: false })
 
 function SuccessStories() {
     return (
         <Box>
         <SectionOne/>
         <SectionTwo/>
-        
+        <SectionSix/>
+
         {/* <SectionFour/> */}
         <SectionThree/>
-        {/* <SectionFive/>
-        <SectionSix/> */}
+        {/* <SectionFive/> */}
         </Box>
     )
 }
