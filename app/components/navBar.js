@@ -226,7 +226,8 @@ if(scroll === true){
                 >
                   Blog Posts
                 </Button>    
-                </Link>            
+                </Link>         
+                <Link href="/contactUs">      
                 <Button
                   variant="outlined"
                   sx={{
@@ -249,6 +250,7 @@ if(scroll === true){
                 >
                   Get in Touch
                 </Button>
+                </Link>
               </Grid2>
             </Grid2>
           </Toolbar>
