@@ -13,6 +13,12 @@
     "typegen": "sanity schema extract && sanity typegen generate"
   },
   "dependencies": {
+    "@emotion/cache": "^11.13.1",
+    "@emotion/react": "^11.13.3",
+    "@emotion/styled": "^11.13.0",
+    "@mui/icons-material": "^6.1.1",
+    "@mui/material": "^6.1.1",
+    "@mui/material-nextjs": "^6.1.1",
     "@sanity/assist": "^3.0.6",
     "@sanity/icons": "^3.3.1",
     "@sanity/image-url": "^1.0.2",
@@ -35,7 +41,10 @@
     "server-only": "^0.0.1",
     "styled-components": "^6.1.12",
     "tailwindcss": "^3.4.10",
-    "typescript": "5.5.4"
+    "typescript": "5.5.4",
+    "framer-motion": "^11.5.6",
+    "react-alice-carousel": "^2.9.1",
+    "react-countup": "^6.5.3"
   },
   "devDependencies": {
     "eslint": "^8.57.0",

@@ -1,0 +1,38 @@
+import Image from "next/image";
+import localFont from "next/font/local";
+import { Box, Button, Grid2, Paper, Typography } from "@mui/material";
+// import recover1 from "/public/images/recover1.png";
+// import recover2 from "/public/images/recover2.png";
+// import recover3 from "/public/images/recover3.png";
+
+// import styles from '../navBar.module.css'
+// import {client} from '@/sanity/lib/client'
+// import groq from 'next-sanity'
+
+// const query = groq`*[]`
+
+const SectionOne = async () => {
+  return (
+    <Box sx={{ display: "flex", justifyContent: "center" }}>
+      <Paper
+        sx={{
+          height: "65vh",
+          width: "97vw",
+          borderRadius: "30px",
+          background: "#e6ffe6",
+          marginTop: "-7vh",
+          display: 'flex',
+          justifyContent:'center',
+          alignItems: 'center'
+        }}
+      >
+        <Typography fontSize={81} fontWeight={700} color="rgb(8,51,57)">
+        Blog Posts
+      </Typography>
+       
+      </Paper>
+    </Box>
+  );
+}
+
+export default SectionOne;

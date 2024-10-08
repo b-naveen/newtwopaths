@@ -1,0 +1,255 @@
+"use client";
+import { Box, IconButton, Paper, Typography } from "@mui/material";
+import React, { useState } from "react";
+import testi1 from "/public/images/testi1.jpg";
+import testi2 from "/public/images/testi2.jpg";
+import testi3 from "/public/images/testi3.jpg";
+import testi4 from "/public/images/testi4.jpg";
+import testi5 from "/public/images/testi5.jpg";
+import testi6 from "/public/images/testi6.jpg";
+import Image from "next/image";
+import PlayArrowIcon from "@mui/icons-material/PlayArrow";
+
+const video1 = "https://www.youtube.com/embed/8zuDYiZuwA4";
+const video2 = "https://www.youtube.com/embed/UKiIClxasvc";
+const video3 = "https://www.youtube.com/embed/9HneQvoPMxQ"
+const video4 = "https://www.youtube.com/embed/Ub2NlP6f_nE"
+const video5 = "https://www.youtube.com/embed/RyVf18ssHAU"
+const video6 = "https://www.youtube.com/embed/8zuDYiZuwA4"
+
+function SectionTwo() {
+  const [video, setVideo] = useState(
+    "https://www.youtube.com/embed/8zuDYiZuwA4"
+  );
+
+  const changeVideo = (videosrc) => {
+    setVideo(videosrc);
+    console.log(videosrc);
+  };
+  return (
+    <Box
+      sx={{
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        flexDirection: "column",
+        height: "120vh",
+      }}
+    >
+      <Typography
+        fontSize="18px"
+        align="center"
+        color="rgb(87,87,87)"
+        sx={{ width: "80vw", marginTop: "0px" }}
+      >
+        Usually, people come to us for help with conditions that have become
+        progressively worse after other solutions have failed them. Many of them
+        have spent thousands of dollars trying to heal. Naturopaths, gut healing
+        products, expensive supplements, intrusive and unenjoyable diets, or
+        hair testing analysis all failed to help them. They come to us cynical,
+        frustrated, and merely weary at their pain. All they want is to have
+        their life back.
+      </Typography>
+      <Typography
+        fontSize="40px"
+        fontWeight="700"
+        color="rgb(8,51,57)"
+        sx={{ lineHeight: "50px", paddingBottom: "10px", paddingTop: "50px" }}
+      >
+        Client Success Stories
+      </Typography>
+      <Typography fontSize="20px" fontWeight="400" color="rgb(87,87,87)" sx = {{marginBottom:'50px'}}>
+        Find out how Humanli has helped countless individuals regain control of
+        their life.{" "}
+      </Typography>
+      <Box sx={{ display: "flex" }}>
+        <Paper elevation = {9} sx={{ borderRadius: "30px", overflow: "hidden" }}>
+          <iframe
+            src={video}
+            allowFullscreen
+            width="700px"
+            height="410px"
+            allow="autoplay"
+          />
+        </Paper>
+        <Box
+          sx={{
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            justifyContent: "center",
+            paddingLeft: "50px",
+          }}
+        >
+          {/* <Typography>
+          Playlist
+        </Typography> */}
+          <Box sx={{ display: "flex" }}>
+            <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi1.src} height={200} width={200} />
+              <IconButton
+                onClick={() => changeVideo(video1)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+            <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi2.src} height={200} width={200} />
+              <IconButton
+                onClick={() => changeVideo(video2)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+          </Box>
+          <Box sx={{ display: "flex" }}>
+            <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi3.src} height={200} width={200} />
+              <IconButton
+                onClick={() => changeVideo(video3)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+            <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi4.src} height={200} width={200} />
+              <IconButton
+                onClick={() => changeVideo(video4)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+          </Box>
+          <Box sx={{ display: "flex" }}>
+            <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi5.src} height={200} width={200} />
+              <IconButton
+                onClick={() => changeVideo(video5)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+            <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi6.src} height={200} width={200} />
+              <IconButton
+                onClick={() => changeVideo(video6)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+          </Box>
+        </Box>
+      </Box>
+    </Box>
+  );
+}
+
+export default SectionTwo;

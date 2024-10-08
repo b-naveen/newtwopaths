@@ -1,3 +1,80 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+@font-face {
+  font-family: FuturaPT;
+  src: url("./fonts/FuturaPT-Bold.woff2");
+  format: ("woff2");
+  font-display: swap;
+  font-weight: 800;
+}
+@font-face {
+  font-family: FuturaPT;
+  src: url('./fonts/FuturaPT-Light.woff2');
+  font-weight: normal;
+}
+@font-face {
+  font-family: FuturaPT;
+  src: url('./fonts/FuturaPT-Medium.woff2');
+  font-weight: 400;
+}
+@font-face {
+  font-family: FuturaPT;
+  src: url('./fonts/FuturaPT-Heavy.woff2');
+  font-weight: 700;
+}
+@font-face {
+  font-family: FuturaPT;
+  src: url('./fonts/FuturaPT-ExtraBold.woff2');
+  font-weight: 900;
+}
+@font-face {
+  font-family: FuturaPT;
+  src: url('./fonts/FuturaPT-Demi.woff2');
+  font-weight: 500;
+}
+@font-face {
+  font-family: FuturaPT;
+  src: url('./fonts/FuturaPT-Book.woff2');
+  font-weight: 300;
+}
+h3, h4, h5, h6 {
+  font-size:2em;
+  margin:0;
+  padding:0;
+  font-family:Kaffeesatz;
+  font-weight:normal;
+}
+h6 { font-weight:200; }
+h5 { font-weight:300; }
+h4 { font-weight:normal; }
+h3 { font-weight:bold; }
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* img {
+  filter: drop-shadow(8.0px 16.0px 16.0px hsl(0deg 0% 0% / 0.25));
+} */
+

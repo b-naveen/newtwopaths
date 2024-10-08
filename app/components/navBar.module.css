@@ -1,0 +1,41 @@
+
+
+.button {
+    border-radius: 30px;
+    color: black;
+    text-transform: none;
+}
+
+.img {
+    filter: drop-shadow(12.0px 26.0px 26.0px hsl(0deg 0% 0% / 0.5));
+    margin-left: 220px;
+    margin-top: 50px;
+    z-index: 1000;
+    position: 'relative'
+  }
+
+.img2 {
+    margin-top: -600px;
+    margin-left: 250px
+}
+.img3 {
+    margin-top: -210px;
+    margin-left: 200px
+}
+
+.imgAbout {
+    filter: drop-shadow(8.0px 16.0px 16.0px hsl(0deg 0% 0% / 0.25));
+    margin-left: 80px;
+    z-index: 1000;
+    position: relative;
+    
+  }
+  .img2About {
+    margin-top: -650px;
+    margin-left: 70px;
+    transform: rotate(10deg);
+}
+.img3About {
+    margin-top: -350px;
+    margin-left: -190px
+}
