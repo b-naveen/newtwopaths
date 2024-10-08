@@ -70,7 +70,7 @@ export default async function PostPage({ params }: Props) {
           {post.title}
         </Typography>
         <Typography fontSize={18} fontWeight={700} sx = {{marginTop: '50px', marginBottom: '10px'}}>
-          {post.author.name}, <DateComponent dateString={post.date} />
+          {post.author!.name}, <DateComponent dateString={post.date} />
         </Typography>
         <div className="mb-8 sm:mx-0 md:mb-16">
           <CoverImage image={post.coverImage} priority />

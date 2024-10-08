@@ -74,7 +74,7 @@ export default async function MoreStories(params: {
                   fontWeight={300}
                   sx={{ marginTop: "30px", alignItems: 'flex-end' }}
                 >
-                  {author.name} ,{date}
+                  {author!.name} ,{date}
                 </Typography>
               </Box>
             </Paper>
