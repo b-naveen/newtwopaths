@@ -15,6 +15,7 @@ import * as demo from "@/sanity/lib/demo";
 import { sanityFetch } from "@/sanity/lib/fetch";
 import { postQuery, settingsQuery } from "@/sanity/lib/queries";
 import { resolveOpenGraphImage } from "@/sanity/lib/utils";
+import { Typography } from "@mui/material";
 
 type Props = {
   params: { slug: string };
@@ -63,38 +64,21 @@ export default async function PostPage({ params }: Props) {
   return (
     <div className="container mx-auto px-5">
 
-      <h2 className="mb-16 mt-10 text-2xl font-bold leading-tight tracking-tight md:text-4xl md:tracking-tighter">
-        <Link href="/" className="hover:underline">
-          {settings?.title || demo.title}
-        </Link>
-      </h2>
-      <article>
-        <h1 className="text-balance mb-12 text-6xl font-bold leading-tight tracking-tighter md:text-7xl md:leading-none lg:text-8xl">
+      
+      <article >
+        <Typography fontSize={81} fontWeight={700} align = 'center' sx = {{marginTop: '100px', color : 'rgb(8,51,57)', lineHeight: '70px'}}>
           {post.title}
-        </h1>
-        <div className="hidden md:mb-12 md:block">
-          {post.author && (
-            <Avatar name={post.author.name} picture={post.author.picture} />
-          )}
-        </div>
+        </Typography>
+        <Typography fontSize={18} fontWeight={700} sx = {{marginTop: '50px', marginBottom: '10px'}}>
+          {post.author.name}, <DateComponent dateString={post.date} />
+        </Typography>
         <div className="mb-8 sm:mx-0 md:mb-16">
           <CoverImage image={post.coverImage} priority />
         </div>
-        <div className="mx-auto max-w-2xl">
-          <div className="mb-6 block md:hidden">
-            {post.author && (
-              <Avatar name={post.author.name} picture={post.author.picture} />
-            )}
-          </div>
-          <div className="mb-6 text-lg">
-            <div className="mb-4 text-lg">
-              <DateComponent dateString={post.date} />
-            </div>
-          </div>
-        </div>
+       
         {post.content?.length && (
           <PortableText
-            className="mx-auto max-w-2xl"
+            className="text-xl mx-auto max-w-4xl"
             value={post.content as PortableTextBlock[]}
           />
         )}
@@ -105,7 +89,7 @@ export default async function PostPage({ params }: Props) {
           Recent Stories
         </h2>
         <Suspense>
-          <MoreStories skip={post._id} limit={2} />
+          <MoreStories skip={post._id} limit={3} />
         </Suspense>
       </aside>
     </div>

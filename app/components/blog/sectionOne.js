@@ -17,7 +17,7 @@ const SectionOne = async () => {
       <Paper
         sx={{
           height: "65vh",
-          width: "97vw",
+          width: "96vw",
           borderRadius: "30px",
           background: "#e6ffe6",
           marginTop: "-7vh",
