@@ -154,7 +154,7 @@ export default function Contact() {
             </div>
 
             <button
-            style = {{color: 'black', background: 'green', borderRadius: '30px', marginTop: '20px', height:'50px'}}
+            style = {{color: 'white', background: 'green', borderRadius: '30px', marginTop: '20px', height:'50px'}}
               type="submit"
               className="w-full py-4 font-semibold text-white transition-colors bg-gray-900 rounded-md hover:bg-gray-800 focus:outline-none focus:ring-offset-2 focus:ring focus:ring-gray-200 px-7 dark:bg-white dark:text-black "
             >

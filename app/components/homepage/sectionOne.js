@@ -42,7 +42,7 @@ export default function SectionOne() {
             </Typography>
             <Typography fontSize="20px" fontWeight="400">
               Get personalised practitioner-led treatment to optimise your
-              health and address chronic conditions, all online.
+              health and address chronic conditions, all remotely.
             </Typography>
             <Button
               variant="outlined"

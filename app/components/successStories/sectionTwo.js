@@ -54,14 +54,14 @@ function SectionTwo() {
         fontSize="40px"
         fontWeight="700"
         color="rgb(8,51,57)"
-        sx={{ lineHeight: "50px", paddingBottom: "10px", paddingTop: "50px" }}
+        sx={{ lineHeight: "50px", paddingBottom: "50px", paddingTop: "50px" }}
       >
         Client Success Stories
       </Typography>
-      <Typography fontSize="20px" fontWeight="400" color="rgb(87,87,87)" sx = {{marginBottom:'50px'}}>
+      {/* <Typography fontSize="20px" fontWeight="400" color="rgb(87,87,87)" sx = {{marginBottom:'50px'}}>
         Find out how Humanli has helped countless individuals regain control of
         their life.{" "}
-      </Typography>
+      </Typography> */}
       <Box sx={{ display: "flex" }}>
         <Paper elevation = {9} sx={{ borderRadius: "30px", overflow: "hidden" }}>
           <iframe
