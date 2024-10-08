@@ -179,7 +179,7 @@ function SectionThree() {
         color="rgb(8,51,57)"
         sx={{ lineHeight: "50px", paddingBottom: "50px", paddingTop: "50px" }}
       >
-       Programe Testimonials
+       Program Testimonials
       </Typography>
             <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}>
             <AliceCarousel

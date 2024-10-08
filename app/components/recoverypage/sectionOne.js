@@ -39,7 +39,7 @@ export default function SectionOne() {
           >
             <Box>
             <Typography fontSize="40px" fontWeight="300" color="rgb(8,51,57)">
-              Recovery Programe
+              Recovery Program
             </Typography>
             <Typography fontSize="40px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '20px'}}>
             Are You Ready To Lead A More Vibrant Life?

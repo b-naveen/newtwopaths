@@ -18,7 +18,7 @@ function SectionThree() {
       }}
     >
       <Typography fontSize={60} fontWeight={700} color="rgb(8,51,57)">
-        TwoPaths Recovery Programe
+        TwoPaths Recovery Program
       </Typography>
       {/* <Typography
         fontSize={18}
@@ -55,7 +55,7 @@ function SectionThree() {
           },
         }}
       >
-        Join the Recovery Programe
+        Join the Recovery Program
       </Button>
       <Paper
         sx={{

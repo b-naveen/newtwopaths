@@ -15,7 +15,7 @@ function Footer() {
                         Home
                     </Typography>
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Recovery Programe
+                        Recovery Program
                     </Typography>
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Success Stories
@@ -50,7 +50,7 @@ function Footer() {
                         Home
                     </Typography>
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Recovery Programe
+                        Recovery Program
                     </Typography>
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Success Stories

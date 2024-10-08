@@ -44,7 +44,7 @@ export default function SectionOne() {
             About Us
             </Typography>
             <Typography fontSize="20px" fontWeight="400">
-            Find out how Humanli has helped countless individuals regain control of their life.            </Typography>
+            Find out how TwoPaths has helped countless individuals regain control of their life.            </Typography>
             <Button
               variant="outlined"
               sx={{
