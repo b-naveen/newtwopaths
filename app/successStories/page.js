@@ -13,7 +13,10 @@ const SectionSix = dynamic(() => import('../components/recoverypage/sectionSix')
 
 function SuccessStories() {
     return (
+        
         <Box>
+            
+
         <SectionOne/>
         <SectionTwo/>
         <SectionSix/>

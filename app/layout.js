@@ -6,6 +6,7 @@ import { ThemeProvider } from '@mui/material/styles';
 import CssBaseline from "@mui/material/CssBaseline";
 import NavBar from './components/navBar'
 import Footer from "./components/sections/footer";
+import Head from 'next/head'
 
 export const metadata = {
   title: "Create Next App",
@@ -15,10 +16,12 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      
       <body
         // className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <AppRouterCacheProvider>
+        {/* <meta name="viewport" content="width=device-width, initial-scale=0.1"/> */}
         <ThemeProvider theme={theme}>
         <CssBaseline />
         <NavBar/>

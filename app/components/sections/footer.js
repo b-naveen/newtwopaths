@@ -2,62 +2,89 @@ import { Box, Button, Divider, Grid2, Typography } from '@mui/material'
 import Image from 'next/image'
 import React from 'react'
 import logo from '/public/logos/logo.svg'
+import Link from 'next/link'
 
 function Footer() {
     return (
-        <Box sx = {{height: '50vh', background: 'rgb(8,51,57)', padding: '50px'}}>
+        <Box>
+    <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block' } }}>
+    <Box sx = {{height: '50vh', background: 'rgb(8,51,57)', padding: '50px'}}>
             <Grid2 container sx = {{display: 'flex', alignItems: 'center'}}>
                 <Grid2 item size = {3}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Navigation
                     </Typography>
+                    <Link href="/">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Home
                     </Typography>
+                    </Link>
+                    <Link href="/recoveryPrograme">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Recovery Program
                     </Typography>
+                    </Link>
+                    <Link href="/successStories">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Success Stories
                     </Typography>
+                    </Link>
+                    <Link href="/blog">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Contact
+                        Blog Posts
                     </Typography>
+                    </Link>
                 </Grid2>
                 <Grid2 item size = {3}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Contact and Info
                     </Typography>
+                    <Link href="/contactUs">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Contact Us
                     </Typography>
+                    </Link>
+                    <Link href="/about">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Provacy Policy
+                        About
                     </Typography>
+                    </Link>
+                    <Link href="/blog">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Terms and Conditions
                     </Typography>
+                    </Link>
+                    <Link href="/newsletter">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Contact
+                        Latest News
                     </Typography>
+                    </Link>
                     
                 </Grid2>
                 <Grid2 item size = {3}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Follow Us
                     </Typography>
-                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Home
+                    <Link href="/newsletter">
+                                        <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Youtube
                     </Typography>
+                    </Link>
+                    <Link href="/newsletter">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Recovery Program
+                        Facebook
                     </Typography>
+                    </Link>
+                    <Link href="/newsletter">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Success Stories
+                        Twitter
                     </Typography>
+                    </Link>
+                    <Link href="/newsletter">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Contact
+                        Instagram
                     </Typography>
+                    </Link>
                     
                 </Grid2>
                 <Grid2 item size = {3} sx = {{justifyContent: 'center', display: 'flex'}}>
@@ -84,6 +111,223 @@ function Footer() {
                     </Typography>
                     </div>
                     
+        </Box>
+        </Box>
+
+
+        <Box sx={{ display: { xs: 'block', sm: 'none' } }}>
+        <Box sx = {{background: 'rgb(8,51,57)', padding: '10px', marginTop: '30px'}}>
+            <Grid2 container sx = {{display: 'flex', alignItems: 'center'}}>
+                <Grid2 item size = {4}>
+                    <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
+                        Navigation
+                    </Typography>
+                    <Link href="/">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Home
+                    </Typography>
+                    </Link>
+                    <Link href="/recoveryPrograme">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Recovery 
+                    </Typography>
+                    </Link>
+                    <Link href="/successStories">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Success Stories
+                    </Typography>
+                    </Link>
+                    <Link href="/blog">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Blog Posts
+                    </Typography>
+                    </Link>
+                </Grid2>
+                <Grid2 item size = {4} sx = {{paddingLeft: '10px'}}>
+                    <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
+                        Info
+                    </Typography>
+                    <Link href="/contactUs">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Contact Us
+                    </Typography>
+                    </Link>
+                    <Link href="/about">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        About
+                    </Typography>
+                    </Link>
+                    <Link href="/blog">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Terms
+                    </Typography>
+                    </Link>
+                    <Link href="/newsletter">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Latest News
+                    </Typography>
+                    </Link>
+                    
+                </Grid2>
+                <Grid2 item size = {4}>
+                    <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
+                        Follow Us
+                    </Typography>
+                    <Link href="/newsletter">
+                                        <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Youtube
+                    </Typography>
+                    </Link>
+                    <Link href="/newsletter">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Facebook
+                    </Typography>
+                    </Link>
+                    <Link href="/newsletter">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Twitter
+                    </Typography>
+                    </Link>
+                    <Link href="/newsletter">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Instagram
+                    </Typography>
+                    </Link>
+                    
+                </Grid2>
+                </Grid2>
+
+                <Box sx = {{justifyContent: 'center', display: 'flex', marginTop: '30px'}}>
+                    <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
+                        Join Our Newsletter
+                    </Button>
+                </Box>
+               
+
+            <div style = {{display: 'flex', flexDirection: 'row', paddingTop: '40px', alignItems: 'center'}}> 
+            <Image
+                  src={logo}
+                  width={50}
+                  height={50}
+                  alt="Picture of the author"
+                />
+                 <Typography color= 'White' fontSize = {26} fontWeight= {700} >
+                        TwoPaths
+                    </Typography>
+                    <Divider orientation="vertical" variant = 'fullWidth' sx = {{background: 'white', height: '40px', marginLeft: '20px', marginRight: '20px'}} />
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300} >
+                        Copyright @ 2024 Twopaths.
+                    </Typography>
+                    </div>
+                    
+        </Box>
+        </Box>
+        <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none' } }}>
+        <Box sx = {{background: 'rgb(8,51,57)', padding: '50px'}}>
+            <Grid2 container sx = {{display: 'flex', alignItems: 'center'}}>
+                <Grid2 item size = {3}>
+                    <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
+                        Navigation
+                    </Typography>
+                    <Link href="/">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Home
+                    </Typography>
+                    </Link>
+                    <Link href="/recoveryPrograme">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Recovery Program
+                    </Typography>
+                    </Link>
+                    <Link href="/successStories">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Success Stories
+                    </Typography>
+                    </Link>
+                    <Link href="/blog">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Blog Posts
+                    </Typography>
+                    </Link>
+                </Grid2>
+                <Grid2 item size = {3}>
+                    <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
+                        Contact and Info
+                    </Typography>
+                    <Link href="/contactUs">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Contact Us
+                    </Typography>
+                    </Link>
+                    <Link href="/about">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        About
+                    </Typography>
+                    </Link>
+                    <Link href="/blog">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Terms and Conditions
+                    </Typography>
+                    </Link>
+                    <Link href="/newsletter">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Latest News
+                    </Typography>
+                    </Link>
+                    
+                </Grid2>
+                <Grid2 item size = {3}>
+                    <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
+                        Follow Us
+                    </Typography>
+                    <Link href="/newsletter">
+                                        <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Youtube
+                    </Typography>
+                    </Link>
+                    <Link href="/newsletter">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Facebook
+                    </Typography>
+                    </Link>
+                    <Link href="/newsletter">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Twitter
+                    </Typography>
+                    </Link>
+                    <Link href="/newsletter">
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300}>
+                        Instagram
+                    </Typography>
+                    </Link>
+                    
+                </Grid2>
+                <Grid2 item size = {3} sx = {{justifyContent: 'center', display: 'flex'}}>
+                    <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
+                        Join Our Newsletter
+                    </Button>
+                </Grid2>
+               
+
+            </Grid2>
+            <div style = {{display: 'flex', flexDirection: 'row', paddingTop: '40px', alignItems: 'center'}}> 
+            <Image
+                  src={logo}
+                  width={50}
+                  height={50}
+                  alt="Picture of the author"
+                />
+                 <Typography color= 'White' fontSize = {26} fontWeight= {700} >
+                        TwoPaths
+                    </Typography>
+                    <Divider orientation="vertical" variant = 'fullWidth' sx = {{background: 'white', height: '40px', marginLeft: '20px', marginRight: '20px'}} />
+                    <Typography color= 'White' fontSize = {18} fontWeight= {300} >
+                        Copyright @ 2024 Twopaths.
+                    </Typography>
+                    </div>
+                    
+        </Box>
+        </Box>
         </Box>
     )
 }

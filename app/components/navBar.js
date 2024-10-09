@@ -13,7 +13,10 @@ import logo from "/public/logos/logo.svg";
 import { Button, Grid2 } from "@mui/material";
 import styles from "./navBar.module.css";
 import Link from 'next/link'
-
+// import SideBar from ;
+import dynamic from 'next/dynamic'
+ 
+const SideBar = dynamic(() => import("./mobileNav/menu"), { ssr: false })
 function ElevationScroll(props) {
   const { children, window } = props;
 
@@ -82,6 +85,7 @@ if(scroll === true){
   return (
     <React.Fragment>
       <CssBaseline />
+      <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block' } }}>
       <ElevationScroll {...props}>
         <AppBar sx={{ bgcolor: `${navColor}` }}>
           <Toolbar sx={{ paddingTop: `${topSpace}`, paddingBottom:'10px' }}>
@@ -257,6 +261,77 @@ if(scroll === true){
         </AppBar>
       </ElevationScroll>
       <Toolbar />
+      </Box>
+
+
+      <Box sx={{ display: { xs: 'block', sm: 'none' } }}>
+        <ElevationScroll {...props}>
+          <AppBar sx={{ bgcolor: "rgb(0,0,0, 0.3)" }}>
+            <Toolbar>
+              <Box sx = {{width: '100vw', display: 'flex', alignItems: 'center'}}>
+                  <SideBar />
+                <Box sx = {{display: 'flex', marginLeft: 'auto'}}>
+                  <Link href="/">
+                <Box sx = {{display: 'flex', alignItems: 'center'}}>
+                <Image
+                  src={logo}
+                  width={40}
+                  height={40}
+                  alt="Picture of the author"
+                />
+                <Typography
+                  fontSize={30}
+                  fontWeight={300}
+                  sx={{ color: "White", paddingLeft: "10px" }}
+                >
+                  TwoPaths
+                </Typography>
+                </Box>
+                </Link>
+                </Box>
+                {/* <div style = {{marginLeft: '110px', marginTop: '5px'}}>
+              <ContactPop/>
+
+              </div> */}
+              </Box>
+            </Toolbar>
+          </AppBar>
+        </ElevationScroll>
+      </Box>
+      <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none' } }}>
+      <ElevationScroll {...props}>
+          <AppBar sx={{ bgcolor: "rgb(0,0,0, 0.3)" }}>
+            <Toolbar>
+              <Box sx = {{width: '100vw', display: 'flex', alignItems: 'center'}}>
+                  <SideBar />
+                <Box sx = {{display: 'flex', marginLeft: 'auto'}}>
+                  <Link href="/">
+                <Box sx = {{display: 'flex', alignItems: 'center'}}>
+                <Image
+                  src={logo}
+                  width={40}
+                  height={40}
+                  alt="Picture of the author"
+                />
+                <Typography
+                  fontSize={30}
+                  fontWeight={300}
+                  sx={{ color: "White", paddingLeft: "10px" }}
+                >
+                  TwoPaths
+                </Typography>
+                </Box>
+                </Link>
+                </Box>
+                {/* <div style = {{marginLeft: '110px', marginTop: '5px'}}>
+              <ContactPop/>
+
+              </div> */}
+              </Box>
+            </Toolbar>
+          </AppBar>
+        </ElevationScroll>
+</Box>
     </React.Fragment>
   );
 }

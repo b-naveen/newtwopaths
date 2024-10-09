@@ -25,7 +25,7 @@
 
 .imgAbout {
     filter: drop-shadow(8.0px 16.0px 16.0px hsl(0deg 0% 0% / 0.25));
-    margin-left: 80px;
+    /* margin-left: 80px; */
     z-index: 1000;
     position: relative;
     
@@ -38,4 +38,15 @@
 .img3About {
     margin-top: -350px;
     margin-left: -190px
+}
+.imgMobile {
+    filter: drop-shadow(12.0px 26.0px 26.0px hsl(0deg 0% 0% / 0.5));
+    margin-top: 70px;
+    margin-bottom: -215px;
+}
+.imgTab {
+    filter: drop-shadow(12.0px 26.0px 26.0px hsl(0deg 0% 0% / 0.5));
+    /* margin-top: 745px; */
+    /* position: 'relative' */
+    /* margin-bottom: auto; */
 }
