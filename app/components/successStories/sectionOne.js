@@ -39,10 +39,10 @@ export default function SectionOne() {
           >
             <Box>
             <Typography fontSize="40px" fontWeight="300" color="rgb(8,51,57)">
-              Success
+              Recovery
             </Typography>
             <Typography fontSize="81px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '40px', paddingTop: '20px'}}>
-            Stories
+            Success Stories
             </Typography>
             <Typography fontSize="20px" fontWeight="400">
             Find out how TwoPaths has helped countless individuals regain control of their life.            </Typography>

@@ -65,10 +65,10 @@ function SectionFive() {
                 color="rgb(8,51,57)"
                 sx={{ marginTop: "-15px", marginBottom: "10px" }}
               >
-                The Founder
+                Dr. Jay Bawa
               </Typography>
               <Typography fontSize={26} fontWeight={700} color="green">
-                Dr. Jay Bawa
+                Founder, TwoPaths
               </Typography>
               <Typography fontSize={18} fontWeight={100} color="green">
                 Functional medicine practitioner in Psychoneuroimmunology
@@ -140,7 +140,7 @@ function SectionFive() {
               color="rgb(8,51,57)"
               sx={{ marginTop: "-15px", marginBottom: "10px" }}
             >
-              The Founder
+               Dr. Jay Bawa
             </Typography>
             <div className={styles.imgAbout}>
               <Image
@@ -155,7 +155,7 @@ function SectionFive() {
             </div>
 
             <Typography fontSize={26} fontWeight={700} color="green" sx = {{marginTop: '30px'}}>
-              Dr. Jay Bawa
+             Founder, TwoPaths
             </Typography>
             <Typography align = 'center' fontSize={18} fontWeight={100} color="green">
               Functional medicine practitioner in Psychoneuroimmunology
@@ -250,10 +250,10 @@ function SectionFive() {
                 color="rgb(8,51,57)"
                 sx={{ marginTop: "-15px", marginBottom: "10px" }}
               >
-                The Founder
+                Dr. Jay Bawa
               </Typography>
               <Typography fontSize={26} fontWeight={700} color="green">
-                Dr. Jay Bawa
+                Founder, TwoPaths
               </Typography>
               <Typography fontSize={18} fontWeight={100} color="green">
                 Functional medicine practitioner in Psychoneuroimmunology

@@ -213,6 +213,7 @@ function SectionThree() {
         autoPlay = {true}
         disableButtonsControls = {true}
         autoPlayInterval = '1000'
+        animationDuration={2500}
       />
       </Box>
       <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}>
@@ -226,6 +227,8 @@ function SectionThree() {
         autoPlay = {true}
         disableButtonsControls = {true}
         autoPlayInterval = '1000'
+        animationDuration={2500}
+
       />
       </Box>
       <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}>
@@ -239,6 +242,8 @@ function SectionThree() {
         autoPlay = {true}
         disableButtonsControls = {true}
         autoPlayInterval = '1000'
+        animationDuration={2500}
+
       />
       </Box>
             {/* <Box sx = {{width: '50vw', paddingLeft: '100px', paddingRight: '10px'}}>

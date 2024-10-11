@@ -37,6 +37,14 @@ function SectionTwo() {
       }}
     >
       <Typography
+        fontSize="40px"
+        fontWeight="700"
+        color="rgb(8,51,57)"
+        sx={{ lineHeight: "50px", paddingBottom: "50px", paddingTop: "50px" }}
+      >
+        Client Success Stories
+      </Typography>
+      <Typography
         fontSize="18px"
         align="center"
         color="rgb(87,87,87)"
@@ -50,14 +58,7 @@ function SectionTwo() {
         frustrated, and merely weary at their pain. All they want is to have
         their life back.
       </Typography>
-      <Typography
-        fontSize="40px"
-        fontWeight="700"
-        color="rgb(8,51,57)"
-        sx={{ lineHeight: "50px", paddingBottom: "50px", paddingTop: "50px" }}
-      >
-        Client Success Stories
-      </Typography>
+      
       {/* <Typography fontSize="20px" fontWeight="400" color="rgb(87,87,87)" sx = {{marginBottom:'50px'}}>
         Find out how Humanli has helped countless individuals regain control of
         their life.{" "}

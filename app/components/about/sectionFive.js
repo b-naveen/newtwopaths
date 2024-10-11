@@ -50,10 +50,10 @@ function SectionFive() {
           color="rgb(8,51,57)"
           sx={{ marginTop: "-15px", marginBottom: "10px" }}
         >
-          The Founder
+Dr.Jay Bawa
         </Typography>
         <Typography fontSize={26} fontWeight={700} color="green">
-          Dr.Jay Bawa
+          Founder, TwoPaths
         </Typography>
         <Typography fontSize={18} fontWeight={100} color="green">
           Functional medicine practitioner Psychoneuroimmunology
