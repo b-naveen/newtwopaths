@@ -232,6 +232,7 @@ function SectionSix() {
         autoPlay = {true}
         disableButtonsControls = {true}
         autoPlayInterval = '800'
+        animationDuration={2500}
       />
       {/* <Button
               variant="outlined"

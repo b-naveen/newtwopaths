@@ -33,14 +33,14 @@ function SectionTwo() {
         justifyContent: "center",
         alignItems: "center",
         flexDirection: "column",
-        height: "120vh",
+        // height: "120vh",
       }}
     >
       <Typography
         fontSize="40px"
         fontWeight="700"
         color="rgb(8,51,57)"
-        sx={{ lineHeight: "50px", paddingBottom: "50px", paddingTop: "50px" }}
+        sx={{ lineHeight: "50px", paddingBottom: "20px", paddingTop: "50px" }}
       >
         Client Success Stories
       </Typography>
@@ -48,7 +48,7 @@ function SectionTwo() {
         fontSize="18px"
         align="center"
         color="rgb(87,87,87)"
-        sx={{ width: "80vw", marginTop: "0px" }}
+        sx={{ width: "80vw", marginBottom: "50px" }}
       >
         Usually, people come to us for help with conditions that have become
         progressively worse after other solutions have failed them. Many of them

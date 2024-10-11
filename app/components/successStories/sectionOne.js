@@ -41,7 +41,7 @@ export default function SectionOne() {
             <Typography fontSize="40px" fontWeight="300" color="rgb(8,51,57)">
               Recovery
             </Typography>
-            <Typography fontSize="81px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '40px', paddingTop: '20px'}}>
+            <Typography fontSize="81px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '70px', paddingBottom: '20px', paddingTop: '0px'}}>
             Success Stories
             </Typography>
             <Typography fontSize="20px" fontWeight="400">
