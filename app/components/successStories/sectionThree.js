@@ -30,7 +30,7 @@ import ben14 from '/public/images/test2/15.jpg'
 
 const responsive = {
     0: { items: 1 },
-    568: { items: 1 },
+    568: { items: 2 },
     1024: { items: 3 },
   };
 
@@ -172,7 +172,7 @@ function SectionThree() {
     console.log(data, data1)
 
     return (
-        <Box sx = {{display: 'flex', flexDirection: 'column'}}>
+        <Box sx = {{display: 'flex', flexDirection: 'column', padding: '20px'}}>
             {/* <Typography align = 'center'
         fontSize="40px"
         fontWeight="700"
@@ -202,7 +202,7 @@ function SectionThree() {
       >
        Community Testimonials
       </Typography>
-      <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}>
+      {/* <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}> */}
       <AliceCarousel
         mouseTracking
         items={items1}
@@ -214,9 +214,10 @@ function SectionThree() {
         disableButtonsControls = {true}
         autoPlayInterval = '1000'
         animationDuration={2500}
+        style = {{padding: '20px'}}
       />
-      </Box>
-      <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}>
+      {/* </Box> */}
+      {/* <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}> */}
       <AliceCarousel
         mouseTracking
         items={items2}
@@ -230,8 +231,8 @@ function SectionThree() {
         animationDuration={2500}
 
       />
-      </Box>
-      <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}>
+      {/* </Box> */}
+      {/* <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}> */}
       <AliceCarousel
         mouseTracking
         items={items3}
@@ -245,7 +246,7 @@ function SectionThree() {
         animationDuration={2500}
 
       />
-      </Box>
+      {/* </Box> */}
             {/* <Box sx = {{width: '50vw', paddingLeft: '100px', paddingRight: '10px'}}>
 {data.map(item => (
     <Paper key = {item.text}  sx = {{padding: '30px', borderRadius: '30px', marginBottom: '30px', boxShadow: "rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px"}}>

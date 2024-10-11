@@ -8,6 +8,7 @@
  *
  */
 
+import { Typography } from "@mui/material";
 import {
   PortableText,
   type PortableTextComponents,
@@ -30,15 +31,17 @@ export default function CustomPortableText({
         <h6 className="mb-1 text-xs font-semibold">{children}</h6>
       ),
     },
-    marks: {
-      link: ({ children, value }) => {
-        return (
-          <a href={value?.href} rel="noreferrer noopener">
-            {children}
-          </a>
-        );
-      },
-    },
+    // marks: {
+    //   link: ({ children, value }) => {
+    //     return (
+    //       <a href={value?.href} rel="noreferrer noopener">
+    //         <Typography>
+    //         {children}
+    //         </Typography>
+    //       </a>
+    //     );
+    //   },
+    // },
   };
 
   return (

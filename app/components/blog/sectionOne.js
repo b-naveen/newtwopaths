@@ -13,6 +13,8 @@ import { Box, Button, Grid2, Paper, Typography } from "@mui/material";
 
 const SectionOne = async () => {
   return (
+    <Box>
+    <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block' } }}>
     <Box sx={{ display: "flex", justifyContent: "center" }}>
       <Paper
         sx={{
@@ -31,6 +33,53 @@ const SectionOne = async () => {
       </Typography>
        
       </Paper>
+    </Box>
+    </Box>
+
+    <Box sx={{ display: { xs: 'block', sm: 'none' } }}>
+    <Box sx={{ display: "flex", justifyContent: "center" }}>
+      <Paper
+        sx={{
+          height: "65vh",
+          width: "96vw",
+          borderRadius: "30px",
+          background: "#e6ffe6",
+          marginTop: "-7vh",
+          display: 'flex',
+          justifyContent:'center',
+          alignItems: 'center'
+        }}
+      >
+        <Typography align = 'center' fontSize={60} fontWeight={700} color="rgb(8,51,57)">
+        Blog Posts
+      </Typography>
+       
+      </Paper>
+    </Box>
+    </Box>
+
+    <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none' } }}>
+
+    <Box sx={{ display: "flex", justifyContent: "center" }}>
+      <Paper
+        sx={{
+          height: "65vh",
+          width: "96vw",
+          borderRadius: "30px",
+          background: "#e6ffe6",
+          marginTop: "-7vh",
+          display: 'flex',
+          justifyContent:'center',
+          alignItems: 'center'
+        }}
+      >
+        <Typography fontSize={81} fontWeight={700} color="rgb(8,51,57)">
+        Blog Posts
+      </Typography>
+       
+      </Paper>
+    </Box>
+    </Box>
     </Box>
   );
 }
