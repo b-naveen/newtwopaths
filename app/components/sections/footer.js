@@ -3,7 +3,6 @@ import Image from 'next/image'
 import React from 'react'
 import logo from '/public/logos/logo.svg'
 import Link from 'next/link'
-
 function Footer() {
     return (
         <Box>
