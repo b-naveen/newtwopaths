@@ -9,9 +9,9 @@ export async function POST(req: Request, res: NextApiResponse) {
       return res.status(400).json({ error: 'Email is required' });
     }
 
-    const MailchimpKey = process.env.MAILCHIMP_API_KEY;
-    const MailchimpServer = process.env.MAILCHIMP_API_SERVER;
-    const MailchimpAudience = process.env.MAILCHIMP_LIST_ID;
+    const MailchimpKey = 'f5232a21d24716d0d27d54e8095a90a1-us11';
+    const MailchimpServer = 'us11';
+    const MailchimpAudience = '478db0da70';
 
     if (!MailchimpKey || !MailchimpServer || !MailchimpAudience) {
       throw new Error('Missing Mailchimp environment variables');
