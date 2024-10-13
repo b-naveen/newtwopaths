@@ -144,7 +144,7 @@ function SectionFive() {
             >
                Dr. Jay Bawa
             </Typography>
-            <div className={styles.imgAbout}>
+            <div className={styles.img2About}>
               <Image
                 src={sanjay5}
                 width={300}
@@ -152,7 +152,6 @@ function SectionFive() {
                 alt="Picture of the author"
                 quality={70}
               />
-                      <Divider variant="inset" sx = {{background: 'rgb(8,51,57)', height: '2px', width: '280px', marginLeft: '10px'}} />
 
             </div>
 
@@ -212,7 +211,7 @@ function SectionFive() {
             }}
           >
             <Box sx={{ width: "50vw" }}>
-              <div className={styles.imgAbout}>
+              <div className={styles.img3About}>
                 <Image
                   src={sanjay5}
                   width={500}
