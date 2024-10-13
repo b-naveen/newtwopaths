@@ -10,11 +10,12 @@ function SectionTwo() {
       <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block' } }}>
     <Box
       sx={{
-        height: "120vh",
+        // height: "120vh",
         display: "flex",
         justifyContent: "center",
         padding: "10px",
-        margin: '0px'
+        marginTop: '50px',
+        marginBottom: '30px'
       }}
     >
       <Box
@@ -24,7 +25,7 @@ function SectionTwo() {
           alignItems: "center",
           display: "flex",
           paddingLeft: "50px",
-          paddingTop: '50px'
+          paddingTop: '0px'
         }}
       >
         <Image
@@ -107,7 +108,6 @@ function SectionTwo() {
       </Box>
       
     </Box>
-    <Divider variant="inset" sx = {{background: 'rgb(8,51,57)', height: '2px', width: '1200px', marginBottom: '50px', marginTop: '-80px'}} />
     </Box>
 
 
@@ -160,7 +160,6 @@ function SectionTwo() {
         />
         
       </Box>
-      <Divider variant="inset" sx = {{background: 'rgb(8,51,57)', height: '2px', marginLeft: '-0px', marginTop: '0px', width: '330px'}} />
 
         <Typography
           fontSize={20}
@@ -231,7 +230,7 @@ function SectionTwo() {
           alignItems: "center",
           display: "flex",
           // paddingLeft: "50px",
-          paddingTop: '80px'
+          paddingTop: '50px'
         }}
       >
         <Image
@@ -314,7 +313,6 @@ function SectionTwo() {
       </Box>
       
     </Box>
-    <Divider variant="fullWidth" sx = {{background: 'rgb(8,51,57)', height: '2px', marginBottom: '50px', marginTop: '-10px'}} />
     </Box>
     </Box>
   );

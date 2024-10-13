@@ -7,6 +7,7 @@ import SectionThree from "./components/homepage/sectionThree";
 import SectionFour from './components/homepage/sectionFour'
 import SectionFive from "./components/homepage/sectionFive";
 import SectionSix from "./components/homepage/sectionSix";
+import SectionSeven from "./components/homepage/sectionSeven";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <SectionTwo/>
       
       <SectionFour/>
+      <SectionSeven/>
       <SectionFive/>
       <SectionSix/>
     </div>

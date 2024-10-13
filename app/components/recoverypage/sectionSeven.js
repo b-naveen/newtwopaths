@@ -55,7 +55,7 @@ const items = [
   
 function SectionSeven() {
     return (
-        <Box sx = {{display: 'flex', flexDirection: 'column', marginTop: '100px', justifyContent: 'center', alignItems: 'center', padding: '20px'}}>
+        <Box sx = {{display: 'flex', flexDirection: 'column', marginTop: '50px', justifyContent: 'center', alignItems: 'center', padding: '20px'}}>
         <Box sx = {{display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems:'center', marginBottom: '50px'}}>
         <Typography fontSize="40px" fontWeight="300" color="rgb(8,51,57)">
         Listen To Our Patients

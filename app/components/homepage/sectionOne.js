@@ -5,6 +5,7 @@ import docImg from "/public/images/docImg.png";
 import leaf from "/public/images/leaf.png";
 import styles from '../navBar.module.css'
 import sanjay2 from '/public/images/sanjay2.png'
+import Link from "next/link";
 export default function SectionOne() {
   return (
     <Box>
@@ -46,6 +47,7 @@ export default function SectionOne() {
               Get personalised practitioner-led treatment to optimise your
               health and address chronic conditions, all remotely.
             </Typography>
+            <Link href = 'https://calendly.com/twolifepath'>
             <Button
               variant="outlined"
               sx={{
@@ -72,9 +74,11 @@ export default function SectionOne() {
             >
               Schedule a Free Call
             </Button>
+            </Link>
           </Box>
-          <Box  sx = {{width: '57vw', height: '97vh'}}>
-            <div
+          <Box  sx = {{width: '57vw', height: '95vh', display: 'flex'}}>
+            <Box
+            sx = {{marginLeft: '220px', marginTop: 'auto', position: 'relative'}}
             className = {styles.img}
               // sx={{
               //   paddingTop: "30px",
@@ -91,7 +95,7 @@ export default function SectionOne() {
                 quality={70}
                 
               />
-            </div>
+            </Box>
             {/* <div
               className= {styles.img2}
             >
@@ -158,6 +162,7 @@ export default function SectionOne() {
               Get personalised practitioner-led treatment to optimise your
               health and address chronic conditions, all remotely.
             </Typography>
+            <Link href = 'https://calendly.com/twolifepath'>
             <Button
               variant="outlined"
               sx={{
@@ -183,6 +188,7 @@ export default function SectionOne() {
             >
               Schedule a Free Call
             </Button>
+            </Link>
             {/* <div
             className = {styles.imgMobile}
               // sx={{
@@ -267,6 +273,7 @@ export default function SectionOne() {
               Get personalised practitioner-led treatment to optimise your
               health and address chronic conditions, all remotely.
             </Typography>
+            <Link href = 'https://calendly.com/twolifepath'>
             <Button
               variant="outlined"
               sx={{
@@ -292,6 +299,7 @@ export default function SectionOne() {
             >
               Schedule a Free Call
             </Button>
+            </Link>
             
           </Box>
           <Box

@@ -1,12 +1,13 @@
 import Image from "next/image";
 import localFont from "next/font/local";
 import { Box, Button, Grid2, Paper, Typography } from "@mui/material";
-import recover1 from "/public/images/recover1.png";
-import recover2 from "/public/images/recover2.png";
-import recover3 from "/public/images/recover3.png";
+import recover1 from "/public/images/recover2.png";
+import recover2 from "/public/images/vibe1.jpg";
+import recover3 from "/public/images/vibe2.jpg";
 import sanjay2 from '/public/images/sanjay2.png'
 
 import styles from '../navBar.module.css'
+import Link from "next/link";
 
 export default function SectionOne() {
   return (
@@ -49,6 +50,7 @@ export default function SectionOne() {
             <Typography fontSize="20px" fontWeight="400">
             Let’s rebuild your health with a personalized treatment plan so you can finally heal and fulfill your full potential.
             </Typography>
+            <Link href = '/pricing'>
             <Button
               variant="outlined"
               sx={{
@@ -73,8 +75,9 @@ export default function SectionOne() {
                 },
               }}
             >
-              Schedule a Free Call
+              Join the Recovery Program
             </Button>
+            </Link>
             </Box>
           </Grid2>
           <Grid2 size={6} >
@@ -151,6 +154,7 @@ export default function SectionOne() {
             <Typography align = 'center' fontSize="20px" fontWeight="400">
             Let’s rebuild your health with a personalized treatment plan so you can finally heal and fulfill your full potential.
             </Typography>
+            <Link href = '/pricing'>
             <Button
               variant="outlined"
               sx={{
@@ -175,8 +179,9 @@ export default function SectionOne() {
                 },
               }}
             >
-              Schedule a Free Call
+              Join the Recovery Program
             </Button>
+            </Link>
             {/* <div
             className = {styles.imgMobile}
               // sx={{
@@ -260,6 +265,7 @@ export default function SectionOne() {
             <Typography align = 'center' fontSize="20px" fontWeight="400">
             Let’s rebuild your health with a personalized treatment plan so you can finally heal and fulfill your full potential.
             </Typography>
+            <Link href = '/pricing'>
             <Button
               variant="outlined"
               sx={{
@@ -284,9 +290,9 @@ export default function SectionOne() {
                 },
               }}
             >
-              Schedule a Free Call
+              Join the Recovery Program
             </Button>
-            
+            </Link>
           </Box>
           <Box>
           <Box  sx = {{marginLeft: '50px', marginTop: '0px', display: 'flex', position: 'relative'}}>

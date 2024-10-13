@@ -13,12 +13,12 @@ function SectionTwo() {
 
     <Box
       sx={{
-        height: "130vh",
+        // height: "130vh",
         display: "flex",
         justifyContent: "center",
         flexDirection: "column",
         alignItems: "center",
-        marginTop: '100px'
+        marginTop: '50px'
       }}
     >
       <Typography fontSize={40} fontWeight={400} color="rgb(8,51,57)">

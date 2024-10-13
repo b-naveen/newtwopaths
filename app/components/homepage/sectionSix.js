@@ -1,4 +1,5 @@
 import { Box, Button, Paper, Typography } from "@mui/material";
+import Link from "next/link";
 import React from "react";
 
 function SectionSix() {
@@ -16,6 +17,7 @@ function SectionSix() {
             </Typography>
             </Box>
             <Box sx = {{width: '40vw', display: 'flex', flexDirection: 'column',  justifyContent: 'center'}}>
+            <Link href = 'https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70'>
             <Button
               variant="outlined"
               sx={{
@@ -41,8 +43,9 @@ function SectionSix() {
                 },
               }}
             >
-              Schedule a Free Call
+              Sign Up to the Newsletter
             </Button>
+            </Link>
             </Box>
       </Paper>
     </Box>
@@ -57,6 +60,8 @@ function SectionSix() {
             Get the Editor’s picks of the week delivered straight to your inbox!
             </Typography>
             </Box>
+            <Link href = 'https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70'>
+
             <Button
               variant="outlined"
               sx={{
@@ -81,8 +86,10 @@ function SectionSix() {
                 },
               }}
             >
-              Schedule a Free Call
+              Sign Up to the Newsletter
             </Button>
+            </Link>
+
       </Paper>
     </Box>
     <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none', marginTop: '100px' } }}>
@@ -97,6 +104,8 @@ function SectionSix() {
             </Typography>
             </Box>
             <Box sx = {{width: '40vw', display: 'flex', flexDirection: 'column',  justifyContent: 'center'}}>
+            <Link href = 'https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70'>
+
             <Button
               variant="outlined"
               sx={{
@@ -122,8 +131,9 @@ function SectionSix() {
                 },
               }}
             >
-              Schedule a Free Call
+              Sign Up to the Newsletter
             </Button>
+            </Link>
             </Box>
       </Paper>
     </Box>

@@ -3,17 +3,19 @@ import React from "react";
 import background1 from '/public/images/recovery.jpg'
 import Image from "next/image";
 import { Opacity } from "@mui/icons-material";
+import Link from "next/link";
 function SectionThree() {
   return (
     <Box>
     <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block' } }}>
     <Box
       sx={{
-        height: "180vh",
+        // height: "180vh",
         display: "flex",
         justifyContent: "center",
         flexDirection: "column",
         alignItems: "center",
+        marginTop:'50px'
     //     backgroundImage: `linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)), url(${background1.src})`,
     //     backgroundRepeat: "no-repeat",
     // backgroundSize: "cover",
@@ -33,6 +35,7 @@ function SectionThree() {
         way to end chronic disease symptoms and get your health and life back on
         track.{" "}
       </Typography> */}
+      <Link href = '/recoveryPrograme'>
       <Button
         variant="outlined"
         sx={{
@@ -57,15 +60,17 @@ function SectionThree() {
           },
         }}
       >
-        Join the Recovery Program
+        Learn More About the Recovery Program
       </Button>
+      </Link>
       <Paper
         sx={{
-          height: "110vh",
+          // height: "110vh",
           width: "97vw",
           borderRadius: "30px",
           background: "#e6ffe6",
           marginTop: "100px",
+          // marginBottom: '100px'
         }}
       >
         <Grid2
@@ -75,7 +80,7 @@ function SectionThree() {
             display: "flex",
             justifyContent: "center",
             alignItems: "center",
-            height: "95vh",
+            
           }}
         >
           <Grid2
@@ -110,8 +115,8 @@ function SectionThree() {
               to your life.{" "}
             </Typography>
           </Grid2>
-          <Grid2 item size={8} sx= {{display:'flex', justifyContent: 'center', flexDirection: 'column', alignItems: 'center'}}>
-            <Paper elevation= {5} sx={{ width: "50vw", borderRadius: '30px', padding: '30px', marginTop: '100px' }}>
+          <Grid2 item size={8} sx= {{display:'flex', justifyContent: 'center', flexDirection: 'column', alignItems: 'center', paddingTop: '50px', paddingBottom: '50px'}}>
+            <Paper elevation= {5} sx={{ width: "50vw", borderRadius: '30px', padding: '30px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 01</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Assessment </Typography>
               <Typography fontSize ={18} fontWeight= {400} sx = {{color: 'rgb(87, 87, 87)', marginTop: '10px'}}>
@@ -140,6 +145,8 @@ function SectionThree() {
       </Paper>
     </Box>
     </Box>
+
+
     <Box sx={{ display: { xs: 'block', sm: 'none' } }}>
     <Box
       sx={{
@@ -168,6 +175,7 @@ function SectionThree() {
         way to end chronic disease symptoms and get your health and life back on
         track.{" "}
       </Typography> */}
+      <Link href = '/recoveryPrograme'>
       <Button
         variant="outlined"
         sx={{
@@ -192,8 +200,9 @@ function SectionThree() {
           },
         }}
       >
-        Join the Recovery Program
+        Learn More About the Recovery Program
       </Button>
+      </Link>
       <Paper
         sx={{
           // height: "240vh",
@@ -293,6 +302,7 @@ function SectionThree() {
         way to end chronic disease symptoms and get your health and life back on
         track.{" "}
       </Typography> */}
+      <Link href = '/recoveryPrograme'>
       <Button
         variant="outlined"
         sx={{
@@ -317,8 +327,9 @@ function SectionThree() {
           },
         }}
       >
-        Join the Recovery Program
+        Learn More About the Recovery Program
       </Button>
+      </Link>
       <Paper
         sx={{
           // height: "110vh",

@@ -241,7 +241,7 @@ export default function Contact() {
 
             <div className="mb-5">
               <input
-                type="text"
+                type="name1"
                 placeholder="Full Name"
                 autoComplete="false"
                 style={{height: '50px', fontSize: '22px', borderRadius: '30px', paddingLeft: '20px'}}
@@ -250,7 +250,7 @@ export default function Contact() {
                     ? "border-red-600 focus:border-red-600 ring-red-100 dark:ring-0"
                     : "border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
                 }`}
-                {...register("name", {
+                {...register("name1", {
                   required: "Full name is required",
                   maxLength: 80,
                 })}
@@ -263,12 +263,12 @@ export default function Contact() {
             </div>
 
             <div className="mb-5" style = {{fontSize: '22px'}}>
-              {/* <label htmlFor="email_address" className="sr-only" style ={{marginLeft: '20px'}}>
+              <label htmlFor="email_address" className="sr-only" style ={{marginLeft: '20px'}}>
                 Email Address
-              </label> */}
+              </label>
               <input
                 id="email_address"
-                type="email"
+                type="email1"
                 placeholder="Email Address"
                 style={{height: '50px', fontSize: '22px', borderRadius: '30px', paddingLeft: '20px'}}
                 name="email"
@@ -278,7 +278,7 @@ export default function Contact() {
                     ? "border-red-600 focus:border-red-600 ring-red-100 dark:ring-0"
                     : "border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
                 }`}
-                {...register("email", {
+                {...register("email1", {
                   required: "Enter your email",
                   pattern: {
                     value: /^\S+@\S+$/i,
@@ -295,7 +295,7 @@ export default function Contact() {
 
             <div className="mb-3">
               <textarea
-                name="message"
+                name="message1"
                 placeholder="Your Message"
                 style={{height: '100px', fontSize: '22px', borderRadius: '30px', paddingLeft: '20px'}}
                 className={`w-full px-4 py-3 border-2 placeholder:text-gray-800 dark:text-white dark:placeholder:text-gray-200 dark:bg-gray-900   rounded-md outline-10  h-36 focus:ring-4  ${
@@ -303,7 +303,7 @@ export default function Contact() {
                     ? "border-red-600 focus:border-red-600 ring-red-100 dark:ring-0"
                     : "border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
                 }`}
-                {...register("message", {
+                {...register("message1", {
                   required: "Enter your Message",
                 })}
               />
@@ -402,7 +402,7 @@ export default function Contact() {
 
             <div className="mb-5">
               <input
-                type="text"
+                type="name2"
                 placeholder="Full Name"
                 autoComplete="false"
                 style={{height: '50px', fontSize: '22px', borderRadius: '30px', paddingLeft: '20px'}}
@@ -411,7 +411,7 @@ export default function Contact() {
                     ? "border-red-600 focus:border-red-600 ring-red-100 dark:ring-0"
                     : "border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
                 }`}
-                {...register("name", {
+                {...register("name2", {
                   required: "Full name is required",
                   maxLength: 80,
                 })}
@@ -424,12 +424,12 @@ export default function Contact() {
             </div>
 
             <div className="mb-5" style = {{fontSize: '22px'}}>
-              {/* <label htmlFor="email_address" className="sr-only" style ={{marginLeft: '20px'}}>
+              <label htmlFor="email_address" className="sr-only" style ={{marginLeft: '20px'}}>
                 Email Address
-              </label> */}
+              </label>
               <input
                 id="email_address"
-                type="email"
+                type="email2"
                 placeholder="Email Address"
                 style={{height: '50px', fontSize: '22px', borderRadius: '30px', paddingLeft: '20px'}}
                 name="email"
@@ -439,7 +439,7 @@ export default function Contact() {
                     ? "border-red-600 focus:border-red-600 ring-red-100 dark:ring-0"
                     : "border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
                 }`}
-                {...register("email", {
+                {...register("email2", {
                   required: "Enter your email",
                   pattern: {
                     value: /^\S+@\S+$/i,
@@ -456,7 +456,7 @@ export default function Contact() {
 
             <div className="mb-3">
               <textarea
-                name="message"
+                name="message2"
                 placeholder="Your Message"
                 style={{height: '100px', fontSize: '22px', borderRadius: '30px', paddingLeft: '20px'}}
                 className={`w-full px-4 py-3 border-2 placeholder:text-gray-800 dark:text-white dark:placeholder:text-gray-200 dark:bg-gray-900   rounded-md outline-10  h-36 focus:ring-4  ${
@@ -464,7 +464,7 @@ export default function Contact() {
                     ? "border-red-600 focus:border-red-600 ring-red-100 dark:ring-0"
                     : "border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
                 }`}
-                {...register("message", {
+                {...register("message2", {
                   required: "Enter your Message",
                 })}
               />

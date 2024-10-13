@@ -3,6 +3,7 @@ import { PropaneSharp } from "@mui/icons-material";
 import { Box, Button, Grid2, Paper, Typography } from "@mui/material";
 import { useScroll, useTransform, motion, useAnimation } from "framer-motion";
 import { useInView } from "framer-motion";
+import Link from "next/link";
 import React, { useEffect, useRef } from "react";
 
 // function Section({ children }) {
@@ -42,12 +43,14 @@ function SectionFour() {
       <Box sx={{ display: { xs: "none", lg: "block", xl: "block" } }}>
         <Box
           sx={{
-            height: "160vh",
+            // height: "160vh",
             width: "98vw",
             display: "flex",
             flexDirection: "column",
             justifyContent: "center",
             alignItems: "center",
+            marginTop: '50px',
+            marginBottom: '100px'
           }}
         >
           <Typography fontSize={60} fontWeight={700} color="rgb(8,51,57)">
@@ -63,6 +66,7 @@ function SectionFour() {
             While we structure your treatment, we also offer a range of free
             resources that you can use any time you need them.
           </Typography>
+          <Link href = 'https://www.youtube.com/@twopaths'>
           <Button
             variant="outlined"
             sx={{
@@ -89,6 +93,7 @@ function SectionFour() {
           >
             Visit Our Youtube Channel
           </Button>
+          </Link>
           <Grid2 container spacing={2} sx={{ width: "98vw" }}>
             <Grid2
               item
@@ -229,6 +234,7 @@ function SectionFour() {
             justifyContent: "center",
             alignItems: "center",
             marginTop: "50px",
+            marginBottom: '50px'
           }}
         >
           <Typography
@@ -249,6 +255,7 @@ function SectionFour() {
             While we structure your treatment, we also offer a range of free
             resources that you can use any time you need them.
           </Typography>
+          <Link href = 'https://www.youtube.com/@twopaths'>
           <Button
             variant="outlined"
             sx={{
@@ -275,6 +282,7 @@ function SectionFour() {
           >
             Visit Our Youtube Channel
           </Button>
+          </Link>
           <Box
             spacing={2}
             sx={{
@@ -410,7 +418,8 @@ function SectionFour() {
             flexDirection: "column",
             justifyContent: "center",
             alignItems: "center",
-            marginTop: "100px",
+            marginTop: "50px",
+            marginBottom: '50px'
           }}
         >
           <Typography
@@ -431,6 +440,7 @@ function SectionFour() {
             While we structure your treatment, we also offer a range of free
             resources that you can use any time you need them.
           </Typography>
+          <Link href = 'https://www.youtube.com/@twopaths'>
           <Button
             variant="outlined"
             sx={{
@@ -457,6 +467,7 @@ function SectionFour() {
           >
             Visit Our Youtube Channel
           </Button>
+          </Link>
           <Box
             spacing={2}
             sx={{

@@ -12,9 +12,10 @@ function SectionFive() {
         <Box
           sx={{
             display: "flex",
-            height: "120vh",
+            // height: "120vh",
             width: "98vw",
             flexDirection: "column",
+            marginTop: '100px'
           }}
         >
           <Box
@@ -22,6 +23,7 @@ function SectionFive() {
               alignItems: "center",
               justifyContent: "center",
               display: "flex",
+              marginBottom: '50px'
             }}
           >
             <Box sx={{ width: "50vw" }}>
@@ -105,7 +107,7 @@ function SectionFive() {
               </Typography>
             </Box>
           </Box>
-          <Divider
+          {/* <Divider
             variant="inset"
             sx={{
               background: "rgb(8,51,57)",
@@ -114,7 +116,7 @@ function SectionFive() {
               marginBottom: "50px",
               marginTop: "-5px",
             }}
-          />
+          /> */}
         </Box>
       </Box>
 

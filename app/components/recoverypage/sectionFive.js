@@ -1,13 +1,14 @@
-import { Box, Paper, Typography } from "@mui/material";
+import { Box, Button, Paper, Typography } from "@mui/material";
 import React from "react";
 import TaskAltIcon from "@mui/icons-material/TaskAlt";
+import Link from "next/link";
 
 function SectionFive() {
   return (
     <Box>
           <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block' } }}>
 
-    <Box sx={{ display: "flex", justifyContent: "center", height: "100vh" }}>
+    <Box sx={{ display: "flex", justifyContent: "center"}}>
       <Paper
         elevation={0}
         sx={{
@@ -288,8 +289,39 @@ function SectionFive() {
             </Box>
           </Paper>
         </Box>
+        <Link href = '/pricing'>
+            <Button
+              variant="outlined"
+              sx={{
+                borderRadius: "50px",
+                color: "white",
+                textTransform: "none",
+                fontWeight: "300",
+                fontSize: "15px",
+                // marginRight: "50px",
+                backgroundColor: "green",
+                paddingLeft: "20px",
+                paddingRight: "20px",
+                height: "40px",
+                boxShadow: "4.0px 8.0px 8.0px hsl(0deg 0% 0% / 0.38)",
+                marginTop: "40px",
+                // marginBottom: '20px',
+                "&:hover": {
+                  backgroundColor: "rgb(8,51,57)",
+                  color: "white",
+                  boxShadow: "8.0px 16.0px 16.0px hsl(0deg 0% 0% / 0.25)",
+                  marginTop: "20px",
+                  fontSize: "18px",
+                },
+              }}
+            >
+              Join the Recovery Program
+            </Button>
+            </Link>
       </Paper>
+      
     </Box>
+    
     </Box>
 
     <Box sx={{ display: { xs: 'block', sm: 'none' } }}>
@@ -576,6 +608,35 @@ function SectionFive() {
         </Box>
       </Paper>
     </Box>
+    <Link href = '/pricing'>
+            <Button
+              variant="outlined"
+              sx={{
+                borderRadius: "50px",
+                color: "white",
+                textTransform: "none",
+                fontWeight: "300",
+                fontSize: "15px",
+                // marginRight: "50px",
+                backgroundColor: "green",
+                paddingLeft: "20px",
+                paddingRight: "20px",
+                height: "40px",
+                boxShadow: "4.0px 8.0px 8.0px hsl(0deg 0% 0% / 0.38)",
+                marginTop: "40px",
+                marginBottom: '20px',
+                "&:hover": {
+                  backgroundColor: "rgb(8,51,57)",
+                  color: "white",
+                  boxShadow: "8.0px 16.0px 16.0px hsl(0deg 0% 0% / 0.25)",
+                  marginTop: "20px",
+                  fontSize: "18px",
+                },
+              }}
+            >
+              Join the Recovery Program
+            </Button>
+            </Link>
   </Paper>
 </Box>
 </Box>
@@ -863,6 +924,34 @@ function SectionFive() {
         </Box>
       </Paper>
     </Box>
+    <Link href = '/pricing'>
+            <Button
+              variant="outlined"
+              sx={{
+                borderRadius: "50px",
+                color: "white",
+                textTransform: "none",
+                fontWeight: "300",
+                fontSize: "15px",
+                // marginRight: "50px",
+                backgroundColor: "green",
+                paddingLeft: "20px",
+                paddingRight: "20px",
+                height: "40px",
+                boxShadow: "4.0px 8.0px 8.0px hsl(0deg 0% 0% / 0.38)",
+                marginTop: "40px",
+                "&:hover": {
+                  backgroundColor: "rgb(8,51,57)",
+                  color: "white",
+                  boxShadow: "8.0px 16.0px 16.0px hsl(0deg 0% 0% / 0.25)",
+                  marginTop: "20px",
+                  fontSize: "18px",
+                },
+              }}
+            >
+              Join the Recovery Program
+            </Button>
+            </Link>
   </Paper>
 </Box>
 </Box>

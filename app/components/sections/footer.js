@@ -48,14 +48,14 @@ function Footer() {
                         About
                     </Typography>
                     </Link>
-                    <Link href="/blog">
+                    <Link href="https://twolifepaths.com/refund/">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Terms and Conditions
+                        Refund Policy
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="/freeGuide">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Latest News
+                        Free Guide
                     </Typography>
                     </Link>
                     
@@ -64,22 +64,22 @@ function Footer() {
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Follow Us
                     </Typography>
-                    <Link href="/newsletter">
+                    <Link href="https://www.youtube.com/@twopaths">
                                         <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Youtube
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="https://www.facebook.com/twolifepaths">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Facebook
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="https://x.com/two_pathsjake">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Twitter
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="https://www.instagram.com/twolifepaths/">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Instagram
                     </Typography>
@@ -87,9 +87,11 @@ function Footer() {
                     
                 </Grid2>
                 <Grid2 item size = {3} sx = {{justifyContent: 'center', display: 'flex'}}>
+                <Link href="https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70">
                     <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
                         Join Our Newsletter
                     </Button>
+                </Link>
                 </Grid2>
                
 
@@ -151,19 +153,19 @@ function Footer() {
                         Contact Us
                     </Typography>
                     </Link>
-                    <Link href="/about">
+                    <Link href="/aboutUs">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         About
                     </Typography>
                     </Link>
-                    <Link href="/blog">
+                    <Link href="https://twolifepaths.com/refund/">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Terms
+                        Refund Policy
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="/freeGuide">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Latest News
+                        Free Guide
                     </Typography>
                     </Link>
                     
@@ -172,22 +174,22 @@ function Footer() {
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Follow Us
                     </Typography>
-                    <Link href="/newsletter">
+                    <Link href="https://www.youtube.com/@twopaths">
                                         <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Youtube
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="https://www.facebook.com/twolifepaths">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Facebook
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="https://x.com/two_pathsjake">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Twitter
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="https://www.instagram.com/twolifepaths/">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Instagram
                     </Typography>
@@ -197,9 +199,12 @@ function Footer() {
                 </Grid2>
 
                 <Box sx = {{justifyContent: 'center', display: 'flex', marginTop: '30px'}}>
+                <Link href="https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70">
+
                     <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
                         Join Our Newsletter
                     </Button>
+                    </Link>
                 </Box>
                
 
@@ -263,14 +268,14 @@ function Footer() {
                         About
                     </Typography>
                     </Link>
-                    <Link href="/blog">
+                    <Link href="https://twolifepaths.com/refund/">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Terms and Conditions
+                        Refund Policy
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="/freeGuide">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
-                        Latest News
+                        Free Guide
                     </Typography>
                     </Link>
                     
@@ -279,22 +284,22 @@ function Footer() {
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Follow Us
                     </Typography>
-                    <Link href="/newsletter">
+                    <Link href="https://www.youtube.com/@twopaths">
                                         <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Youtube
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="https://www.facebook.com/twolifepaths">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Facebook
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="https://x.com/two_pathsjake">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Twitter
                     </Typography>
                     </Link>
-                    <Link href="/newsletter">
+                    <Link href="https://www.instagram.com/twolifepaths/">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Instagram
                     </Typography>
@@ -302,9 +307,12 @@ function Footer() {
                     
                 </Grid2>
                 <Grid2 item size = {3} sx = {{justifyContent: 'center', display: 'flex'}}>
+                <Link href="https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70">
+
                     <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
                         Join Our Newsletter
                     </Button>
+                    </Link>
                 </Grid2>
                
 

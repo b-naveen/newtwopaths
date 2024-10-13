@@ -6,6 +6,7 @@ import recover2 from "/public/images/recover2.png";
 import recover3 from "/public/images/recover3.png";
 import sanjay from "/public/images/Sanjay6.png"
 import styles from '../navBar.module.css'
+import Link from "next/link";
 
 export default function SectionOne() {
   return (
@@ -48,6 +49,7 @@ export default function SectionOne() {
             </Typography>
             <Typography fontSize="20px" fontWeight="400">
             Find out how TwoPaths has helped countless individuals regain control of their life.            </Typography>
+            <Link href = 'https://calendly.com/twolifepath'>
             <Button
               variant="outlined"
               sx={{
@@ -74,11 +76,12 @@ export default function SectionOne() {
             >
               Schedule a Free Call
             </Button>
+            </Link>
             </Box>
           <Box className={styles.imgAbout}  sx = {{width: '50vw', justifyContent: 'center', alignItems: 'center', display: 'flex', marginTop: '15px', marginLeft: '100px'}}>
             
               <Image
-                src={sanjay}
+                src={about}
                 width={400}
                 height={400}
                 alt="Picture of the author"
@@ -125,6 +128,8 @@ export default function SectionOne() {
             </Typography>
             <Typography align = 'center' fontSize="20px" fontWeight="400">
             Find out how TwoPaths has helped countless individuals regain control of their life.            </Typography>
+            <Link href = 'https://calendly.com/twolifepath'>
+
             <Button
               variant="outlined"
               sx={{
@@ -150,6 +155,8 @@ export default function SectionOne() {
             >
               Schedule a Free Call
             </Button>
+            </Link>
+
             {/* <div
             className = {styles.imgMobile}
               // sx={{
@@ -229,6 +236,8 @@ export default function SectionOne() {
             </Typography>
             <Typography align = 'center' fontSize="20px" fontWeight="400">
             Find out how TwoPaths has helped countless individuals regain control of their life.            </Typography>
+            <Link href = 'https://calendly.com/twolifepath'>
+
             <Button
               variant="outlined"
               sx={{
@@ -254,6 +263,7 @@ export default function SectionOne() {
             >
               Schedule a Free Call
             </Button>
+            </Link>
             
           </Box>
           <Box
@@ -264,11 +274,12 @@ export default function SectionOne() {
               
             >
               <Image
-                src={sanjay}
-                width={400}
-                height={400}
+                src={about}
+                width={300}
+                height={300}
                 alt="Picture of the author"
                 quality={70}
+                style = {{marginBottom: '50px'}}
                 
               />
             </div>

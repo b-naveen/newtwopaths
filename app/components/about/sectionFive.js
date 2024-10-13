@@ -4,6 +4,7 @@ import styles from "../navBar.module.css";
 import Image from "next/image";
 import sanjay5 from "/public/images/sanjay5.png";
 import leaf from "/public/images/leaf.png";
+import sanjay from "/public/images/Sanjay6.png"
 
 function SectionFive() {
   return (
@@ -12,9 +13,11 @@ function SectionFive() {
         <Box
           sx={{
             display: "flex",
-            height: "120vh",
+            // height: "120vh",
             width: "98vw",
             flexDirection: "column",
+            marginTop: '50px',
+            marginBottom: '50px'
           }}
         >
           <Box
@@ -27,11 +30,11 @@ function SectionFive() {
             <Box sx={{ width: "50vw" }}>
               <div className={styles.imgAbout}>
                 <Image
-                  src={sanjay5}
-                  width={500}
-                  height={500}
+                  src={sanjay}
+                  width={450}
+                  height={450}
                   alt="Picture of the author"
-                  quality={70}
+                  quality={100}
                 />
               </div>
               {/* <div>
@@ -105,16 +108,7 @@ function SectionFive() {
               </Typography>
             </Box>
           </Box>
-          <Divider
-            variant="inset"
-            sx={{
-              background: "rgb(8,51,57)",
-              height: "2px",
-              width: "1200px",
-              marginBottom: "50px",
-              marginTop: "-5px",
-            }}
-          />
+          
         </Box>
       </Box>
 
@@ -142,7 +136,7 @@ function SectionFive() {
             >
                Dr. Jay Bawa
             </Typography>
-            <div className={styles.imgAbout}>
+            <div className={styles.img2About}>
               <Image
                 src={sanjay5}
                 width={300}
@@ -150,7 +144,6 @@ function SectionFive() {
                 alt="Picture of the author"
                 quality={70}
               />
-                      <Divider variant="inset" sx = {{background: 'rgb(8,51,57)', height: '2px', width: '280px', marginLeft: '10px'}} />
 
             </div>
 
@@ -210,7 +203,7 @@ function SectionFive() {
             }}
           >
             <Box sx={{ width: "50vw" }}>
-              <div className={styles.imgAbout}>
+              <div className={styles.imgA3bout}>
                 <Image
                   src={sanjay5}
                   width={500}
@@ -245,7 +238,7 @@ function SectionFive() {
                 Meet
               </Typography>
               <Typography
-                fontSize={60}
+                fontSize={50}
                 fontWeight={700}
                 color="rgb(8,51,57)"
                 sx={{ marginTop: "-15px", marginBottom: "10px" }}
