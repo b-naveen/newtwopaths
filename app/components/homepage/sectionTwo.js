@@ -41,7 +41,6 @@ function SectionTwo() {
         }}
       >
         <Grid2
-          item
           size={4}
           sx={{
             display: "flex",
@@ -69,7 +68,6 @@ function SectionTwo() {
           </Typography>
         </Grid2>
         <Grid2
-          item
           size={4}
           sx={{
             display: "flex",
@@ -97,7 +95,6 @@ function SectionTwo() {
           </Typography>
         </Grid2>
         <Grid2
-          item
           size={4}
           sx={{
             display: "flex",
@@ -370,7 +367,6 @@ function SectionTwo() {
     }}
   >
     <Grid2
-      item
       size={4}
       sx={{
         display: "flex",
@@ -398,7 +394,6 @@ function SectionTwo() {
       </Typography>
     </Grid2>
     <Grid2
-      item
       size={4}
       sx={{
         display: "flex",
@@ -426,7 +421,6 @@ function SectionTwo() {
       </Typography>
     </Grid2>
     <Grid2
-      item
       size={4}
       sx={{
         display: "flex",

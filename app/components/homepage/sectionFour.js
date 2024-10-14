@@ -36,7 +36,6 @@ function SectionFour() {
       controls.start("visible");
     }
   }, [controls, inView]);
-  console.log(controls, inView);
 
   return (
     <Box>
@@ -96,7 +95,6 @@ function SectionFour() {
           </Link>
           <Grid2 container spacing={2} sx={{ width: "98vw" }}>
             <Grid2
-              item
               size={12}
               sx={{
                 display: "flex",
@@ -127,7 +125,7 @@ function SectionFour() {
                   >
                     <iframe
                       src="https://www.youtube.com/embed/m_E5ff99YFw?showinfo=0&iv_load_policy=3&controls=0"
-                      allowFullscreen
+                      allowFullScreen
                       width="500px"
                       height="280px"
                       allow="autoplay"
@@ -155,7 +153,7 @@ function SectionFour() {
                   >
                     <iframe
                       src="https://www.youtube.com/embed/MYSi6Omd280?showinfo=0&iv_load_policy=3&controls=0"
-                      allowFullscreen
+                      allowFullScreen
                       width="500px"
                       height="280px"
                       allow="autoplay"
@@ -184,7 +182,7 @@ function SectionFour() {
                   >
                     <iframe
                       src="https://www.youtube.com/embed/JR8uNsqNokU?showinfo=0&iv_load_policy=3&controls=0"
-                      allowFullscreen
+                      allowFullScreen
                       width="500px"
                       height="280px"
                       allow="autoplay"
@@ -213,7 +211,7 @@ function SectionFour() {
                   >
                     <iframe
                       src="https://www.youtube.com/embed/cXTVF1iJ3lo?showinfo=0&iv_load_policy=3&controls=0"
-                      allowFullscreen
+                      allowFullScreen
                       width="500px"
                       height="280px"
                       allow="autoplay"
@@ -314,7 +312,7 @@ function SectionFour() {
                 >
                   <iframe
                     src="https://www.youtube.com/embed/m_E5ff99YFw?showinfo=0&iv_load_policy=3&controls=0"
-                    allowFullscreen
+                    allowFullScreen
                     width="350px"
                     height="200px"
                     allow="autoplay"
@@ -341,7 +339,7 @@ function SectionFour() {
                 >
                   <iframe
                     src="https://www.youtube.com/embed/JR8uNsqNokU?showinfo=0&iv_load_policy=3&controls=0"
-                    allowFullscreen
+                    allowFullScreen
                     width="350px"
                     height="200px"
                     allow="autoplay"
@@ -369,7 +367,7 @@ function SectionFour() {
                 >
                   <iframe
                     src="https://www.youtube.com/embed/MYSi6Omd280?showinfo=0&iv_load_policy=3&controls=0"
-                    allowFullscreen
+                    allowFullScreen
                     width="350px"
                     height="200px"
                     allow="autoplay"
@@ -398,7 +396,7 @@ function SectionFour() {
                 >
                   <iframe
                     src="https://www.youtube.com/embed/cXTVF1iJ3lo?showinfo=0&iv_load_policy=3&controls=0"
-                    allowFullscreen
+                    allowFullScreen
                     width="350px"
                     height="200px"
                     allow="autoplay"
@@ -499,7 +497,7 @@ function SectionFour() {
                 >
                   <iframe
                     src="https://www.youtube.com/embed/m_E5ff99YFw?showinfo=0&iv_load_policy=3&controls=0"
-                    allowFullscreen
+                    allowFullScreen
                     width="500px"
                     height="280px"
                     allow="autoplay"
@@ -526,7 +524,7 @@ function SectionFour() {
                 >
                   <iframe
                     src="https://www.youtube.com/embed/JR8uNsqNokU?showinfo=0&iv_load_policy=3&controls=0"
-                    allowFullscreen
+                    allowFullScreen
                     width="500px"
                     height="280px"
                     allow="autoplay"
@@ -554,7 +552,7 @@ function SectionFour() {
                 >
                   <iframe
                     src="https://www.youtube.com/embed/MYSi6Omd280?showinfo=0&iv_load_policy=3&controls=0"
-                    allowFullscreen
+                    allowFullScreen
                     width="500px"
                     height="280px"
                     allow="autoplay"
@@ -583,7 +581,7 @@ function SectionFour() {
                 >
                   <iframe
                     src="https://www.youtube.com/embed/cXTVF1iJ3lo?showinfo=0&iv_load_policy=3&controls=0"
-                    allowFullscreen
+                    allowFullScreen
                     width="500px"
                     height="280px"
                     allow="autoplay"

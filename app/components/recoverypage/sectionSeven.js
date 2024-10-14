@@ -74,7 +74,8 @@ function SectionSeven() {
     infinite= {true}
     autoPlay = {true}
     disableButtonsControls = {true}
-    autoPlayInterval = '1000'
+    // autoPlayInterval = '1000'
+    animationDuration={2500}
   />
   {/* </Box> */}
   </Box>

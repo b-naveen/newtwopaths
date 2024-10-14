@@ -18,11 +18,11 @@ function SectionSeven() {
         sx = {{marginTop: '30px', display: 'flex', justifyContent: 'center', alignItems: 'center'}}
       >
         <Grid2 size={{ xs: 4, sm: 4, md: 6 }}>
-          <Image src = {cyprus.src} width = {300} height = {300}/>
+          <Image src = {cyprus.src} width = {300} height = {300} alt = 'img'/>
         </Grid2>
       
       <Grid2 size={{ xs: 4, sm: 4, md: 6 }}>
-      <Image src = {med.src} width = {300} height = {300}/>
+      <Image src = {med.src} width = {300} height = {300} alt = 'img'/>
         </Grid2>
         </Grid2>
     </Paper>

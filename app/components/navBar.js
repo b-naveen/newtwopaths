@@ -53,14 +53,12 @@ export default function ElevateAppBar(props) {
   const [scroll, setScroll] = React.useState(false)
   const onScroll = React.useCallback(event => {
     const { scrollY } = window;
-    console.log( "scrollY", scrollY);
     if(scrollY != 0){
       setScroll(true)
     }else {
       setScroll(false)
     }
 }, []);
-console.log(scroll)
 
 React.useEffect(() => {
   //add eventlistener to window

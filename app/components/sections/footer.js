@@ -9,7 +9,7 @@ function Footer() {
     <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block' } }}>
     <Box sx = {{height: '50vh', background: 'rgb(8,51,57)', padding: '50px'}}>
             <Grid2 container sx = {{display: 'flex', alignItems: 'center'}}>
-                <Grid2 item size = {3}>
+                <Grid2 size = {3}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Navigation
                     </Typography>
@@ -34,7 +34,7 @@ function Footer() {
                     </Typography>
                     </Link>
                 </Grid2>
-                <Grid2 item size = {3}>
+                <Grid2 size = {3}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Contact and Info
                     </Typography>
@@ -60,7 +60,7 @@ function Footer() {
                     </Link>
                     
                 </Grid2>
-                <Grid2 item size = {3}>
+                <Grid2 size = {3}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Follow Us
                     </Typography>
@@ -86,7 +86,7 @@ function Footer() {
                     </Link>
                     
                 </Grid2>
-                <Grid2 item size = {3} sx = {{justifyContent: 'center', display: 'flex'}}>
+                <Grid2 size = {3} sx = {{justifyContent: 'center', display: 'flex'}}>
                 <Link href="https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70">
                     <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
                         Join Our Newsletter
@@ -119,7 +119,7 @@ function Footer() {
         <Box sx={{ display: { xs: 'block', sm: 'none' } }}>
         <Box sx = {{background: 'rgb(8,51,57)', padding: '10px', marginTop: '30px'}}>
             <Grid2 container sx = {{display: 'flex', alignItems: 'center'}}>
-                <Grid2 item size = {4}>
+                <Grid2  size = {4}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Navigation
                     </Typography>
@@ -144,7 +144,7 @@ function Footer() {
                     </Typography>
                     </Link>
                 </Grid2>
-                <Grid2 item size = {4} sx = {{paddingLeft: '10px'}}>
+                <Grid2  size = {4} sx = {{paddingLeft: '10px'}}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Info
                     </Typography>
@@ -170,7 +170,7 @@ function Footer() {
                     </Link>
                     
                 </Grid2>
-                <Grid2 item size = {4}>
+                <Grid2  size = {4}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Follow Us
                     </Typography>
@@ -229,7 +229,7 @@ function Footer() {
         <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none' } }}>
         <Box sx = {{background: 'rgb(8,51,57)', padding: '50px'}}>
             <Grid2 container sx = {{display: 'flex', alignItems: 'center'}}>
-                <Grid2 item size = {3}>
+                <Grid2  size = {3}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Navigation
                     </Typography>
@@ -254,7 +254,7 @@ function Footer() {
                     </Typography>
                     </Link>
                 </Grid2>
-                <Grid2 item size = {3}>
+                <Grid2  size = {3}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Contact and Info
                     </Typography>
@@ -280,7 +280,7 @@ function Footer() {
                     </Link>
                     
                 </Grid2>
-                <Grid2 item size = {3}>
+                <Grid2  size = {3}>
                     <Typography color= 'White' fontSize = {22} fontWeight= {700} sx = {{marginBottom: '20px'}}>
                         Follow Us
                     </Typography>
@@ -306,7 +306,7 @@ function Footer() {
                     </Link>
                     
                 </Grid2>
-                <Grid2 item size = {3} sx = {{justifyContent: 'center', display: 'flex'}}>
+                <Grid2  size = {3} sx = {{justifyContent: 'center', display: 'flex'}}>
                 <Link href="https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70">
 
                     <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>

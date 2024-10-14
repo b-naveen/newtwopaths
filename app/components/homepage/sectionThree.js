@@ -84,7 +84,6 @@ function SectionThree() {
           }}
         >
           <Grid2
-            item
             size={4}
             sx={{
               display: "flex",
@@ -115,7 +114,7 @@ function SectionThree() {
               to your life.{" "}
             </Typography>
           </Grid2>
-          <Grid2 item size={8} sx= {{display:'flex', justifyContent: 'center', flexDirection: 'column', alignItems: 'center', paddingTop: '50px', paddingBottom: '50px'}}>
+          <Grid2  size={8} sx= {{display:'flex', justifyContent: 'center', flexDirection: 'column', alignItems: 'center', paddingTop: '50px', paddingBottom: '50px'}}>
             <Paper elevation= {5} sx={{ width: "50vw", borderRadius: '30px', padding: '30px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 01</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Assessment </Typography>
@@ -351,7 +350,6 @@ function SectionThree() {
           }}
         >
           <Grid2
-            item
             size={4}
             sx={{
               display: "flex",
@@ -382,7 +380,7 @@ function SectionThree() {
               to your life.{" "}
             </Typography>
           </Grid2>
-          <Grid2 item size={8} sx= {{display:'flex', justifyContent: 'center', flexDirection: 'column', alignItems: 'center'}}>
+          <Grid2  size={8} sx= {{display:'flex', justifyContent: 'center', flexDirection: 'column', alignItems: 'center'}}>
             <Paper elevation= {5} sx={{ borderRadius: '30px', padding: '30px', marginTop: '0px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 01</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Assessment </Typography>

@@ -7,6 +7,7 @@ import CssBaseline from "@mui/material/CssBaseline";
 import NavBar from './components/navBar'
 import Footer from "./components/sections/footer";
 import Head from 'next/head'
+import { Analytics } from "@vercel/analytics/react"
 
 export const metadata = {
   title: "Create Next App",
@@ -24,6 +25,7 @@ export default function RootLayout({ children }) {
         {/* <meta name="viewport" content="width=device-width, initial-scale=0.1"/> */}
         <ThemeProvider theme={theme}>
         <CssBaseline />
+        <Analytics/>
         <NavBar/>
         {children}
         <Footer/>
