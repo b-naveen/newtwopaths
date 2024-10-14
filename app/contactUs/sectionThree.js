@@ -104,9 +104,9 @@ export default function SectionThree() {
             </div>
 
             <div className="mb-5" style = {{fontSize: '22px'}}>
-              <label htmlFor="email_address" className="sr-only" style ={{marginLeft: '20px'}}>
+              {/* <label htmlFor="email_address" className="sr-only" style ={{marginLeft: '20px'}}>
                 Email Address
-              </label>
+              </label> */}
               <input
                 id="email_address"
                 type="email"
