@@ -6,7 +6,7 @@ import DateComponent from "./date";
 import { urlForImage } from "@/sanity/lib/utils";
 
 import { sanityFetch } from "@/sanity/lib/fetch";
-import { moreStoriesQuery } from "@/sanity/lib/queries";
+import { moreq, moreStoriesQuery, postQuery } from "@/sanity/lib/queries";
 import { Box, Grid2, Paper, Typography } from "@mui/material";
 import Image from "next/image";
 
@@ -14,14 +14,16 @@ export default async function MoreStories(params: {
   skip: string;
   limit: number;
 }) {
-  const data = await sanityFetch({ query: moreStoriesQuery, params });
+  const data = await sanityFetch({ query: moreStoriesQuery, params});
+  // const data = await sanityFetch({ query: moreq, params});
 
+  // console.log(data1)
   return (
     <>
     <Box>
     <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block' } }}>
       <Grid2 container sx = {{display: 'flex', justifyContent: 'center'}}>
-        {data?.map((post) => {
+        {data?.map((post:any) => {
           const { _id, title, slug, coverImage, excerpt, author, date } = post;
           return (
             <Link key = {_id} href={`/blog/posts/${slug}`} className="group mb-5 block">
@@ -88,7 +90,7 @@ export default async function MoreStories(params: {
 
       <Box sx={{ display: { xs: 'block', sm: 'none' } }}>
       <Grid2 container sx = {{display: 'flex', justifyContent: 'center'}}>
-        {data?.map((post) => {
+        {data?.map((post:any) => {
           const { _id, title, slug, coverImage, excerpt, author, date } = post;
           return (
             <Link key = {_id} href={`/blog/posts/${slug}`} className="group mb-5 block">
@@ -155,7 +157,7 @@ export default async function MoreStories(params: {
 
       <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none' } }}>
       <Grid2 container sx = {{display: 'flex', justifyContent: 'center', marginTop: '50px'}}>
-        {data?.map((post) => {
+        {data?.map((post:any) => {
           const { _id, title, slug, coverImage, excerpt, author, date } = post;
           return (
             <Link key = {_id} href={`/blog/posts/${slug}`} className="group mb-5 block">

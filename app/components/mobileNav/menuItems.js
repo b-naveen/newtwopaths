@@ -131,6 +131,27 @@ function MenuItems() {
                   Free Guide
                 </Button>    
                 </Link>         
+                <Link href="/donations">   
+                <Button
+                  variant="text"
+                  sx={{
+                    borderRadius: "30px",
+                    color: "rgb(87, 87, 87)",
+                    textTransform: "none",
+                    fontWeight: "300",
+                    fontSize: "18px",
+                    paddingRight: '35px',
+                    "&:hover": {
+                      backgroundColor: "transparent",
+                      color: "green",
+                      textDecoration: "underline",
+                      textUnderlineOffset: "10px",
+                    },
+                  }}
+                >
+                  Donate
+                </Button>    
+                </Link>         
                 <Link href="/contactUs">      
                 <Button
                   variant="outlined"

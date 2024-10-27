@@ -94,7 +94,7 @@ if(scroll === true){
               sx={{ width: "100vw" }}
             >
               <Grid2
-                size={3}
+                size={2}
                 sx={{
                   display: "flex",
                   flexDirection: "rows",
@@ -121,7 +121,7 @@ if(scroll === true){
                 </Link>
               </Grid2>
               <Grid2
-                size={9}
+                size={10}
                 sx={{ display: "flex", justifyContent: "flex-end", alignItems: 'center' }}
               >
                 <Link href="/">
@@ -248,6 +248,27 @@ if(scroll === true){
                   }}
                 >
                   Free Guide
+                </Button>    
+                </Link>         
+                <Link href="/donations">   
+                <Button
+                  variant="text"
+                  sx={{
+                    borderRadius: "30px",
+                    color: "rgb(87, 87, 87)",
+                    textTransform: "none",
+                    fontWeight: "300",
+                    fontSize: "18px",
+                    paddingRight: '35px',
+                    "&:hover": {
+                      backgroundColor: "transparent",
+                      color: "green",
+                      textDecoration: "underline",
+                      textUnderlineOffset: "10px",
+                    },
+                  }}
+                >
+                  Donate
                 </Button>    
                 </Link>         
                 <Link href="/contactUs">      
