@@ -12,7 +12,7 @@ import { Metadata } from "next";
 
 export const metadata = {
   title: "Two Paths",
-  description: "Healing through suffering",
+  // description: "Healing through suffering",
 };
 
 export default function RootLayout({ children }) {

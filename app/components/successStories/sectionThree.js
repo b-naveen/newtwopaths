@@ -26,6 +26,21 @@ import ben11 from '/public/images/test2/12.jpg'
 import ben12 from '/public/images/test2/13.jpg'
 import ben13 from '/public/images/test2/14.jpg'
 import ben14 from '/public/images/test2/15.jpg'
+import ooo1 from '/public/images/test3/ooo1.jpg'
+import ooo2 from '/public/images/test3/ooo2.jpg'
+import ooo3 from '/public/images/test3/ooo3.jpg'
+import ooo4 from '/public/images/test3/ooo4.jpg'
+import ooo5 from '/public/images/test3/ooo5.jpg'
+import ooo6 from '/public/images/test3/ooo6.jpg'
+import ooo7 from '/public/images/test3/ooo7.jpg'
+import ooo8 from '/public/images/test3/ooo8.jpg'
+import ooo9 from '/public/images/test3/ooo9.jpg'
+import ooo10 from '/public/images/test3/ooo10.jpg'
+import ooo11 from '/public/images/test3/ooo11.jpg'
+import ooo12 from '/public/images/test3/ooo12.jpg'
+import ooo13 from '/public/images/test3/ooo13.jpg'
+import ooo14 from '/public/images/test3/ooo14.jpg'
+
 
 
 const responsive = {
@@ -65,7 +80,8 @@ const responsive = {
     width = {400}
     height = {400}
     alt = 'text'
-    />
+    />,
+   
   ]
 
   const items1 = [
@@ -95,6 +111,36 @@ const responsive = {
     />,
     <Image key = '10'
     src= {ben5.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'a'
+    src= {ooo1.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'b'
+    src= {ooo2.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'c'
+    src= {ooo3.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'f'
+    src= {ooo4.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'e'
+    src= {ooo5.src}
     width = {400}
     height = {400}
     alt = 'text'
@@ -131,6 +177,36 @@ const responsive = {
     width = {400}
     height = {400}
     alt = 'text'
+    />,
+    <Image key = 'k'
+    src= {ooo6.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'j'
+    src= {ooo7.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'i'
+    src= {ooo8.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'h'
+    src= {ooo9.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'g'
+    src= {ooo10.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
     />
   ]
 
@@ -164,7 +240,32 @@ const responsive = {
     width = {400}
     height = {400}
     alt = 'text'
-    />
+    />,
+    <Image key = 'w'
+    src= {ooo11.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'v'
+    src= {ooo12.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'y'
+    src= {ooo13.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'x'
+    src= {ooo14.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    
   ]
 
 function SectionThree() {

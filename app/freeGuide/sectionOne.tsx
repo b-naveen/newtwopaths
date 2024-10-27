@@ -64,7 +64,7 @@ function SectionOne({}: Props) {
             const datas = await response.json();
             if (datas.status >= 400) {
               setStatus(datas.status);
-              setMessage("Error joining the newsletter. You can directly contact me at github@ebraj.");
+              setMessage("Email already exists");
               setTimeout(() => {
                 setMessage("");
                 setButtonDisabled(false);
@@ -84,7 +84,7 @@ function SectionOne({}: Props) {
             setTotalCounts(400);
           } catch (error) {
             setStatus(500);
-            setMessage("Error joining the newsletter. You can directly contact me at github@ebraj.");
+            setMessage("Email already exists.");
             setTimeout(() => {
               setMessage("");
               setButtonDisabled(false);
