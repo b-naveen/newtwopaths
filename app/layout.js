@@ -12,7 +12,7 @@ import { Metadata } from "next";
 
 export const metadata = {
   title: "Two Paths",
-  // description: "Healing through suffering",
+  description: "Get personalised practitioner-led treatment to optimise your health and address chronic conditions, all remotely.",
 };
 
 export default function RootLayout({ children }) {

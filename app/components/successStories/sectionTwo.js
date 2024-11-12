@@ -6,7 +6,7 @@ import testi2 from "/public/images/testi2.jpg";
 import testi3 from "/public/images/testi3.jpg";
 import testi4 from "/public/images/testi4.jpg";
 import testi5 from "/public/images/testi5.jpg";
-import testi6 from "/public/images/testi6.jpg";
+import testi6 from "/public/images/dana.jpg";
 import Image from "next/image";
 import PlayArrowIcon from "@mui/icons-material/PlayArrow";
 
@@ -15,7 +15,7 @@ const video2 = "https://www.youtube.com/embed/UKiIClxasvc";
 const video3 = "https://www.youtube.com/embed/9HneQvoPMxQ"
 const video4 = "https://www.youtube.com/embed/Ub2NlP6f_nE"
 const video5 = "https://www.youtube.com/embed/RyVf18ssHAU"
-const video6 = "https://www.youtube.com/embed/8zuDYiZuwA4"
+const video6 = "https://www.youtube.com/embed/MsO3OFTsYR8"
 
 function SectionTwo() {
   const [video, setVideo] = useState(

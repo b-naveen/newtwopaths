@@ -43,12 +43,12 @@ function Footer() {
                         Contact Us
                     </Typography>
                     </Link>
-                    <Link href="/about">
+                    <Link href="/aboutUs">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         About
                     </Typography>
                     </Link>
-                    <Link href="https://twolifepaths.com/refund/">
+                    <Link href="/refund">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Refund Policy
                     </Typography>
@@ -158,7 +158,7 @@ function Footer() {
                         About
                     </Typography>
                     </Link>
-                    <Link href="https://twolifepaths.com/refund/">
+                    <Link href="/refund">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Refund Policy
                     </Typography>
@@ -263,12 +263,12 @@ function Footer() {
                         Contact Us
                     </Typography>
                     </Link>
-                    <Link href="/about">
+                    <Link href="/aboutUs">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         About
                     </Typography>
                     </Link>
-                    <Link href="https://twolifepaths.com/refund/">
+                    <Link href="/refund">
                     <Typography color= 'White' fontSize = {18} fontWeight= {300}>
                         Refund Policy
                     </Typography>

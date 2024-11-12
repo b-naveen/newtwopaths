@@ -21,7 +21,7 @@ function SectionThree() {
           paddingRight: "10px",
         }}
       >
-        <Paper elevation={0} sx = {{borderRadius: '30px', padding: '30px', borderColor: 'white'}}>
+        <Paper elevation={0} sx = {{borderRadius: '30px', padding: '00px', borderColor: 'white'}}>
         <VpnLockIcon
           style={{
             color: "rgb(8,51,57)",
@@ -69,8 +69,8 @@ function SectionThree() {
         </Typography>
         </Paper>
       </Box>
-      <Box sx={{ width: "50vw", paddingRight: '120px' }}>
-        <Paper elevation={9} sx = {{borderRadius: '30px', padding: '30px'}}>
+      <Box sx={{ width: "50vw", paddingRight: '90px' }}>
+        <Paper elevation={9} sx = {{borderRadius: '30px', padding: '30px', marginTop: '-30px'}}>
         <PsychologyAltIcon
           style={{
             color: "rgb(8,51,57)",

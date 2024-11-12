@@ -36,7 +36,7 @@ export default function SectionOne() {
                                 height: "95vh",
                                 flexDirection: "column",
 
-                                paddingLeft: "80px",
+                                paddingLeft: "130px",
                                 // paddingRight: "120px",
                                 //   position: "absolute",
                             }}
