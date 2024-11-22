@@ -9,6 +9,7 @@ import testi5 from "/public/images/testi5.jpg";
 import testi6 from "/public/images/dana.jpg";
 import Image from "next/image";
 import PlayArrowIcon from "@mui/icons-material/PlayArrow";
+import { useScroll, useTransform, motion, useAnimation } from "framer-motion";
 
 const video1 = "https://www.youtube.com/embed/8zuDYiZuwA4";
 const video2 = "https://www.youtube.com/embed/UKiIClxasvc";
@@ -67,6 +68,16 @@ function SectionTwo() {
         their life.{" "}
       </Typography> */}
       <Box sx={{ display: "flex" }}>
+      <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
         <Paper elevation = {9} sx={{ borderRadius: "30px", overflow: "hidden" }}>
           <iframe
             src={video}
@@ -76,6 +87,17 @@ function SectionTwo() {
             allow="autoplay"
           />
         </Paper>
+        </motion.div>
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 1 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: 70 },
+                  }}
+                >
         <Box
           sx={{
             display: "flex",
@@ -251,6 +273,7 @@ function SectionTwo() {
             </Paper>
           </Box>
         </Box>
+        </motion.div>
       </Box>
       </Box>
       </Box>
@@ -296,6 +319,16 @@ function SectionTwo() {
       </Typography> */}
       <Box sx={{ display: "flex", flexDirection: 'column' }}>
         <Box>
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
         <Paper elevation = {9} sx={{ borderRadius: "30px", overflow: "hidden", margin: '20px' }}>
           <iframe
             src={video}
@@ -305,7 +338,18 @@ function SectionTwo() {
             allow="autoplay"
           />
         </Paper>
+        </motion.div>
         </Box>
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 1 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
         <Box
           sx={{
             display: "flex",
@@ -481,6 +525,7 @@ function SectionTwo() {
             </Paper>
           </Box>
         </Box>
+        </motion.div>
       </Box>
       </Box>
       </Box>
@@ -526,6 +571,16 @@ function SectionTwo() {
       </Typography> */}
       <Box sx={{ display: "flex", flexDirection: 'column' }}>
         <Box>
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
         <Paper elevation = {9} sx={{ borderRadius: "30px", overflow: "hidden", margin: '30px' }}>
           <iframe
             src={video}
@@ -535,7 +590,19 @@ function SectionTwo() {
             allow="autoplay"
           />
         </Paper>
+        </motion.div>
+
         </Box>
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
         <Box
           sx={{
             display: "flex",
@@ -713,6 +780,7 @@ function SectionTwo() {
             </Paper>
           </Box>
         </Box>
+        </motion.div>
       </Box>
       </Box>
       </Box>

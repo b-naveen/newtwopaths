@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import useWeb3Forms from "@web3forms/react";
 import { Box, Paper, Typography } from "@mui/material";
+import Image from "next/image";
 
 export default function SectionThree() {
   const {
@@ -186,6 +187,21 @@ export default function SectionThree() {
                 "Send Message"
               )}
             </button>
+            <Box sx = {{display: 'flex', marginTop: '10px', justifyContent: 'center'}}>
+                    <a target="_blank" href="https://www.instagram.com/twolifepaths/" rel="noopener noreferrer">
+      <Image src="/images/instagram.gif" height={60} width={60} />
+    </a>
+    <a target="_blank" href="https://www.facebook.com/twolifepaths" rel="noopener noreferrer">
+      <Image src="/images/facebook.gif" height={60} width={60} />
+    </a>
+
+    <a target="_blank" href="https://x.com/two_pathsjake" rel="noopener noreferrer">
+      <Image src="/images/twitter.gif" height={60} width={60} />
+    </a>
+    <a target="_blank" href="https://www.linkedin.com/in/twolifepaths/" rel="noopener noreferrer">
+      <Image src="/images/linkdin.gif" height={60} width={60} />
+    </a>
+                    </Box>
           </form>
 
           {isSubmitSuccessful && isSuccess && (

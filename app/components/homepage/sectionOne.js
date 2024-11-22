@@ -1,3 +1,4 @@
+// "use client"
 import Image from "next/image";
 import localFont from "next/font/local";
 import { Box, Button, Grid2, Paper, Typography } from "@mui/material";
@@ -6,7 +7,19 @@ import leaf from "/public/images/leaf.png";
 import styles from '../navBar.module.css'
 import sanjay2 from '/public/images/sanjay2.png'
 import Link from "next/link";
+
+
 export default function SectionOne() {
+
+  // const controls = useAnimation();
+  // const ref = useRef(null);
+  // const inView = useInView(ref);
+  // useEffect(() => {
+  //   if (inView) {
+  //     controls.start("visible");
+  //   }
+  // }, [controls, inView]);
+
   return (
     <Box>
     <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block' } }}>
@@ -24,6 +37,7 @@ export default function SectionOne() {
         Humanli
       </Typography> */}
         <Box  sx = {{width: '97vw',display: 'flex', flexDirection: 'row'}}>
+       
           <Box
             sx={{
               display: "flex",
@@ -37,6 +51,7 @@ export default function SectionOne() {
               width:'40vw'
             }}
           >
+           
             <Typography fontSize="40px" fontWeight="400" color="rgb(8,51,57)">
               Welcome to
             </Typography>
@@ -76,6 +91,7 @@ export default function SectionOne() {
             </Button>
             </Link>
           </Box>
+
           <Box  sx = {{width: '57vw', height: '95vh', display: 'flex'}}>
             <Box
             sx = {{marginLeft: '220px', marginTop: 'auto', position: 'relative'}}
@@ -87,6 +103,7 @@ export default function SectionOne() {
               //   zIndex: "1000",
               // }}
             >
+              
               <Image
                 src={sanjay2}
                 width={500}

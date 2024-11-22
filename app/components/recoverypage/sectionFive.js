@@ -1,7 +1,9 @@
+"use client"
 import { Box, Button, Paper, Typography } from "@mui/material";
 import React from "react";
 import TaskAltIcon from "@mui/icons-material/TaskAlt";
 import Link from "next/link";
+import { useScroll, useTransform, motion, useAnimation } from "framer-motion";
 
 function SectionFive() {
   return (
@@ -43,6 +45,16 @@ function SectionFive() {
           personalised and include any combination of the following:{" "}
         </Typography>
         <Box sx={{ display: "flex" }}>
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: -100 },
+                  }}
+                >
           <Paper
           elevation = {9}
             sx={{
@@ -166,6 +178,17 @@ function SectionFive() {
               </Typography>
             </Box>
           </Paper>
+          </motion.div>
+          <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: 100 },
+                  }}
+                >
           <Paper
           elevation = {9}
             sx={{
@@ -288,6 +311,7 @@ function SectionFive() {
               </Typography>
             </Box>
           </Paper>
+          </motion.div>
         </Box>
         <Link href = '/pricing'>
             <Button
@@ -364,6 +388,16 @@ function SectionFive() {
       personalised and include any combination of the following:{" "}
     </Typography>
     <Box sx={{ display: "flex", flexDirection: 'column' }}>
+    <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: -100 },
+                  }}
+                >
       <Paper
       elevation = {9}
         sx={{
@@ -486,6 +520,17 @@ function SectionFive() {
           </Typography>
         </Box>
       </Paper>
+      </motion.div>
+      <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: 100 },
+                  }}
+                >
       <Paper
       elevation = {9}
         sx={{
@@ -607,6 +652,7 @@ function SectionFive() {
           </Typography>
         </Box>
       </Paper>
+      </motion.div>
     </Box>
     <Link href = '/pricing'>
             <Button
@@ -678,6 +724,16 @@ function SectionFive() {
       personalised and include any combination of the following:{" "}
     </Typography>
     <Box sx={{ display: "flex" }}>
+    <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: -100 },
+                  }}
+                >
       <Paper
       elevation = {9}
         sx={{
@@ -801,6 +857,17 @@ function SectionFive() {
           </Typography>
         </Box>
       </Paper>
+      </motion.div>
+      <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: 100 },
+                  }}
+                >
       <Paper
       elevation = {9}
         sx={{
@@ -923,6 +990,7 @@ function SectionFive() {
           </Typography>
         </Box>
       </Paper>
+      </motion.div>
     </Box>
     <Link href = '/pricing'>
             <Button

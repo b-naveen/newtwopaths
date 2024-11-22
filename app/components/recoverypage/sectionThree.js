@@ -1,7 +1,9 @@
+"use client"
 import { Box, Paper, Typography } from "@mui/material";
 import React from "react";
 import VpnLockIcon from "@mui/icons-material/VpnLock";
 import PsychologyAltIcon from '@mui/icons-material/PsychologyAlt'; 
+import { useScroll, useTransform, motion, useAnimation } from "framer-motion";
 
 function SectionThree() {
   return (
@@ -70,6 +72,16 @@ function SectionThree() {
         </Paper>
       </Box>
       <Box sx={{ width: "50vw", paddingRight: '90px' }}>
+      <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: 100 },
+                  }}
+                >
         <Paper elevation={9} sx = {{borderRadius: '30px', padding: '30px', marginTop: '-30px'}}>
         <PsychologyAltIcon
           style={{
@@ -88,7 +100,7 @@ function SectionThree() {
           Why TwoPaths?
         </Typography>
           <Typography fontSize={18} fontWeight={300} color="rgb(87, 87, 87)">
-            My name is Dr. Jay Bawa and I’m a Certified Function Medicine
+            My name is Dr. Sanjay Bawa and I’m a Certified Function Medicine
             Practitioner (Psychoneuroimmunology PNI).at Medinstitute in Cyprus.
             I have studied under the worlds top parasitologist and have a unique
             handle on the root causes of Dis-ease that many don’t. I have a
@@ -121,6 +133,7 @@ function SectionThree() {
 My plan will show you how. And the best part is, it’s easily accessible from the comfort of your home—with plenty of support so you’ll know you’re doing the right things to achieve best results. This will save you years of frustration and thousands of dollars.
         </Typography>
         </Paper>
+        </motion.div>
       </Box>
       </Box>
       </Box>
@@ -187,6 +200,16 @@ My plan will show you how. And the best part is, it’s easily accessible from t
     </Paper>
   </Box>
   <Box sx={{ display: 'flex', justifyContent: 'center', alignItems: 'center'}}>
+  <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
     <Paper elevation={9} sx = {{borderRadius: '30px', padding: '20px', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center'}}>
     <PsychologyAltIcon
       style={{
@@ -205,7 +228,7 @@ My plan will show you how. And the best part is, it’s easily accessible from t
       Why TwoPaths?
     </Typography>
       <Typography fontSize={18} fontWeight={300} color="rgb(87, 87, 87)">
-        My name is Dr. Jay Bawa and I’m a Certified Function Medicine
+        My name is Dr. Sanjay Bawa and I’m a Certified Function Medicine
         Practitioner (Psychoneuroimmunology PNI).at Medinstitute in Cyprus.
         I have studied under the worlds top parasitologist and have a unique
         handle on the root causes of Dis-ease that many don’t. I have a
@@ -238,6 +261,7 @@ My plan will show you how. And the best part is, it’s easily accessible from t
 My plan will show you how. And the best part is, it’s easily accessible from the comfort of your home—with plenty of support so you’ll know you’re doing the right things to achieve best results. This will save you years of frustration and thousands of dollars.
     </Typography>
     </Paper>
+    </motion.div>
   </Box>
   </Box>
   </Box>
@@ -304,6 +328,16 @@ My plan will show you how. And the best part is, it’s easily accessible from t
     </Paper>
   </Box>
   <Box sx={{ width: "50vw", paddingRight: '20px' }}>
+  <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
     <Paper elevation={9} sx = {{borderRadius: '30px', padding: '30px'}}>
     <PsychologyAltIcon
       style={{
@@ -322,7 +356,7 @@ My plan will show you how. And the best part is, it’s easily accessible from t
       Why TwoPaths?
     </Typography>
       <Typography fontSize={18} fontWeight={300} color="rgb(87, 87, 87)">
-        My name is Dr. Jay Bawa and I’m a Certified Function Medicine
+        My name is Dr. Sanjay Bawa and I’m a Certified Function Medicine
         Practitioner (Psychoneuroimmunology PNI).at Medinstitute in Cyprus.
         I have studied under the worlds top parasitologist and have a unique
         handle on the root causes of Dis-ease that many don’t. I have a
@@ -355,6 +389,7 @@ My plan will show you how. And the best part is, it’s easily accessible from t
 My plan will show you how. And the best part is, it’s easily accessible from the comfort of your home—with plenty of support so you’ll know you’re doing the right things to achieve best results. This will save you years of frustration and thousands of dollars.
     </Typography>
     </Paper>
+    </motion.div>
   </Box>
   </Box>
   </Box>

@@ -1,5 +1,7 @@
+"use client"
 import { Box, Paper, Typography } from "@mui/material";
 import React from "react";
+import { useScroll, useTransform, motion, useAnimation } from "framer-motion";
 
 function SectionFour() {
   return (
@@ -23,6 +25,16 @@ function SectionFour() {
           display: 'flex'
         }}
       >
+         <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: -100 },
+                  }}
+                >
         <Paper elevation = {9} sx = {{width:'50vw', padding: '20px', borderRadius: '30px', marginRight: '30px'}}>
         <Typography
           fontSize={28}
@@ -58,6 +70,7 @@ function SectionFour() {
           Finally Get Unstuck On Your Journey!â€
         </Typography>
         </Paper>
+        </motion.div>
         <Box sx = {{width:'50vw'}}>
         <Typography
           fontSize={28}
@@ -89,6 +102,7 @@ Well, enough is enough! Itâ€™s time to take healing back into your own hands. Iâ
         </Typography>
         </Box>
       </Paper>
+     
     </Box>
     </Box>
 
@@ -112,6 +126,16 @@ Well, enough is enough! Itâ€™s time to take healing back into your own hands. Iâ
           flexDirection: 'column'
         }}
       >
+         <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
         <Paper elevation = {9} sx = {{padding: '20px', borderRadius: '30px'}}>
         <Typography
           fontSize={24}
@@ -147,6 +171,7 @@ Well, enough is enough! Itâ€™s time to take healing back into your own hands. Iâ
           Finally Get Unstuck On Your Journey!â€
         </Typography>
         </Paper>
+        </motion.div>
         <Box sx = {{padding: '10px'}}>
         <Typography
           fontSize={24}
@@ -201,6 +226,16 @@ Well, enough is enough! Itâ€™s time to take healing back into your own hands. Iâ
           flexDirection: 'column'
         }}
       >
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
         <Paper elevation = {9} sx = {{padding: '20px', borderRadius: '30px'}}>
         <Typography
           fontSize={24}
@@ -236,6 +271,7 @@ Well, enough is enough! Itâ€™s time to take healing back into your own hands. Iâ
           Finally Get Unstuck On Your Journey!â€
         </Typography>
         </Paper>
+        </motion.div>
         <Box sx = {{padding: '10px'}}>
         <Typography
           fontSize={24}

@@ -1,8 +1,10 @@
+"use client"
 import { Box, Divider, Typography } from "@mui/material";
 import Image from "next/image";
 import React from "react";
 import person from "/public/images/sanjay5.png";
 import TaskAltIcon from "@mui/icons-material/TaskAlt";
+import { useScroll, useTransform, motion, useAnimation } from "framer-motion";
 
 function SectionTwo() {
   return (
@@ -45,6 +47,16 @@ function SectionTwo() {
           flexDirection: "column",
         }}
       >
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: 120 },
+                  }}
+                >
         <Typography fontSize="40px" fontWeight="300" color="rgb(8,51,57)">
           Our Recovery Plan
         </Typography>
@@ -56,6 +68,17 @@ function SectionTwo() {
         >
           Precision Health
         </Typography>
+        </motion.div>
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 1.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: 120 },
+                  }}
+                >
         <Typography
           fontSize={20}
           fontWeight={300}
@@ -65,9 +88,21 @@ function SectionTwo() {
           Health is an individual journey, therefore our services are entirely
           personalised and include any combination of the following:{" "}
         </Typography>
+        </motion.div>
         <Box sx = {{display: 'flex'}}>
         <Box sx = {{width: '40vw', marginRight: '20px'}}>
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 2 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: 120 },
+                  }}
+                >
         <Box sx={{ display: "flex", alignItems: "center", marginTop: "20px" }}>
+        
           <TaskAltIcon style={{ color: "rgb(8,51,57)", fontSize: "30", marginRight: '10px' }} />
           <Typography fontSize="18px" fontWeight="300" color="rgb(87, 87, 87)">
           12 or 24 week Two Paths step by step plan to recovery
@@ -102,7 +137,9 @@ function SectionTwo() {
           <Typography fontSize="18px" fontWeight="300" color="rgb(87, 87, 87)">
           Access to our GLOBAL database of specialists who operate INDEPENDENT of governments and pharmaceutical company influence
           </Typography>
+          
         </Box>
+        </motion.div>
         </Box>
         </Box>
       </Box>
@@ -250,29 +287,63 @@ function SectionTwo() {
           flexDirection: "column",
         }}
       >
-        <Typography fontSize="30px" fontWeight="300" color="rgb(8,51,57)">
+        
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: 120 },
+                  }}
+                >
+        <Typography fontSize="40px" fontWeight="300" color="rgb(8,51,57)">
           Our Recovery Plan
         </Typography>
         <Typography
-          fontSize="45px"
+          fontSize="55px"
           fontWeight="700"
           color="rgb(8,51,57)"
           sx={{ lineHeight: "50px", paddingBottom: "20px" }}
         >
           Precision Health
         </Typography>
+        </motion.div>
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 1.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: 120 },
+                  }}
+                >
         <Typography
           fontSize={20}
           fontWeight={300}
           align="left"
-          sx={{ color: "rgb(87, 87, 87)", marginTop: "10px"}}
+          sx={{ color: "rgb(87, 87, 87)", marginTop: "10px", width: "28vw" }}
         >
           Health is an individual journey, therefore our services are entirely
           personalised and include any combination of the following:{" "}
         </Typography>
+        </motion.div>
         <Box sx = {{display: 'flex'}}>
-        <Box sx = {{marginRight: '0px'}}>
+        <Box sx = {{width: '40vw', marginRight: '20px'}}>
+        <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 2 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: 120 },
+                  }}
+                >
         <Box sx={{ display: "flex", alignItems: "center", marginTop: "20px" }}>
+        
           <TaskAltIcon style={{ color: "rgb(8,51,57)", fontSize: "30", marginRight: '10px' }} />
           <Typography fontSize="18px" fontWeight="300" color="rgb(87, 87, 87)">
           12 or 24 week Two Paths step by step plan to recovery
@@ -307,7 +378,9 @@ function SectionTwo() {
           <Typography fontSize="18px" fontWeight="300" color="rgb(87, 87, 87)">
           Access to our GLOBAL database of specialists who operate INDEPENDENT of governments and pharmaceutical company influence
           </Typography>
+          
         </Box>
+        </motion.div>
         </Box>
         </Box>
       </Box>

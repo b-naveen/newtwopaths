@@ -1,12 +1,23 @@
+"use client"
 import { Box, Button, Paper, Typography } from "@mui/material";
 import Link from "next/link";
 import React from "react";
+import { useScroll, useTransform, motion, useAnimation } from "framer-motion";
 
 function SectionSix() {
   return (
     <Box>
     <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block' } }}>
-
+    <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.75 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
       <Paper sx={{ borderRadius: "30px", background: "#e6ffe6", display: 'flex', padding: '50px', margin: '30px' }}>
       <Box sx = {{width: '60vw', display: 'flex', flexDirection: 'column', paddingLeft: '70px'}}>
       <Typography fontSize="40px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', marginBottom: '30px'}}>
@@ -48,9 +59,20 @@ function SectionSix() {
             </Link>
             </Box>
       </Paper>
+      </motion.div>
     </Box>
-    <Box sx={{ display: { xs: 'block', sm: 'none', marginTop: '30px' } }}>
 
+    <Box sx={{ display: { xs: 'block', sm: 'none', marginTop: '30px' } }}>
+    <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.75 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
       <Paper sx={{ borderRadius: "30px", background: "#e6ffe6", display: 'flex', justifyContent: 'center', alignItems: 'center', flexDirection: 'column', padding: '20px', margin: '3px' }}>
       <Box sx = {{display: 'flex', flexDirection: 'column'}}>
       <Typography align = 'center' fontSize="40px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', marginBottom: '30px'}}>
@@ -91,9 +113,20 @@ function SectionSix() {
             </Link>
 
       </Paper>
+      </motion.div>
+
     </Box>
     <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none', marginTop: '100px' } }}>
-
+    <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.75 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
       <Paper sx={{ borderRadius: "30px", background: "#e6ffe6", display: 'flex', padding: '50px', margin: '30px' }}>
       <Box sx = {{width: '60vw', display: 'flex', flexDirection: 'column', paddingLeft: '0px'}}>
       <Typography fontSize="40px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', marginBottom: '30px'}}>
@@ -136,6 +169,7 @@ function SectionSix() {
             </Link>
             </Box>
       </Paper>
+      </motion.div>
     </Box>
     
     </Box>

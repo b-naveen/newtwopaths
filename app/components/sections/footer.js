@@ -86,12 +86,28 @@ function Footer() {
                     </Link>
                     
                 </Grid2>
-                <Grid2 size = {3} sx = {{justifyContent: 'center', display: 'flex'}}>
+                <Grid2 size = {3} sx = {{justifyContent: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
                 <Link href="https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70">
                     <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
                         Join Our Newsletter
                     </Button>
-                </Link>
+                    </Link>
+                    <Box sx = {{display: 'flex', marginTop: '10px'}}>
+                    <a target="_blank" href="https://www.instagram.com/twolifepaths/" rel="noopener noreferrer">
+      <Image src="/images/instagram.gif" height={60} width={60} />
+    </a>
+    <a target="_blank" href="https://www.facebook.com/twolifepaths" rel="noopener noreferrer">
+      <Image src="/images/facebook.gif" height={60} width={60} />
+    </a>
+
+    <a target="_blank" href="https://x.com/two_pathsjake" rel="noopener noreferrer">
+      <Image src="/images/twitter.gif" height={60} width={60} />
+    </a>
+    <a target="_blank" href="https://www.linkedin.com/in/twolifepaths/" rel="noopener noreferrer">
+      <Image src="/images/linkdin.gif" height={60} width={60} />
+    </a>
+                    </Box>
+                
                 </Grid2>
                
 
@@ -198,14 +214,29 @@ function Footer() {
                 </Grid2>
                 </Grid2>
 
-                <Box sx = {{justifyContent: 'center', display: 'flex', marginTop: '30px'}}>
+                <Grid2 size = {3} sx = {{justifyContent: 'center', marginTop: '20px', display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
                 <Link href="https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70">
-
                     <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
                         Join Our Newsletter
                     </Button>
                     </Link>
-                </Box>
+                    <Box sx = {{display: 'flex', marginTop: '10px'}}>
+                    <a target="_blank" href="https://www.instagram.com/twolifepaths/" rel="noopener noreferrer">
+      <Image src="/images/instagram.gif" height={60} width={60} />
+    </a>
+    <a target="_blank" href="https://www.facebook.com/twolifepaths" rel="noopener noreferrer">
+      <Image src="/images/facebook.gif" height={60} width={60} />
+    </a>
+
+    <a target="_blank" href="https://x.com/two_pathsjake" rel="noopener noreferrer">
+      <Image src="/images/twitter.gif" height={60} width={60} />
+    </a>
+    <a target="_blank" href="https://www.linkedin.com/in/twolifepaths/" rel="noopener noreferrer">
+      <Image src="/images/linkdin.gif" height={60} width={60} />
+    </a>
+                    </Box>
+                
+                </Grid2>
                
 
             <div style = {{display: 'flex', flexDirection: 'row', paddingTop: '40px', alignItems: 'center'}}> 
@@ -306,13 +337,28 @@ function Footer() {
                     </Link>
                     
                 </Grid2>
-                <Grid2  size = {3} sx = {{justifyContent: 'center', display: 'flex'}}>
+                <Grid2 size = {3} sx = {{justifyContent: 'center', marginTop: '20px', display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
                 <Link href="https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70">
-
                     <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
                         Join Our Newsletter
                     </Button>
                     </Link>
+                    <Box sx = {{display: 'flex', marginTop: '10px'}}>
+                    <a target="_blank" href="https://www.instagram.com/twolifepaths/" rel="noopener noreferrer">
+      <Image src="/images/instagram.gif" height={60} width={60} />
+    </a>
+    <a target="_blank" href="https://www.facebook.com/twolifepaths" rel="noopener noreferrer">
+      <Image src="/images/facebook.gif" height={60} width={60} />
+    </a>
+
+    <a target="_blank" href="https://x.com/two_pathsjake" rel="noopener noreferrer">
+      <Image src="/images/twitter.gif" height={60} width={60} />
+    </a>
+    <a target="_blank" href="https://www.linkedin.com/in/twolifepaths/" rel="noopener noreferrer">
+      <Image src="/images/linkdin.gif" height={60} width={60} />
+    </a>
+                    </Box>
+                
                 </Grid2>
                
 

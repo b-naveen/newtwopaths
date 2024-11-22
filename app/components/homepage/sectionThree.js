@@ -1,9 +1,12 @@
+"use client"
 import { Box, Button, Grid2, Paper, Typography } from "@mui/material";
 import React from "react";
 import background1 from '/public/images/recovery.jpg'
 import Image from "next/image";
 import { Opacity } from "@mui/icons-material";
 import Link from "next/link";
+import { useScroll, useTransform, motion, useAnimation } from "framer-motion";
+
 function SectionThree() {
   return (
     <Box>
@@ -94,6 +97,16 @@ function SectionThree() {
               marginTop: '-100px'
             }}
           >
+             <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, x: 0 },
+                    hidden: { opacity: 0, x: -100 },
+                  }}
+                >
             <Typography fontSize={40} fontWeight={400} color="rgb(8,51,57)">
               How it
             </Typography>
@@ -113,8 +126,19 @@ function SectionThree() {
               matter what the question is. Our mission is to bring vitality back
               to your life.{" "}
             </Typography>
+            </motion.div>
           </Grid2>
           <Grid2  size={8} sx= {{display:'flex', justifyContent: 'center', flexDirection: 'column', alignItems: 'center', paddingTop: '50px', paddingBottom: '50px'}}>
+          <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
             <Paper elevation= {5} sx={{ width: "50vw", borderRadius: '30px', padding: '30px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 01</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Assessment </Typography>
@@ -123,6 +147,17 @@ function SectionThree() {
                 </Typography>
 
             </Paper>
+            </motion.div>
+            <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.75 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
             <Paper elevation= {5} sx={{ width: "50vw", borderRadius: '30px', padding: '30px',marginTop: '30px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 02</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Blueprint </Typography>
@@ -130,6 +165,17 @@ function SectionThree() {
               The blueprint is your personalized treatment protocol. This is a fully tailored treatment program based on in-depth lab testing and clinical analysis. It includes dietary principles, specific supplementation protocols, and lifestyle prescriptions.                </Typography>
 
             </Paper>
+            </motion.div>
+            <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 1 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
             <Paper elevation= {5} sx={{ width: "50vw", borderRadius: '30px', padding: '30px',marginTop: '30px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 03</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Support </Typography>
@@ -139,6 +185,8 @@ function SectionThree() {
              </Typography>
 
             </Paper>
+            </motion.div>
+
           </Grid2>
         </Grid2>
       </Paper>
@@ -243,14 +291,36 @@ function SectionThree() {
             </Typography>
           </Box>
           <Box sx= {{display:'flex', justifyContent: 'center', flexDirection: 'column', alignItems: 'center'}}>
+          <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
+                  
             <Paper elevation= {5} sx={{ width: "90vw", borderRadius: '30px', padding: '30px', marginTop: '30px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 01</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Assessment </Typography>
               <Typography fontSize ={18} fontWeight= {400} sx = {{color: 'rgb(87, 87, 87)', marginTop: '10px'}}>
               Our patient-practitioner relationship begins with an initial appointment. We take the time to learn all about you and go beyond the symptoms to find the root cause of your chronic condition. 
                 </Typography>
-
+               
             </Paper>
+            </motion.div>
+            <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.75 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
             <Paper elevation= {5} sx={{ width: "90vw", borderRadius: '30px', padding: '30px',marginTop: '30px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 02</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Blueprint </Typography>
@@ -258,6 +328,17 @@ function SectionThree() {
               The blueprint is your personalized treatment protocol. This is a fully tailored treatment program based on in-depth lab testing and clinical analysis. It includes dietary principles, specific supplementation protocols, and lifestyle prescriptions.                </Typography>
 
             </Paper>
+            </motion.div>
+            <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 1 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
             <Paper elevation= {5} sx={{ width: "90vw", borderRadius: '30px', padding: '30px',marginTop: '30px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 03</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Support </Typography>
@@ -267,6 +348,7 @@ function SectionThree() {
              </Typography>
 
             </Paper>
+            </motion.div>
           </Box>
       </Paper>
     </Box>
@@ -381,6 +463,16 @@ function SectionThree() {
             </Typography>
           </Grid2>
           <Grid2  size={8} sx= {{display:'flex', justifyContent: 'center', flexDirection: 'column', alignItems: 'center'}}>
+          <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.5 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
             <Paper elevation= {5} sx={{ borderRadius: '30px', padding: '30px', marginTop: '0px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 01</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Assessment </Typography>
@@ -389,6 +481,18 @@ function SectionThree() {
                 </Typography>
 
             </Paper>
+            </motion.div>
+
+            <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 0.75 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
             <Paper elevation= {5} sx={{  borderRadius: '30px', padding: '30px',marginTop: '30px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 02</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Blueprint </Typography>
@@ -396,6 +500,18 @@ function SectionThree() {
               The blueprint is your personalized treatment protocol. This is a fully tailored treatment program based on in-depth lab testing and clinical analysis. It includes dietary principles, specific supplementation protocols, and lifestyle prescriptions.                </Typography>
 
             </Paper>
+            </motion.div>
+
+            <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ ease: "easeInOut", duration: 1 }}
+                  variants={{
+                    visible: { opacity: 1, y: 0 },
+                    hidden: { opacity: 0, y: 100 },
+                  }}
+                >
             <Paper elevation= {5} sx={{  borderRadius: '30px', padding: '30px',marginTop: '30px' }}>
               <Typography fontSize ={18} fontWeight= {100} sx = {{color: 'green'}}>Step 03</Typography>
               <Typography fontSize ={22} fontWeight= {700} sx = {{color: 'rgb(8,51,57)'}}>Support </Typography>
@@ -405,6 +521,7 @@ function SectionThree() {
              </Typography>
 
             </Paper>
+            </motion.div>
           </Grid2>
         </Grid2>
       </Paper>

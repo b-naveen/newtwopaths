@@ -9,6 +9,11 @@ import Footer from "./components/sections/footer";
 import Head from 'next/head'
 import { Analytics } from "@vercel/analytics/react"
 import { Metadata } from "next";
+// import HeaderSocial from './components/sections/social'
+import dynamic from 'next/dynamic'
+ 
+const HeaderSocial = dynamic(() => import('./components/sections/social'), { ssr: false })
+
 
 export const metadata = {
   title: "Two Paths",
@@ -28,6 +33,7 @@ export default function RootLayout({ children }) {
         <CssBaseline />
         <Analytics/>
         <NavBar/>
+        <HeaderSocial/>
         {children}
         <Footer/>
         </ThemeProvider>

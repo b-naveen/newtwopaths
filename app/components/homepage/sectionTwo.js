@@ -5,6 +5,7 @@ import FoundationIcon from "@mui/icons-material/Foundation";
 import DirectionsRunIcon from "@mui/icons-material/DirectionsRun";
 import NearMeIcon from "@mui/icons-material/NearMe";
 import CountUp from "react-countup";
+import Image from "next/image";
 
 function SectionTwo() {
   return (
@@ -49,7 +50,7 @@ function SectionTwo() {
             alignItems: "center",
           }}
         >
-          <FoundationIcon style={{ color: "rgb(8,51,57)", fontSize: "50" }} />
+          <Image src="/images/support.gif" height={80} width={80} />
           <Typography
             fontSize={22}
             fontWeight={700}
@@ -76,9 +77,7 @@ function SectionTwo() {
             alignItems: "center",
           }}
         >
-          <DirectionsRunIcon
-            style={{ color: "rgb(8,51,57)", fontSize: "50" }}
-          />
+         <Image src="/images/exercise.gif" height={80} width={80} />
           <Typography
             fontSize={22}
             fontWeight={700}
@@ -103,7 +102,7 @@ function SectionTwo() {
             alignItems: "center",
           }}
         >
-          <NearMeIcon style={{ color: "rgb(8,51,57)", fontSize: "50" }} />
+          <Image src="/images/handshake.gif" height={80} width={80} />
           <Typography
             fontSize={22}
             fontWeight={700}
@@ -215,11 +214,11 @@ function SectionTwo() {
       justifyContent: 'center',
       alignItems: 'center',
       width: "80vw",
-      paddingTop: "0px",
+      paddingTop: "20px",
     }}
   >
     
-      <FoundationIcon style={{ color: "rgb(8,51,57)", fontSize: "50", marginTop: '30px' }} />
+    <Image src="/images/support.gif" height={80} width={80} />
       <Typography
         fontSize={22}
         fontWeight={700}
@@ -237,9 +236,7 @@ function SectionTwo() {
         healing from chronic illness
       </Typography>
     
-      <DirectionsRunIcon
-        style={{ color: "rgb(8,51,57)", fontSize: "50", marginTop: '30px' }}
-      />
+      <Image src="/images/exercise.gif" height={80} width={80} />
       <Typography
         fontSize={22}
         fontWeight={700}
@@ -255,7 +252,7 @@ function SectionTwo() {
         Brain retraining, vagus nerve, somatic experiencing, and other exercises designed to regulate your nervous system{" "}
       </Typography>
     
-      <NearMeIcon style={{ color: "rgb(8,51,57)", fontSize: "50", marginTop: '30px' }} />
+      <Image src="/images/handshake.gif" height={80} width={80} />
       <Typography
         fontSize={22}
         fontWeight={700}
@@ -375,7 +372,7 @@ function SectionTwo() {
         alignItems: "center",
       }}
     >
-      <FoundationIcon style={{ color: "rgb(8,51,57)", fontSize: "50" }} />
+      <Image src="/images/support.gif" height={80} width={80} />
       <Typography
         fontSize={22}
         fontWeight={700}
@@ -402,9 +399,7 @@ function SectionTwo() {
         alignItems: "center",
       }}
     >
-      <DirectionsRunIcon
-        style={{ color: "rgb(8,51,57)", fontSize: "50" }}
-      />
+      <Image src="/images/exercise.gif" height={80} width={80} />
       <Typography
         fontSize={22}
         fontWeight={700}
@@ -429,7 +424,7 @@ function SectionTwo() {
         alignItems: "center",
       }}
     >
-      <NearMeIcon style={{ color: "rgb(8,51,57)", fontSize: "50" }} />
+      <Image src="/images/handshake.gif" height={80} width={80} />
       <Typography
         fontSize={22}
         fontWeight={700}
