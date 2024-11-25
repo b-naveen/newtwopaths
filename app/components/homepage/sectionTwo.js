@@ -50,7 +50,7 @@ function SectionTwo() {
             alignItems: "center",
           }}
         >
-          <Image src="/images/support.gif" height={80} width={80} />
+          <FoundationIcon  sx = {{color : 'green', fontSize: 60 }}/>
           <Typography
             fontSize={22}
             fontWeight={700}
@@ -77,7 +77,7 @@ function SectionTwo() {
             alignItems: "center",
           }}
         >
-         <Image src="/images/exercise.gif" height={80} width={80} />
+          <DirectionsRunIcon  sx = {{color : 'green', fontSize: 60 }}/>
           <Typography
             fontSize={22}
             fontWeight={700}
@@ -102,7 +102,7 @@ function SectionTwo() {
             alignItems: "center",
           }}
         >
-          <Image src="/images/handshake.gif" height={80} width={80} />
+          <NearMeIcon  sx = {{color : 'green', fontSize: 60 }}/>
           <Typography
             fontSize={22}
             fontWeight={700}
@@ -218,7 +218,7 @@ function SectionTwo() {
     }}
   >
     
-    <Image src="/images/support.gif" height={80} width={80} />
+    <FoundationIcon height={80} width={80} />
       <Typography
         fontSize={22}
         fontWeight={700}
@@ -236,7 +236,7 @@ function SectionTwo() {
         healing from chronic illness
       </Typography>
     
-      <Image src="/images/exercise.gif" height={80} width={80} />
+      <DirectionsRunIcon  sx = {{color : 'green', fontSize: 60 }}/>
       <Typography
         fontSize={22}
         fontWeight={700}
@@ -252,7 +252,7 @@ function SectionTwo() {
         Brain retraining, vagus nerve, somatic experiencing, and other exercises designed to regulate your nervous system{" "}
       </Typography>
     
-      <Image src="/images/handshake.gif" height={80} width={80} />
+      <NearMeIcon  sx = {{color : 'green', fontSize: 60 }}/>
       <Typography
         fontSize={22}
         fontWeight={700}
@@ -372,7 +372,7 @@ function SectionTwo() {
         alignItems: "center",
       }}
     >
-      <Image src="/images/support.gif" height={80} width={80} />
+      <FoundationIcon  sx = {{color : 'green', fontSize: 60 }}/>
       <Typography
         fontSize={22}
         fontWeight={700}
@@ -399,7 +399,7 @@ function SectionTwo() {
         alignItems: "center",
       }}
     >
-      <Image src="/images/exercise.gif" height={80} width={80} />
+      <DirectionsRunIcon  sx = {{color : 'green', fontSize: 60 }}/>
       <Typography
         fontSize={22}
         fontWeight={700}
@@ -424,7 +424,7 @@ function SectionTwo() {
         alignItems: "center",
       }}
     >
-      <Image src="/images/handshake.gif" height={80} width={80} />
+      <NearMeIcon  sx = {{color : 'green', fontSize: 60 }}/>
       <Typography
         fontSize={22}
         fontWeight={700}

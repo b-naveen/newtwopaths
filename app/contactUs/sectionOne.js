@@ -198,8 +198,8 @@ export default function SectionOne() {
     <a target="_blank" href="https://x.com/two_pathsjake" rel="noopener noreferrer">
       <Image src="/images/twitter.gif" height={60} width={60} />
     </a>
-    <a target="_blank" href="https://www.linkedin.com/in/twolifepaths/" rel="noopener noreferrer">
-      <Image src="/images/linkdin.gif" height={60} width={60} />
+    <a target="_blank" href="https://www.youtube.com/@twopaths" rel="noopener noreferrer">
+      <Image src="/images/youtube.gif" height={60} width={60} />
     </a>
                     </Box>
           </form>

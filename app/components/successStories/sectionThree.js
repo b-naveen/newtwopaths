@@ -295,14 +295,14 @@ function SectionThree() {
         autoPlayInterval = '1000'
       />
       </Box> */}
-      <Typography align = 'center'
+      {/* <Typography align = 'center'
         fontSize="60px"
         fontWeight="700"
         color="rgb(8,51,57)"
         sx={{ lineHeight: "50px", paddingBottom: "50px", paddingTop: "50px" }}
       >
        Community Testimonials
-      </Typography>
+      </Typography> */}
       {/* <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}> */}
       <AliceCarousel
         mouseTracking

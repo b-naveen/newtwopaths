@@ -55,7 +55,7 @@ const items = [
           </Typography>
         </Paper>
       </Box>
-      <Avatar
+      {/* <Avatar
         sizes="large"
         alt="Remy Sharp"
         src={ava4.src}
@@ -63,8 +63,8 @@ const items = [
           height: "70px",
           width: "70px",
         }}
-      />
-      <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)">
+      /> */}
+      <Typography fontSize="28px" fontWeight="700" color="rgb(8,51,57)" sx = {{marginTop: '50px'}}>
         Kevin
       </Typography>
     </Box>
@@ -108,7 +108,7 @@ const items = [
       >
         <Paper
           sx={{
-            height: "100px",
+            height: "80px",
             width: "100px",
             backgroundColor: "green",
             borderRadius: "0px 30px 0px 100px",
@@ -123,7 +123,7 @@ const items = [
           </Typography>
         </Paper>
       </Box>
-      <Avatar
+      {/* <Avatar
         sizes="large"
         alt="Remy Sharp"
         src={ava2.src}
@@ -131,9 +131,9 @@ const items = [
           height: "70px",
           width: "70px",
         }}
-      />
-      <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)">
-        James
+      /> */}
+      <Typography fontSize="28px" fontWeight="700" color="rgb(8,51,57)" sx = {{marginTop: '50px'}}>
+      James
       </Typography>
     </Box>
     <Typography align="center" color="rgb(87, 87, 87)">
@@ -173,7 +173,7 @@ const items = [
       >
         <Paper
           sx={{
-            height: "100px",
+            height: "80px",
             width: "100px",
             backgroundColor: "green",
             borderRadius: "0px 30px 0px 100px",
@@ -188,7 +188,7 @@ const items = [
           </Typography>
         </Paper>
       </Box>
-      <Avatar
+      {/* <Avatar
         sizes="large"
         alt="Remy Sharp"
         src={ava1.src}
@@ -196,9 +196,9 @@ const items = [
           height: "70px",
           width: "70px",
         }}
-      />
-      <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)">
-        Nat
+      /> */}
+      <Typography fontSize="28px" fontWeight="700" color="rgb(8,51,57)" sx = {{marginTop: '50px'}}>
+      Nat
       </Typography>
     </Box>
     <Typography align="center" color="rgb(87, 87, 87)">
@@ -239,7 +239,7 @@ const items2 = [
       >
         
       </Box>
-      <Avatar
+      {/* <Avatar
         sizes="large"
         alt="Remy Sharp"
         src={ava4.src}
@@ -247,14 +247,14 @@ const items2 = [
           height: "70px",
           width: "70px",
         }}
-      />
-      <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)">
-        Kevin
+      /> */}
+      <Typography fontSize="28px" fontWeight="700" color="rgb(8,51,57)" sx = {{marginTop: '0px'}}>
+      Kevin
       </Typography>
     </Box>
     <Typography align="center" color="rgb(87, 87, 87)">
       Just wanted to say I am grateful I came across your channel recently. I
-      recently underwent an verwhelming amount of stress that came from mild
+      recently underwent an overwhelming amount of stress that came from mild
       hearing loss to a dysregulated immune system after taking some prescribed
       medication. I suffered my first ever severe panic attack, and the stress
       of it all ultimately led to me developing migraines with aura, including
@@ -291,7 +291,7 @@ const items2 = [
       >
         
       </Box>
-      <Avatar
+      {/* <Avatar
         sizes="large"
         alt="Remy Sharp"
         src={ava2.src}
@@ -299,9 +299,9 @@ const items2 = [
           height: "70px",
           width: "70px",
         }}
-      />
-      <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)">
-        James
+      /> */}
+      <Typography fontSize="28px" fontWeight="700" color="rgb(8,51,57)" sx = {{marginTop: '0px'}}>
+      James
       </Typography>
     </Box>
     <Typography align="center" color="rgb(87, 87, 87)">
@@ -339,7 +339,7 @@ const items2 = [
       >
        
       </Box>
-      <Avatar
+      {/* <Avatar
         sizes="large"
         alt="Remy Sharp"
         src={ava1.src}
@@ -347,9 +347,9 @@ const items2 = [
           height: "70px",
           width: "70px",
         }}
-      />
-      <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)">
-        Nat
+      /> */}
+      <Typography fontSize="28px" fontWeight="700" color="rgb(8,51,57)" sx = {{marginTop: '0px'}}>
+      Nat
       </Typography>
     </Box>
     <Typography align="center" color="rgb(87, 87, 87)">
@@ -391,7 +391,7 @@ const items3 = [
       >
         
       </Box>
-      <Avatar
+      {/* <Avatar
         sizes="large"
         alt="Remy Sharp"
         src={ava4.src}
@@ -399,9 +399,9 @@ const items3 = [
           height: "70px",
           width: "70px",
         }}
-      />
-      <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)">
-        Kevin
+      /> */}
+      <Typography fontSize="28px" fontWeight="700" color="rgb(8,51,57)" sx = {{marginTop: '0px'}}>
+      Kevin
       </Typography>
     </Box>
     <Typography align="center" color="rgb(87, 87, 87)">
@@ -443,7 +443,7 @@ const items3 = [
       >
         
       </Box>
-      <Avatar
+      {/* <Avatar
         sizes="large"
         alt="Remy Sharp"
         src={ava2.src}
@@ -451,9 +451,9 @@ const items3 = [
           height: "70px",
           width: "70px",
         }}
-      />
-      <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)">
-        James
+      /> */}
+      <Typography fontSize="28px" fontWeight="700" color="rgb(8,51,57)" sx = {{marginTop: '0px'}}>
+      James
       </Typography>
     </Box>
     <Typography align="center" color="rgb(87, 87, 87)">
@@ -483,7 +483,7 @@ const items3 = [
       sx={{ display: "flex", alignItems: "center", flexDirection: "column" }}
     >
      
-      <Avatar
+      {/* <Avatar
         sizes="large"
         alt="Remy Sharp"
         src={ava1.src}
@@ -491,9 +491,9 @@ const items3 = [
           height: "70px",
           width: "70px",
         }}
-      />
-      <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)">
-        Nat
+      /> */}
+      <Typography fontSize="28px" fontWeight="700" color="rgb(8,51,57)" sx = {{marginTop: '0px'}}>
+      Nat
       </Typography>
     </Box>
     <Typography align="center" color="rgb(87, 87, 87)">
@@ -521,7 +521,7 @@ function SectionSix() {
         Listen To Our Patients
             </Typography>
             <Typography fontSize="60px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '20px'}}>
-            Channel Testimonials
+            Community Testimonials
             </Typography>
       <AliceCarousel
         mouseTracking
@@ -570,7 +570,7 @@ function SectionSix() {
         Listen To Our Patients
             </Typography>
             <Typography align = 'center' fontSize="40px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '20px'}}>
-            Channel Testimonials
+            Community Testimonials
             </Typography>
       <AliceCarousel
         mouseTracking
@@ -620,7 +620,7 @@ function SectionSix() {
         Listen To Our Patients
             </Typography>
             <Typography fontSize="60px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '50px'}}>
-            Channel Testimonials
+            Community Testimonials
             </Typography>
       <AliceCarousel
         mouseTracking
