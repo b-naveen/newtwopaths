@@ -41,6 +41,21 @@ import ooo12 from '/public/images/test3/ooo12.jpg'
 import ooo13 from '/public/images/test3/ooo13.jpg'
 import ooo14 from '/public/images/test3/ooo14.jpg'
 
+import q1 from '/public/images/test4/q1.jpg'
+import q2 from '/public/images/test4/q2.jpg'
+import q3 from '/public/images/test4/q3.jpg'
+import q4 from '/public/images/test4/q4.jpg'
+import q5 from '/public/images/test4/q5.jpg'
+import q6 from '/public/images/test4/q6.jpg'
+import q7 from '/public/images/test4/q7.jpg'
+import q8 from '/public/images/test4/q8.jpg'
+import q9 from '/public/images/test4/q9.jpg'
+import q10 from '/public/images/test4/q10.jpg'
+import q11 from '/public/images/test4/q11.jpg'
+import q12 from '/public/images/test4/q12.jpg'
+
+
+
 
 
 const responsive = {
@@ -268,6 +283,80 @@ const responsive = {
     
   ]
 
+  const items4 = [
+    <Image key = 'qq'
+    src= {q1.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = '1q'
+    src= {q2.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = '1q'
+    src= {q3.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = '19q'
+    src= {q4.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = '20q'
+    src= {q5.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'wq'
+    src= {q6.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'vq'
+    src= {q7.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'yq'
+    src= {q8.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'xq'
+    src= {q9.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    <Image key = 'xqq'
+    src= {q10.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />, <Image key = '1q2'
+    src= {q11.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />, <Image key = 'qx'
+    src= {q12.src}
+    width = {400}
+    height = {400}
+    alt = 'text'
+    />,
+    
+  ]
+
 function SectionThree() {
 
     console.log(data, data1)
@@ -338,6 +427,19 @@ function SectionThree() {
         mouseTracking
         items={items3}
         key = {items3}
+        responsive={responsive}
+        controlsStrategy="alternate"
+        infinite= {true}
+        autoPlay = {true}
+        disableButtonsControls = {true}
+        autoPlayInterval = '1000'
+        animationDuration={2500}
+
+      />
+       <AliceCarousel
+        mouseTracking
+        items={items4}
+        key = {items4}
         responsive={responsive}
         controlsStrategy="alternate"
         infinite= {true}
