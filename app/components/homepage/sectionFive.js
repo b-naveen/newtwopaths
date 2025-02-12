@@ -67,7 +67,7 @@ function SectionFive() {
                 color="rgb(8,51,57)"
                 sx={{ marginTop: "-15px", marginBottom: "10px" }}
               >
-                Dr. Sanjay Bawa
+                Sanjay Bawa
               </Typography>
               <Typography fontSize={26} fontWeight={700} color="green">
                 Founder, TwoPaths
@@ -82,19 +82,19 @@ function SectionFive() {
                 align="justify"
                 sx={{ width: "40vw", paddingTop: "20px" }}
               >
-                Dr. Sanjay Bawa’s dedication to restoring health through a
+                Sanjay Bawa’s dedication to restoring health through a
                 comprehensive approach began when his mother fell foul of a
                 corrupt and health service that isn’t fit for purpose. As a
-                child, Dr. Sanjay observed her condition worsening over the years,
+                child, Sanjay observed her condition worsening over the years,
                 with new medications and symptoms added annually, providing
                 temporary relief for one issue before another arose. Eventually,
-                this led to cancer and two surgeries. This experience fueled Dr.
-                Sanjay’s commitment to uncovering the root causes of health
+                this led to cancer and two surgeries. This experience fueled
+        Sanjay’s commitment to uncovering the root causes of health
                 conditions to halt progression, preventing others from enduring
                 similar stories.
                 <br></br>
                 <br></br>
-                Dr. Sanjay Bawa is a qualified functional medicine Doctor
+                Sanjay Bawa is a qualified functional medicine practitioner
                 (Psychoneuroimmunology) and helps people get the root causes of
                 their illness and develop an action plan to put them on the path
                 to recovery.
@@ -142,7 +142,7 @@ function SectionFive() {
               color="rgb(8,51,57)"
               sx={{ marginTop: "-15px", marginBottom: "10px" }}
             >
-               Dr. Jay Bawa
+               Jay Bawa
             </Typography>
             <div className={styles.img2About}>
               <Image
@@ -168,18 +168,18 @@ function SectionFive() {
               align="justify"
               sx={{ padding: "20px" }}
             >
-              Dr. Jay Bawa’s dedication to restoring health through a
+              Sanjay Bawa’s dedication to restoring health through a
               comprehensive approach began when his mother fell foul of a
               corrupt and health service that isn’t fit for purpose. As a child,
-              Dr. Jay observed her condition worsening over the years, with new
+              Sanjay observed her condition worsening over the years, with new
               medications and symptoms added annually, providing temporary
               relief for one issue before another arose. Eventually, this led to
-              cancer and two surgeries. This experience fueled Dr. Jay’s
+              cancer and two surgeries. This experience fueled Jay’s
               commitment to uncovering the root causes of health conditions to
               halt progression, preventing others from enduring similar stories.
               <br></br>
               <br></br>
-              Dr. Jay Bawa is a qualified functional medicine Doctor
+              Jay Bawa is a qualified functional medicine practitioner
               (Psychoneuroimmunology) and helps people get the root causes of
               their illness and develop an action plan to put them on the path
               to recovery.
@@ -251,7 +251,7 @@ function SectionFive() {
                 color="rgb(8,51,57)"
                 sx={{ marginTop: "-15px", marginBottom: "10px" }}
               >
-                Dr. Jay Bawa
+                Jay Bawa
               </Typography>
               <Typography fontSize={26} fontWeight={700} color="green">
                 Founder, TwoPaths
@@ -266,19 +266,19 @@ function SectionFive() {
                 align="justify"
                 sx={{ width: "45vw", paddingTop: "20px" }}
               >
-                Dr. Jay Bawa’s dedication to restoring health through a
+                Sanjay Bawa’s dedication to restoring health through a
                 comprehensive approach began when his mother fell foul of a
                 corrupt and health service that isn’t fit for purpose. As a
-                child, Dr. Jay observed her condition worsening over the years,
+                child, Sanjay observed her condition worsening over the years,
                 with new medications and symptoms added annually, providing
                 temporary relief for one issue before another arose. Eventually,
-                this led to cancer and two surgeries. This experience fueled Dr.
+                this led to cancer and two surgeries. This experience fueled 
                 Jay’s commitment to uncovering the root causes of health
                 conditions to halt progression, preventing others from enduring
                 similar stories.
                 <br></br>
                 <br></br>
-                Dr. Jay Bawa is a qualified functional medicine Doctor
+                Jay Bawa is a qualified functional medicine practitioner
                 (Psychoneuroimmunology) and helps people get the root causes of
                 their illness and develop an action plan to put them on the path
                 to recovery.
