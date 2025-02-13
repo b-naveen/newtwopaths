@@ -95,7 +95,7 @@ function Pricing() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Bi-Weekly live Q&A online group calls with Dr.Jay{" "}
+                Bi-Weekly live Q&A online group calls with Sanjay{" "}
               </Typography>
             </Box>
             <Box
@@ -131,7 +131,7 @@ function Pricing() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Bi-Weekly live Q&A online group calls with Dr.Jay{" "}
+                Bi-Weekly live Q&A online group calls with Sanjay{" "}
               </Typography>
             </Box>
             <Typography
@@ -256,7 +256,7 @@ function Pricing() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Monthly 60-minute 1:1 calls with Dr. Jay (2 per month for the
+                Monthly 60-minute 1:1 calls with Sanjay (2 per month for the
                 first 3 months and 1 per month thereafter){" "}
               </Typography>
             </Box>
@@ -274,7 +274,7 @@ function Pricing() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Direct, unlimited access to Dr. Jay via chat for the first 3
+                Direct, unlimited access to Sanjay via chat for the first 3
                 months to discuss any protocol questions{" "}
               </Typography>
             </Box>
@@ -454,7 +454,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Bi-Weekly live Q&A online group calls with Dr.Jay{" "}
+                Bi-Weekly live Q&A online group calls with Sanjay{" "}
               </Typography>
             </Box>
             <Box
@@ -490,7 +490,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Bi-Weekly live Q&A online group calls with Dr.Jay{" "}
+                Bi-Weekly live Q&A online group calls with Sanjay{" "}
               </Typography>
             </Box>
             <Typography
@@ -615,7 +615,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Monthly 60-minute 1:1 calls with Dr. Jay (2 per month for the
+                Monthly 60-minute 1:1 calls with Sanjay (2 per month for the
                 first 3 months and 1 per month thereafter){" "}
               </Typography>
             </Box>
@@ -633,7 +633,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Direct, unlimited access to Dr. Jay via chat for the first 3
+                Direct, unlimited access to Sanjay via chat for the first 3
                 months to discuss any protocol questions{" "}
               </Typography>
             </Box>
@@ -816,7 +816,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Bi-Weekly live Q&A online group calls with Dr.Jay{" "}
+                Bi-Weekly live Q&A online group calls with Sanjay{" "}
               </Typography>
             </Box>
             <Box
@@ -852,7 +852,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Bi-Weekly live Q&A online group calls with Dr.Jay{" "}
+                Bi-Weekly live Q&A online group calls with Sanjay{" "}
               </Typography>
             </Box>
             <Typography
@@ -977,7 +977,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Monthly 60-minute 1:1 calls with Dr. Jay (2 per month for the
+                Monthly 60-minute 1:1 calls with Sanjay (2 per month for the
                 first 3 months and 1 per month thereafter){" "}
               </Typography>
             </Box>
@@ -995,7 +995,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Direct, unlimited access to Dr. Jay via chat for the first 3
+                Direct, unlimited access to Sanjay via chat for the first 3
                 months to discuss any protocol questions{" "}
               </Typography>
             </Box>

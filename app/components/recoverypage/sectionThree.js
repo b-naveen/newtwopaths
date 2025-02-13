@@ -100,7 +100,7 @@ function SectionThree() {
           Why TwoPaths?
         </Typography>
           <Typography fontSize={18} fontWeight={300} color="rgb(87, 87, 87)">
-            My name is Dr. Sanjay Bawa and I’m a Certified Function Medicine
+            My name is Sanjay Bawa and I’m a Certified Function Medicine
             Practitioner (Psychoneuroimmunology PNI).at Medinstitute in Cyprus.
             I have studied under the worlds top parasitologist and have a unique
             handle on the root causes of Dis-ease that many don’t. I have a
@@ -228,7 +228,7 @@ My plan will show you how. And the best part is, it’s easily accessible from t
       Why TwoPaths?
     </Typography>
       <Typography fontSize={18} fontWeight={300} color="rgb(87, 87, 87)">
-        My name is Dr. Sanjay Bawa and I’m a Certified Function Medicine
+        My name is Sanjay Bawa and I’m a Certified Function Medicine
         Practitioner (Psychoneuroimmunology PNI).at Medinstitute in Cyprus.
         I have studied under the worlds top parasitologist and have a unique
         handle on the root causes of Dis-ease that many don’t. I have a
@@ -356,7 +356,7 @@ My plan will show you how. And the best part is, it’s easily accessible from t
       Why TwoPaths?
     </Typography>
       <Typography fontSize={18} fontWeight={300} color="rgb(87, 87, 87)">
-        My name is Dr. Sanjay Bawa and I’m a Certified Function Medicine
+        My name is Sanjay Bawa and I’m a Certified Function Medicine
         Practitioner (Psychoneuroimmunology PNI).at Medinstitute in Cyprus.
         I have studied under the worlds top parasitologist and have a unique
         handle on the root causes of Dis-ease that many don’t. I have a
