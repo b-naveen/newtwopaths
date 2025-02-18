@@ -33,23 +33,7 @@ function Pricing() {
           <Typography fontSize={40} fontWeight={700}>
             €895
           </Typography>
-          <Box
-        sx={{
-          display: "flex",
-          flexDirection: "row",
-          justifyContent: "center",
-          alignItems: "center",
-          width: '35vw'
-        }}
-      >
-      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
-
-        <CountUp
-          end={0}
-          enableScrollSpy={true}
-          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
-        />
-      </Box>
+         
           <Typography
             align="center"
             fontSize={22}
@@ -162,9 +146,27 @@ function Pricing() {
               No consultation fee or tests required{" "}
             </Typography>
           </Box>
-          {/* <Link href="https://buy.stripe.com/00g7uZ1085Fj0VObIJ"> */}
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '35vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={2}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "red", marginLeft: '10px' }}
+        />
+      </Box>
+                <Link href="https://buy.stripe.com/00g7uZ1085Fj0VObIJ">
+
           <Button
-            variant="disabled"
+            variant="outlined"
             sx={{
               borderRadius: "50px",
               color: "white",
@@ -188,14 +190,8 @@ function Pricing() {
           >
             Join Now
           </Button>
-          <Typography
-                fontSize={18}
-                fontWeight={400}
-                sx={{ marginLeft: "10px" }}
-              >
-                All slots in the standard package are filled up. Please try again later.
-              </Typography>
-          {/* </Link> */}
+         
+          </Link>
         </Paper>
       </Box>
       <Box sx={{ width: "50vw" }}>
@@ -218,23 +214,7 @@ function Pricing() {
           <Typography fontSize={40} fontWeight={700}>
             €2,495
           </Typography>
-          <Box
-        sx={{
-          display: "flex",
-          flexDirection: "row",
-          justifyContent: "center",
-          alignItems: "center",
-          width: '35vw'
-        }}
-      >
-      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
-
-        <CountUp
-          end={10}
-          enableScrollSpy={true}
-          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
-        />
-      </Box>
+          
           <Typography
             align="center"
             fontSize={22}
@@ -357,7 +337,35 @@ function Pricing() {
                 Access to our GLOBAL database of doctors and medical specialists who operate INDEPENDENT of governments and pharmaceutical company influenc
               </Typography>{" "}
             </Box>
-            <Typography
+            <Box
+              sx={{
+                display: "flex",
+                marginTop: "10px",
+                alignItems: "center",
+                justifyContent: "flex-start",
+              }}
+            >
+              <FiberManualRecordIcon />
+              <Typography
+                fontSize={18}
+                fontWeight={400}
+                sx={{ marginLeft: "10px" }}
+              >
+Optional oats test consulting:-
+<br></br>
+
+Consultation- $250
+<br></br>
+OAT Testing- $300
+<br></br>
+{/* <br></br> */}
+*OAT testing price varies based on location.
+<br></br>
+
+*The price of the consultation will be put towards the premium package if you move forward
+</Typography>{" "}
+            </Box>
+            {/* <Typography
               align="center"
               fontSize={20}
               fontWeight={500}
@@ -376,8 +384,25 @@ Required before proceeding with the Premium Package; *OAT testing price varies b
 <br></br>
 
 The $250 consultation fee will be applied to the Premium Package if you move forward
-            </Typography>
+            </Typography> */}
           </Box>
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '35vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={2}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "red", marginLeft: '10px' }}
+        />
+      </Box>
           <Link href="https://buy.stripe.com/eVa5mRdMUebP33W9AA">
           <Button
             variant="outlined"
@@ -433,23 +458,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
           <Typography fontSize={40} fontWeight={700}>
             €895
           </Typography>
-          <Box
-        sx={{
-          display: "flex",
-          flexDirection: "row",
-          justifyContent: "center",
-          alignItems: "center",
-          width: '35vw'
-        }}
-      >
-      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
-
-        <CountUp
-          end={0}
-          enableScrollSpy={true}
-          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
-        />
-      </Box>
+          
           <Typography
             align="center"
             fontSize={22}
@@ -562,9 +571,26 @@ The $250 consultation fee will be applied to the Premium Package if you move for
               No consultation fee or tests required{" "}
             </Typography>
           </Box>
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '80vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={2}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "red", marginLeft: '10px' }}
+        />
+      </Box>
           <Link href="https://buy.stripe.com/00g7uZ1085Fj0VObIJ">
           <Button
-            variant="disabled"
+            variant="outlined"
             sx={{
               borderRadius: "50px",
               color: "white",
@@ -611,23 +637,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
           <Typography fontSize={40} fontWeight={700}>
             €2,495
           </Typography>
-          <Box
-        sx={{
-          display: "flex",
-          flexDirection: "row",
-          justifyContent: "center",
-          alignItems: "center",
-          width: '35vw'
-        }}
-      >
-      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
-
-        <CountUp
-          end={10}
-          enableScrollSpy={true}
-          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
-        />
-      </Box>
+         
           <Typography
             align="center"
             fontSize={22}
@@ -750,7 +760,35 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 Access to our GLOBAL database of doctors and medical specialists who operate INDEPENDENT of governments and pharmaceutical company influenc
               </Typography>{" "}
             </Box>
-            <Typography
+            <Box
+              sx={{
+                display: "flex",
+                marginTop: "10px",
+                alignItems: "center",
+                justifyContent: "flex-start",
+              }}
+            >
+              <FiberManualRecordIcon />
+              <Typography
+                fontSize={18}
+                fontWeight={400}
+                sx={{ marginLeft: "10px" }}
+              >
+Optional oats test consulting:-
+<br></br>
+
+Consultation- $250
+<br></br>
+OAT Testing- $300
+<br></br>
+{/* <br></br> */}
+*OAT testing price varies based on location.
+<br></br>
+
+*The price of the consultation will be put towards the premium package if you move forward
+</Typography>{" "}
+            </Box>
+            {/* <Typography
               align="center"
               fontSize={20}
               fontWeight={500}
@@ -769,8 +807,25 @@ Required before proceeding with the Premium Package; *OAT testing price varies b
 <br></br>
 
 The $250 consultation fee will be applied to the Premium Package if you move forward
-            </Typography>
+            </Typography> */}
           </Box>
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '80vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={2}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "red", marginLeft: '10px' }}
+        />
+      </Box>
           <Link href="https://buy.stripe.com/eVa5mRdMUebP33W9AA">
           <Button
             variant="outlined"
@@ -829,23 +884,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
           <Typography fontSize={40} fontWeight={700}>
             €895
           </Typography>
-          <Box
-        sx={{
-          display: "flex",
-          flexDirection: "row",
-          justifyContent: "center",
-          alignItems: "center",
-          width: '35vw'
-        }}
-      >
-      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
-
-        <CountUp
-          end={0}
-          enableScrollSpy={true}
-          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
-        />
-      </Box>
+         
           <Typography
             align="center"
             fontSize={22}
@@ -958,9 +997,26 @@ The $250 consultation fee will be applied to the Premium Package if you move for
               No consultation fee or tests required{" "}
             </Typography>
           </Box>
-          {/* <Link href="/https://buy.stripe.com/00g7uZ1085Fj0VObIJ"> */}
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '80vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={2}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "red", marginLeft: '10px' }}
+        />
+      </Box>
+          <Link href="/https://buy.stripe.com/00g7uZ1085Fj0VObIJ">
           <Button
-            variant="disabled"
+            variant="outlined"
             sx={{
               borderRadius: "50px",
               color: "white",
@@ -984,7 +1040,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
           >
             Join Now
           </Button>
-          {/* </Link> */}
+          </Link>
         </Paper>
       </Box>
       <Box sx={{ }}>
@@ -1007,23 +1063,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
           <Typography fontSize={40} fontWeight={700}>
             €2,495
           </Typography>
-          <Box
-        sx={{
-          display: "flex",
-          flexDirection: "row",
-          justifyContent: "center",
-          alignItems: "center",
-          width: '35vw'
-        }}
-      >
-      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
-
-        <CountUp
-          end={10}
-          enableScrollSpy={true}
-          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
-        />
-      </Box>
+          
           <Typography
             align="center"
             fontSize={22}
@@ -1143,10 +1183,38 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Access to our GLOBAL database of doctors and medical specialists who operate INDEPENDENT of governments and pharmaceutical company influenc
+                Access to our GLOBAL database of doctors and medical specialists who operate INDEPENDENT of governments and pharmaceutical company influence
               </Typography>{" "}
             </Box>
-            <Typography
+            <Box
+              sx={{
+                display: "flex",
+                marginTop: "10px",
+                alignItems: "center",
+                justifyContent: "flex-start",
+              }}
+            >
+              <FiberManualRecordIcon />
+              <Typography
+                fontSize={18}
+                fontWeight={400}
+                sx={{ marginLeft: "10px" }}
+              >
+Optional oats test consulting:-
+<br></br>
+
+Consultation- $250
+<br></br>
+OAT Testing- $300
+<br></br>
+{/* <br></br> */}
+*OAT testing price varies based on location.
+<br></br>
+
+*The price of the consultation will be put towards the premium package if you move forward
+</Typography>{" "}
+            </Box>
+            {/* <Typography
               align="center"
               fontSize={20}
               fontWeight={500}
@@ -1165,8 +1233,25 @@ Required before proceeding with the Premium Package; *OAT testing price varies b
 <br></br>
 
 The $250 consultation fee will be applied to the Premium Package if you move forward
-            </Typography>
+            </Typography> */}
           </Box>
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '80vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={2}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "red", marginLeft: '10px' }}
+        />
+      </Box>
           <Link href="https://buy.stripe.com/eVa5mRdMUebP33W9AA">
           <Button
             variant="outlined"

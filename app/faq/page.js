@@ -24,21 +24,7 @@ export default function AccordionExpandIcon() {
         </AccordionSummary>
         <AccordionDetails>
           <Typography>
-          Insurance - functional medicine is currently not included in incsurance coverage.
-          </Typography>
-        </AccordionDetails>
-      </Accordion>
-      <Accordion sx = {{width: '80vw'}}>
-        <AccordionSummary
-          expandIcon={<ArrowDropDownIcon />}
-          aria-controls="panel2-content"
-          id="panel2-header"
-        >
-          <Typography component="span">+ Can you do virtual telemedicine consults?</Typography>
-        </AccordionSummary>
-        <AccordionDetails>
-          <Typography>
-          We offer virtual appointments and collaborate with people worldwide through Zoom and phone calls.
+          Insurance - functional medicine is currently not included in insurance coverage.
           </Typography>
         </AccordionDetails>
       </Accordion>
@@ -94,7 +80,7 @@ export default function AccordionExpandIcon() {
         </AccordionSummary>
         <AccordionDetails>
           <Typography>
-          We have effectively assisted clients across a broad spectrum of ages! Our youngest client was below the age of 1, while our most senior client was 94 years old.
+          We have effectively assisted clients across a broad spectrum of ages!
           </Typography>
         </AccordionDetails>
       </Accordion>
@@ -113,8 +99,6 @@ export default function AccordionExpandIcon() {
 To provide assurance, we have numerous positive reviews and testimonials that offer insights into the experiences of others who have worked with us to address their health issues. Additionally, we offer a wealth of free resources, including research articles, posts on Facebook and Instagram, and videos related to the conditions we address.
 <br></br>
 
-You can find these resources on our website, Facebook page, and the True Healing Strategies Facebook group. Feel free to explore the videos on our YouTube channel and join our Facebook group to witness how we engage directly with individuals we have helped, connect with the community, and address any questions you may have.
-<br></br>
 
 Your confidence in choosing to work with us is paramount, and we encourage you to thoroughly explore our resources before making a commitment
           </Typography>
@@ -133,20 +117,7 @@ Your confidence in choosing to work with us is paramount, and we encourage you t
           Over time, we have honed our expertise in managing situations involving extreme sensitivity, including issues related to CIRS, Mast Cell Activation Syndrome (MCAS), and histamine problems. In cases where the body is overloaded and overly reactive, we have developed effective methods to facilitate the clearance of toxins and infections.          </Typography>
         </AccordionDetails>
       </Accordion>
-      <Accordion sx = {{width: '80vw'}}>
-        <AccordionSummary
-          expandIcon={<ArrowDropDownIcon />}
-          aria-controls="panel2-content"
-          id="panel2-header"
-        >
-          <Typography component="span">+ Can you do virtual telemedicine consults?</Typography>
-        </AccordionSummary>
-        <AccordionDetails>
-          <Typography>
-          We offer virtual appointments and collaborate with people worldwide through Zoom and phone calls.
-          </Typography>
-        </AccordionDetails>
-      </Accordion>
+      
       <Typography sx = {{fontWeight: '700', fontSize: '30px', marginTop: '30px'}}>
       Still Have questions?
       </Typography>

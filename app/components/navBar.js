@@ -196,7 +196,7 @@ if(scroll === true){
                     textTransform: "none",
                     fontWeight: "300",
                     fontSize: "18px",
-                    paddingRight: '35px',
+                    paddingRight: '25px',
                     "&:hover": {
                       backgroundColor: "transparent",
                       color: "green",
@@ -205,7 +205,7 @@ if(scroll === true){
                     },
                   }}
                 >
-                  About
+                  About Us
                 </Button>     
                 </Link>        
                 <Link href="/blog">   
@@ -363,7 +363,7 @@ if(scroll === true){
       <ElevationScroll {...props}>
           <AppBar sx={{ bgcolor: "rgb(0,0,0, 0.3)" }}>
             <Toolbar>
-              <Box sx = {{width: '100vw', display: 'flex', alignItems: 'center'}}>
+              <Box sx = {{width: '100vw', display: 'flex', alignItems: 'center', zIndex: 2000}}>
                   <SideBar />
                 <Box sx = {{display: 'flex', marginLeft: 'auto'}}>
                   <Link href="/">

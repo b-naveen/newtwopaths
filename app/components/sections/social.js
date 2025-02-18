@@ -95,39 +95,40 @@ export default function HeaderSocial() {
     </Box>
 }
 {isTablet &&
-  <Box sx={{ display: "flex", background: "transperent" }}>
-  <CssBaseline />
+null
+//   <Box sx={{ display: "flex", background: "transperent" }}>
+//   <CssBaseline />
 
-  <Drawer
-    variant="permanent"
-    open={open}
-    PaperProps={{
-      sx: {
-        backgroundColor: "transparent",
-        border: "none",
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "center",
-        justifyContent: "center",
-      },
-    }}
-  >
-    {/* <DrawerHeader> */}
-    <a target="_blank" href="https://www.instagram.com/twolifepaths/" rel="noopener noreferrer">
-      <Image src="/images/instagram.gif" height={60} width={60} />
-    </a>
-    <a target="_blank" href="https://www.facebook.com/twolifepaths" rel="noopener noreferrer">
-      <Image src="/images/facebook.gif" height={60} width={60} />
-    </a>
+//   <Drawer
+//     variant="permanent"
+//     open={open}
+//     PaperProps={{
+//       sx: {
+//         backgroundColor: "transparent",
+//         border: "none",
+//         display: "flex",
+//         flexDirection: "column",
+//         alignItems: "center",
+//         justifyContent: "center",
+//       },
+//     }}
+//   >
+//     {/* <DrawerHeader> */}
+//     <a target="_blank" href="https://www.instagram.com/twolifepaths/" rel="noopener noreferrer">
+//       <Image src="/images/instagram.gif" height={60} width={60} />
+//     </a>
+//     <a target="_blank" href="https://www.facebook.com/twolifepaths" rel="noopener noreferrer">
+//       <Image src="/images/facebook.gif" height={60} width={60} />
+//     </a>
 
-    <a target="_blank" href="https://x.com/two_pathsjake" rel="noopener noreferrer">
-      <Image src="/images/twitter.gif" height={60} width={60} />
-    </a>
-    <a target="_blank" href="https://www.linkedin.com/in/twolifepaths/" rel="noopener noreferrer">
-      <Image src="/images/linkdin.gif" height={60} width={60} />
-    </a>
-  </Drawer>
-</Box>
+//     <a target="_blank" href="https://x.com/two_pathsjake" rel="noopener noreferrer">
+//       <Image src="/images/twitter.gif" height={60} width={60} />
+//     </a>
+//     <a target="_blank" href="https://www.linkedin.com/in/twolifepaths/" rel="noopener noreferrer">
+//       <Image src="/images/linkdin.gif" height={60} width={60} />
+//     </a>
+//   </Drawer>
+// </Box>
 }
 {isMobile && 
 null

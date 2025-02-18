@@ -86,7 +86,7 @@ function MenuItems() {
                     },
                   }}
                 >
-                  About
+                  About Us
                 </Button>     
                 </Link>        
                 <Link href="/blog">   

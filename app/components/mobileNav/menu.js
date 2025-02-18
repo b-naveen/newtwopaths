@@ -16,7 +16,9 @@ export default function SideBar() {
   const isDesktop = useMediaQuery({
     query: "(min-width: 1224px)",
   });
-  const isTablet = useMediaQuery({ minWidth: 480, maxWidth: 1224 });
+  const isTablet = useMediaQuery({
+    query: "(min-width: '481px', max-width: 1200px)",
+  });
   const isMobile = useMediaQuery({
     query: "(max-width: 480px)",
   });
@@ -33,7 +35,7 @@ export default function SideBar() {
     ) {
       return;
     }
-
+console.log("here")
     setState({ ...state, [anchor]: open });
   };
 
@@ -50,7 +52,7 @@ export default function SideBar() {
 
   const listTab = (anchor) => (
     <Box
-      sx={{ width: anchor === 'top' || anchor === 'bottom' ? 'auto' : 250}}
+      sx={{ width: anchor === 'top' || anchor === 'bottom' ? 'auto' : 200}}
       role="presentation"
       onClick={toggleDrawer(anchor, false)}
       onKeyDown={toggleDrawer(anchor, false)}
@@ -61,10 +63,10 @@ export default function SideBar() {
 
 
   return (
-    <div>
-      {isTablet && 
+    <div style = {{zIndex: 1000}}>
+      <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none' } }}>
       <React.Fragment key={'left'}>
-      <MenuRoundedIcon onClick={toggleDrawer('left', true)}/>
+      <MenuRoundedIcon sx = {{marginLeft: '0px'}}  onClick={toggleDrawer('left', true)}/>
       <SwipeableDrawer
         anchor={'left'}
         open={state['left']}
@@ -74,8 +76,8 @@ export default function SideBar() {
         {listTab('left')}
       </SwipeableDrawer>
     </React.Fragment>
-      }
-      {isMobile && 
+      </Box>
+      <Box sx={{ display: { xs: 'block', sm: 'none' } }}>
        <React.Fragment key={'left'}>
        <MenuRoundedIcon onClick={toggleDrawer('left', true)}/>
        <SwipeableDrawer
@@ -87,7 +89,7 @@ export default function SideBar() {
          {list('left')}
        </SwipeableDrawer>
      </React.Fragment>
-      }
+      </Box>
       
        
      
