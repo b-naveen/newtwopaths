@@ -170,7 +170,7 @@ function MenuItems() {
                     },
                   }}
                 >
-                  Faq's
+                  Faqs
                 </Button>    
                 </Link>         
                 <Link href="/contactUs">      
