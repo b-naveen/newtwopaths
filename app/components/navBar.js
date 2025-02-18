@@ -289,7 +289,7 @@ if(scroll === true){
                     },
                   }}
                 >
-                  Faq's
+                  FAQs
                 </Button>    
                 </Link>               
                 <Link href="/contactUs">      

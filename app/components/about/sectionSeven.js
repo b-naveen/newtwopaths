@@ -60,7 +60,7 @@ function SectionSeven() {
                   }}
                 >
           <Paper elevation = {9} sx = {{padding: '30px', borderRadius: '30px', display: 'flex', flexDirection:'column', justifyContent: 'center', alignItems: 'center'}}>
-          <Image src={round1.src} width={200} height={200} />
+          <Image src={round1.src} width={200} height={200} alt = 'image' />
           <Typography  align = 'center' fontSize={26} fontWeight={700} sx = {{marginTop: '20px'}}>
           Keane Varick
           </Typography>
@@ -84,7 +84,7 @@ function SectionSeven() {
                   }}
                 >
         <Paper elevation = {9} sx = {{padding: '30px', borderRadius: '30px', display: 'flex', flexDirection:'column', justifyContent: 'center', alignItems: 'center'}}>
-          <Image src={round3.src} width={200} height={200} />
+          <Image src={round3.src} width={200} height={200} alt = 'image' />
           <Typography  align = 'center' fontSize={26} fontWeight={700} sx = {{marginTop: '20px'}}>
           Dezign Studio
           </Typography>
@@ -107,7 +107,7 @@ function SectionSeven() {
                   }}
                 >
         <Paper elevation = {9} sx = {{padding: '30px', borderRadius: '30px', display: 'flex', flexDirection:'column', justifyContent: 'center', alignItems: 'center'}}>
-          <Image src={round2.src} width={200} height={200} />
+          <Image src={round2.src} width={200} height={200} alt = 'image' />
           <Typography  align = 'center' fontSize={26} fontWeight={700} sx = {{marginTop: '20px'}}>
           Eric
           </Typography>
@@ -131,7 +131,7 @@ function SectionSeven() {
                   }}
                 >
         <Paper elevation = {9} sx = {{padding: '30px', borderRadius: '30px', display: 'flex', flexDirection:'column', justifyContent: 'center', alignItems: 'center', marginTop: '30px'}}>
-          <Image src={round4.src} width={200} height={200} />
+          <Image src={round4.src} width={200} height={200} alt = 'image' />
           <Typography  align = 'center' fontSize={26} fontWeight={700} sx = {{marginTop: '20px'}}>
           James
           </Typography>
