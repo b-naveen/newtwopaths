@@ -80,7 +80,7 @@ export default function AccordionExpandIcon() {
         </AccordionSummary>
         <AccordionDetails>
           <Typography>
-          No, each protocol for any issue is specifically tailored to the needs of that individual. We rotate protocols based on the priority of what needs to be addressed at that time, to help work through the different layers of the body's needs.
+          No, each protocol for any issue is specifically tailored to the needs of that individual. We rotate protocols based on the priority of what needs to be addressed at that time, to help work through the different layers of the bodys needs.
           </Typography>
         </AccordionDetails>
       </Accordion>
@@ -108,12 +108,12 @@ export default function AccordionExpandIcon() {
         </AccordionSummary>
         <AccordionDetails>
           <Typography>
-          While you're still breathing, hope is alive! We completely understand the reluctance that many people may have in investing in another practitioner, especially after previous experiences fell short of expectations. Our goal is to be the LAST doctor you need to see. We create personalized protocols based on your unique biochemical individuality, steering away from generic, one-size-fits-all approaches.
+          While you are still breathing, hope is alive! We completely understand the reluctance that many people may have in investing in another practitioner, especially after previous experiences fell short of expectations. Our goal is to be the LAST doctor you need to see. We create personalized protocols based on your unique biochemical individuality, steering away from generic, one-size-fits-all approaches.
 <br></br>
 To provide assurance, we have numerous positive reviews and testimonials that offer insights into the experiences of others who have worked with us to address their health issues. Additionally, we offer a wealth of free resources, including research articles, posts on Facebook and Instagram, and videos related to the conditions we address.
 <br></br>
 
-You can find these resources on our website, Facebook page, and the True Healing Strategies Facebook group. Feel free to explore the videos on our YouTube channel and join our Facebook group to witness how we engage directly with individuals we've helped, connect with the community, and address any questions you may have.
+You can find these resources on our website, Facebook page, and the True Healing Strategies Facebook group. Feel free to explore the videos on our YouTube channel and join our Facebook group to witness how we engage directly with individuals we have helped, connect with the community, and address any questions you may have.
 <br></br>
 
 Your confidence in choosing to work with us is paramount, and we encourage you to thoroughly explore our resources before making a commitment
@@ -130,7 +130,7 @@ Your confidence in choosing to work with us is paramount, and we encourage you t
         </AccordionSummary>
         <AccordionDetails>
           <Typography>
-          Over time, we've honed our expertise in managing situations involving extreme sensitivity, including issues related to CIRS, Mast Cell Activation Syndrome (MCAS), and histamine problems. In cases where the body is overloaded and overly reactive, we have developed effective methods to facilitate the clearance of toxins and infections.          </Typography>
+          Over time, we have honed our expertise in managing situations involving extreme sensitivity, including issues related to CIRS, Mast Cell Activation Syndrome (MCAS), and histamine problems. In cases where the body is overloaded and overly reactive, we have developed effective methods to facilitate the clearance of toxins and infections.          </Typography>
         </AccordionDetails>
       </Accordion>
       <Accordion sx = {{width: '80vw'}}>
