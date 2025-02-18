@@ -52,7 +52,7 @@ export default function AccordionExpandIcon() {
         </AccordionSummary>
         <AccordionDetails>
           <Typography>
-          We collaborate with a diverse range of clients, recognizing that the root cause of most diseases often stems from an accumulation of toxins and infections. Our focus primarily revolves around addressing conditions such as Lyme disease and co-infections,visual snow, hppd PANS/PANDAS, parasites, fatigue, thyroid issues, infertility, hormone imbalances, autoimmune disorders, and chronic illnesses. We thrive on engaging with complex cases, and our guiding principle is, "I may not be your initial doctor, but I aspire to be your final one."
+          We collaborate with a diverse range of clients, recognizing that the root cause of most diseases often stems from an accumulation of toxins and infections. Our focus primarily revolves around addressing conditions such as Lyme disease and co-infections,visual snow, hppd PANS/PANDAS, parasites, fatigue, thyroid issues, infertility, hormone imbalances, autoimmune disorders, and chronic illnesses. We thrive on engaging with complex cases, and our guiding principle is, I may not be your initial doctor, but I aspire to be your final one.
           </Typography>
         </AccordionDetails>
       </Accordion>
@@ -76,7 +76,7 @@ export default function AccordionExpandIcon() {
           aria-controls="panel2-content"
           id="panel2-header"
         >
-          <Typography component="span">+ Do you have "one size fits all" protocols for different conditions?</Typography>
+          <Typography component="span">+ Do you have one size fits all protocols for different conditions?</Typography>
         </AccordionSummary>
         <AccordionDetails>
           <Typography>
