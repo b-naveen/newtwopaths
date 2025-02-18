@@ -270,7 +270,28 @@ if(scroll === true){
                 >
                   Donate
                 </Button>    
-                </Link>         
+                </Link>   
+                <Link href="/faq">   
+                <Button
+                  variant="text"
+                  sx={{
+                    borderRadius: "30px",
+                    color: "rgb(87, 87, 87)",
+                    textTransform: "none",
+                    fontWeight: "300",
+                    fontSize: "18px",
+                    paddingRight: '35px',
+                    "&:hover": {
+                      backgroundColor: "transparent",
+                      color: "green",
+                      textDecoration: "underline",
+                      textUnderlineOffset: "10px",
+                    },
+                  }}
+                >
+                  Faq's
+                </Button>    
+                </Link>               
                 <Link href="/contactUs">      
                 <Button
                   variant="outlined"

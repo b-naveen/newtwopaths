@@ -1,3 +1,4 @@
+'use client'
 import { Box, Button, Paper, Typography } from "@mui/material";
 import React from "react";
 import logo from "/public/logos/logo.svg";
@@ -5,6 +6,7 @@ import Image from "next/image";
 import { px } from "framer-motion";
 import FiberManualRecordIcon from "@mui/icons-material/FiberManualRecord";
 import Link from "next/link";
+import CountUp from "react-countup";
 
 function Pricing() {
   return (
@@ -31,6 +33,23 @@ function Pricing() {
           <Typography fontSize={40} fontWeight={700}>
             €895
           </Typography>
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '35vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={0}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
+        />
+      </Box>
           <Typography
             align="center"
             fontSize={22}
@@ -143,9 +162,9 @@ function Pricing() {
               No consultation fee or tests required{" "}
             </Typography>
           </Box>
-          <Link href="https://buy.stripe.com/00g7uZ1085Fj0VObIJ">
+          {/* <Link href="https://buy.stripe.com/00g7uZ1085Fj0VObIJ"> */}
           <Button
-            variant="outlined"
+            variant="disabled"
             sx={{
               borderRadius: "50px",
               color: "white",
@@ -169,7 +188,14 @@ function Pricing() {
           >
             Join Now
           </Button>
-          </Link>
+          <Typography
+                fontSize={18}
+                fontWeight={400}
+                sx={{ marginLeft: "10px" }}
+              >
+                All slots in the standard package are filled up. Please try again later.
+              </Typography>
+          {/* </Link> */}
         </Paper>
       </Box>
       <Box sx={{ width: "50vw" }}>
@@ -192,6 +218,23 @@ function Pricing() {
           <Typography fontSize={40} fontWeight={700}>
             €2,495
           </Typography>
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '35vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={10}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
+        />
+      </Box>
           <Typography
             align="center"
             fontSize={22}
@@ -390,6 +433,23 @@ The $250 consultation fee will be applied to the Premium Package if you move for
           <Typography fontSize={40} fontWeight={700}>
             €895
           </Typography>
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '35vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={0}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
+        />
+      </Box>
           <Typography
             align="center"
             fontSize={22}
@@ -504,7 +564,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
           </Box>
           <Link href="https://buy.stripe.com/00g7uZ1085Fj0VObIJ">
           <Button
-            variant="outlined"
+            variant="disabled"
             sx={{
               borderRadius: "50px",
               color: "white",
@@ -551,6 +611,23 @@ The $250 consultation fee will be applied to the Premium Package if you move for
           <Typography fontSize={40} fontWeight={700}>
             €2,495
           </Typography>
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '35vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={10}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
+        />
+      </Box>
           <Typography
             align="center"
             fontSize={22}
@@ -752,6 +829,23 @@ The $250 consultation fee will be applied to the Premium Package if you move for
           <Typography fontSize={40} fontWeight={700}>
             €895
           </Typography>
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '35vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={0}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
+        />
+      </Box>
           <Typography
             align="center"
             fontSize={22}
@@ -864,9 +958,9 @@ The $250 consultation fee will be applied to the Premium Package if you move for
               No consultation fee or tests required{" "}
             </Typography>
           </Box>
-          <Link href="/https://buy.stripe.com/00g7uZ1085Fj0VObIJ">
+          {/* <Link href="/https://buy.stripe.com/00g7uZ1085Fj0VObIJ"> */}
           <Button
-            variant="outlined"
+            variant="disabled"
             sx={{
               borderRadius: "50px",
               color: "white",
@@ -890,7 +984,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
           >
             Join Now
           </Button>
-          </Link>
+          {/* </Link> */}
         </Paper>
       </Box>
       <Box sx={{ }}>
@@ -913,6 +1007,23 @@ The $250 consultation fee will be applied to the Premium Package if you move for
           <Typography fontSize={40} fontWeight={700}>
             €2,495
           </Typography>
+          <Box
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          justifyContent: "center",
+          alignItems: "center",
+          width: '35vw'
+        }}
+      >
+      <Typography fontSize = {24} fontWeight={500} color= "rgb(87, 87, 87)">No of slots available : </Typography>
+
+        <CountUp
+          end={10}
+          enableScrollSpy={true}
+          style={{ fontSize: "24px", fontWeight: 500, color: "green", marginLeft: '10px' }}
+        />
+      </Box>
           <Typography
             align="center"
             fontSize={22}
