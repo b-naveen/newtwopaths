@@ -50,20 +50,22 @@ export default function SectionOne() {
             <Typography fontSize="20px" fontWeight="400">
             Let’s rebuild your health with a personalized treatment plan so you can finally heal and fulfill your full potential.
             </Typography>
-            <Link href = '/pricing'>
+            <Link href = 'https://calendly.com/twolifepath'>
             <Button
               variant="outlined"
               sx={{
-                borderRadius: "50px",
+                display: 'flex',
+                flexDirection: 'column',
+                borderRadius: "10px",
                 color: "white",
                 textTransform: "none",
                 fontWeight: "300",
                 fontSize: "15px",
                 marginRight: "50px",
                 backgroundColor: "green",
-                paddingLeft: "20px",
-                paddingRight: "20px",
-                height: "40px",
+                // paddingLeft: "20px",
+                // paddingRight: "20px",
+                height: "130px",
                 boxShadow: "4.0px 8.0px 8.0px hsl(0deg 0% 0% / 0.38)",
                 marginTop: "20px",
                 "&:hover": {
@@ -75,7 +77,12 @@ export default function SectionOne() {
                 },
               }}
             >
-              Join the Recovery Program
+              <Typography sx = {{fontSize: '22px', fontWeight: '700'}}>
+              See if our Recovery Program can solve your chronic symptoms
+              </Typography>
+              <Typography>
+              Well build your personal roadmap to thriving health using our proven recovery system(10 spots/month)
+              </Typography>
             </Button>
             </Link>
             </Box>
@@ -154,20 +161,21 @@ export default function SectionOne() {
             <Typography align = 'center' fontSize="20px" fontWeight="400">
             Let’s rebuild your health with a personalized treatment plan so you can finally heal and fulfill your full potential.
             </Typography>
-            <Link href = '/pricing'>
+            <Link href = 'https://calendly.com/twolifepath'>
             <Button
               variant="outlined"
               sx={{
-                borderRadius: "50px",
+                display: 'flex',
+                flexDirection: 'column',
+                borderRadius: "10px",
                 color: "white",
                 textTransform: "none",
                 fontWeight: "300",
                 fontSize: "15px",
-                // marginRight: "50px",
                 backgroundColor: "green",
-                paddingLeft: "20px",
-                paddingRight: "20px",
-                height: "40px",
+                // paddingLeft: "20px",
+                // paddingRight: "20px",
+                height: "200px",
                 boxShadow: "4.0px 8.0px 8.0px hsl(0deg 0% 0% / 0.38)",
                 marginTop: "20px",
                 "&:hover": {
@@ -179,7 +187,12 @@ export default function SectionOne() {
                 },
               }}
             >
-              Join the Recovery Program
+              <Typography sx = {{fontSize: '22px', fontWeight: '700'}}>
+              See if our Recovery Program can solve your chronic symptoms
+              </Typography>
+              <Typography>
+              Well build your personal roadmap to thriving health using our proven recovery system(10 spots/month)
+              </Typography>
             </Button>
             </Link>
             {/* <div
@@ -265,20 +278,22 @@ export default function SectionOne() {
             <Typography align = 'center' fontSize="20px" fontWeight="400">
             Let’s rebuild your health with a personalized treatment plan so you can finally heal and fulfill your full potential.
             </Typography>
-            <Link href = '/pricing'>
+            <Link href = 'https://calendly.com/twolifepath'>
             <Button
               variant="outlined"
               sx={{
-                borderRadius: "50px",
+                display: 'flex',
+                flexDirection: 'column',
+                borderRadius: "10px",
                 color: "white",
                 textTransform: "none",
                 fontWeight: "300",
                 fontSize: "15px",
-                // marginRight: "50px",
+                marginRight: "50px",
                 backgroundColor: "green",
-                paddingLeft: "20px",
-                paddingRight: "20px",
-                height: "40px",
+                // paddingLeft: "20px",
+                // paddingRight: "20px",
+                height: "130px",
                 boxShadow: "4.0px 8.0px 8.0px hsl(0deg 0% 0% / 0.38)",
                 marginTop: "20px",
                 "&:hover": {
@@ -290,7 +305,12 @@ export default function SectionOne() {
                 },
               }}
             >
-              Join the Recovery Program
+              <Typography sx = {{fontSize: '22px', fontWeight: '700'}}>
+              See if our Recovery Program can solve your chronic symptoms
+              </Typography>
+              <Typography>
+              Well build your personal roadmap to thriving health using our proven recovery system(10 spots/month)
+              </Typography>
             </Button>
             </Link>
           </Box>
