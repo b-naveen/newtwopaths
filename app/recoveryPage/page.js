@@ -1,0 +1,36 @@
+import React from 'react'
+import SectionOne from './recoverypage/sectionOne'
+import SectionTwo from './recoverypage/sectionTwo'
+import { Box } from '@mui/material'
+import SectionThree from './recoverypage/sectionThree'
+import SectionFour from './recoverypage/sectionFour'
+import SectionFive from './recoverypage/sectionFive'
+import SectionEight from './recoverypage/sectionEight'
+import SectionNine from './recoverypage/sectionNine'
+
+// import SectionSix from '../components/recoverypage/sectionSix'
+import dynamic from 'next/dynamic'
+ import FaqSection from "../components/faqs/faq"
+const SectionSix = dynamic(() => import('./recoverypage/sectionSix'), { ssr: false })
+const SectionSeven = dynamic(() => import('./recoverypage/sectionSeven'), { ssr: false })
+
+function RecoveryProgram() {
+    return (
+        <Box>
+        <SectionOne/>
+        <SectionEight/>
+        <SectionTwo/>
+        
+        <SectionFour/>
+        <SectionThree/>
+        
+        <SectionFive/>
+        <SectionNine/>
+        {/* <SectionSix/> */}
+        <SectionSeven/>
+        <FaqSection/>
+        </Box>
+    )
+}
+
+export default RecoveryProgram
