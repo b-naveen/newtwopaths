@@ -45,7 +45,7 @@ function SectionNine() {
                     </Paper>
                 </Box>
             </Box>
-            <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none',backgroundImage: `url(${greenBack.src})` } }}>
+            <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none',backgroundImage: `url(${greenBack.src})`, width: '100vw' } }}>
             <Typography align = 'center' fontSize = '40px' fontWeight='700' color = 'white' sx = {{paddingTop: '50px'}}>
                  TwoPaths has three Key Features
                </Typography>

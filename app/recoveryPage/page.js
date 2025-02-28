@@ -7,6 +7,7 @@ import SectionFour from './recoverypage/sectionFour'
 import SectionFive from './recoverypage/sectionFive'
 import SectionEight from './recoverypage/sectionEight'
 import SectionNine from './recoverypage/sectionNine'
+import SectionTen from './recoverypage/sectionTen'
 
 // import SectionSix from '../components/recoverypage/sectionSix'
 import dynamic from 'next/dynamic'
@@ -19,6 +20,7 @@ function RecoveryProgram() {
         <Box>
         <SectionOne/>
         <SectionEight/>
+        <SectionTen/>
         <SectionTwo/>
         
         <SectionFour/>
