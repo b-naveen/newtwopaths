@@ -5,6 +5,9 @@ import React from "react";
 import one from "/public/images/problems/nerve.jpg"
 import two from "/public/images/problems/nerves.jpeg"
 import three from "/public/images/problems/excercise.jpg"
+import onee from "/public/images/problems/one.png"
+import twoo from "/public/images/problems/two.png"
+import threee from "/public/images/problems/three.png"
 import greenBack from "/public/images/problems/green.png"
 import programpic from "/public/images/problems/program.jpg"
 
@@ -15,10 +18,10 @@ function SectionNine() {
         <Box>
             <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block',backgroundImage: `url(${greenBack.src})` } }}>
             <Box sx = {{display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingTop: '50px'}}>
-            <Typography align = 'center' fontSize='40px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '10px' }}>
+            <Typography align = 'center' fontSize='50px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '10px' }}>
                  The Brand New
                </Typography>
-               <Typography align = 'center' fontSize='40px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
+               <Typography align = 'center' fontSize='50px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
                  TwoPaths Recovery Academy !
                </Typography>
                </Box>
@@ -35,7 +38,7 @@ function SectionNine() {
                        The CORE tried and tested Two Paths Recovery Program
                         </Typography>
                         <Typography color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        8 Phases of a comprehensive transformational system based work module on the principals of Functional medicine with easy to follow video modules
+                        8 Phases of a comprehensive transformational system based on the principals of Functional medicine with easy to follow video modules
                         </Typography>
                         </Box>
                     </Paper>
@@ -62,7 +65,7 @@ function SectionNine() {
                         Energy system module
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '18px' sx = {{}}>
-                        Bringing together sets of execrises from a collection of ancient practices that will move you out of states of fear and panic
+                        Bringing together sets of exercises  from a collection of ancient practices that will move you out of states of fear and panic
                         </Typography>
                         </Box>
                     </Paper>
@@ -73,18 +76,50 @@ function SectionNine() {
                         Physical assessment module 
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '18px' sx = {{}}>
-                        We help address physical issues that are contributing to your symtome
+                        We help address physical issues that are contributing to your symptoms
                                                 </Typography>
                                                 </Box>
+                    </Paper>
+                </Box>
+                <Typography align = 'center' fontSize='40px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '10px' }}>
+                TwoPaths Key Features
+               </Typography>
+                <Box sx={{ height: '100vh', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+                    <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '400px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                        <Image src={onee.src} height={200} width={300} alt='image' style={{ marginTop: '-150px' }} />
+                        <Typography align = 'center' fontSize='30px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', marginBottom: '10px', marginTop: '10px' }}>
+                            Live Coaching with Jay
+                        </Typography>
+                        <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
+                        Live coaching with jay 2x per weex for 6 weeks
+                        </Typography>
+                    </Paper>
+                    <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '400px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                        <Image src={twoo.src} height={200} width={300} alt='image' style={{ marginTop: '-150px' }} />
+                        <Typography align = 'center' fontSize='30px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', marginBottom: '10px', marginTop: '10px' }}>
+                            6 Months Full Support
+                        </Typography>
+                        <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
+                        Calls for clarity and direct messaging with our two paths coaches
+                        </Typography>
+                    </Paper>
+                    <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '400px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                        <Image src={threee.src} height={200} width={300} alt='image' style={{ marginTop: '-150px' }} />
+                        <Typography align = 'center' fontSize='30px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', marginBottom: '10px', marginTop: '10px' }}>
+                            6 Months Access
+                        </Typography>
+                        <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
+                        Access to the two paths program, support and updates
+                        </Typography>
                     </Paper>
                 </Box>
             </Box>
             <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none',backgroundImage: `url(${greenBack.src})`} }}>
             <Box sx = {{display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingTop: '50px'}}>
-            <Typography align = 'center' fontSize='40px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '10px' }}>
+            <Typography align = 'center' fontSize='50px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '10px' }}>
                  The Brand New
                </Typography>
-               <Typography align = 'center' fontSize='40px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
+               <Typography align = 'center' fontSize='50px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
                  TwoPaths Recovery Academy !
                </Typography>
                </Box>
@@ -101,7 +136,7 @@ function SectionNine() {
                        The CORE tried and tested Two Paths Recovery Program
                         </Typography>
                         <Typography color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        8 Phases of a comprehensive transformational system based work module on the principals of Functional medicine with easy to follow video modules
+                        8 Phases of a comprehensive transformational system based on the principals of Functional medicine with easy to follow video modules
                         </Typography>
                         </Box>
                     </Paper>
@@ -128,7 +163,7 @@ function SectionNine() {
                         Energy system module
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '18px' sx = {{}}>
-                        Bringing together sets of execrises from a collection of ancient practices that will move you out of states of fear and panic
+                        Bringing together sets of exercises from a collection of ancient practices that will move you out of states of fear and panic
                         </Typography>
                         </Box>
                     </Paper>
@@ -139,9 +174,41 @@ function SectionNine() {
                         Physical assessment module 
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '18px' sx = {{}}>
-                        We help address physical issues that are contributing to your symtome
+                        We help address physical issues that are contributing to your symptoms
                                                 </Typography>
                                                 </Box>
+                    </Paper>
+                </Box>
+                <Typography align = 'center' fontSize='40px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
+                TwoPaths Key Features
+               </Typography>
+                <Box sx={{ height: '150vh', display: 'flex', justifyContent: 'center', alignItems: 'center', flexDirection: 'column' }}>
+                <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '450px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '150px', marginTop: '-200px' }}>
+                        <Image src={onee.src} height={200} width={300} alt='image' style={{ marginTop: '-150px' }} />
+                        <Typography align = 'center' fontSize='28px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', marginBottom: '10px', marginTop: '10px' }}>
+                            Live Coaching with Jay
+                        </Typography>
+                        <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
+                        Live coaching with jay 2x per weex for 6 weeks
+                        </Typography>
+                    </Paper>
+                    <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '450px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '150px' }}>
+                        <Image src={twoo.src} height={200} width={300} alt='image' style={{ marginTop: '-150px' }} />
+                        <Typography align = 'center' fontSize='28px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', marginBottom: '10px', marginTop: '10px' }}>
+                            6 Months Full Support
+                        </Typography>
+                        <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
+                        Calls for clarity and direct messaging with our two paths coaches
+                        </Typography>
+                    </Paper>
+                    <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '450px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                        <Image src={threee.src} height={200} width={300} alt='image' style={{ marginTop: '-150px' }} />
+                        <Typography align = 'center' fontSize='28px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', marginBottom: '10px', marginTop: '10px' }}>
+                            6 Months Access
+                        </Typography>
+                        <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
+                        Access to the two paths program, support and updates
+                        </Typography>
                     </Paper>
                 </Box>
             </Box>
@@ -167,7 +234,7 @@ function SectionNine() {
                        The CORE tried and tested Two Paths Recovery Program
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingBottom: '20px'}}>
-                        8 Phases of a comprehensive transformational system based work module on the principals of Functional medicine with easy to follow video modules
+                        8 Phases of a comprehensive transformational system based on the principals of Functional medicine with easy to follow video modules
                         </Typography>
                         </Box>
                     </Paper>
@@ -194,7 +261,7 @@ function SectionNine() {
                         Energy system module
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '18px' sx = {{}}>
-                        Bringing together sets of execrises from a collection of ancient practices that will move you out of states of fear and panic
+                        Bringing together sets of exercises from a collection of ancient practices that will move you out of states of fear and panic
                         </Typography>
                         </Box>
                     </Paper>
@@ -205,12 +272,43 @@ function SectionNine() {
                         Physical assessment module 
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '18px' sx = {{}}>
-                        We help address physical issues that are contributing to your symtome
+                        We help address physical issues that are contributing to your symptoms
                                                 </Typography>
                                                 </Box>
                     </Paper>
                 </Box>
-
+                <Typography align = 'center' fontSize='40px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', paddingBottom: '30px' }}>
+                 TwoPaths Key Features
+               </Typography>
+                <Box sx={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', marginTop: '200px' }}>
+                <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '320px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '150px', marginTop: '-100px' }}>
+                        <Image src={onee.src} height={200} width={250} alt='image' style={{ marginTop: '-150px' }} />
+                        <Typography align = 'center' fontSize='28px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', marginBottom: '10px', marginTop: '10px' }}>
+                            Live Coaching with Jay
+                        </Typography>
+                        <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
+                        Live coaching with jay 2x per weex for 6 weeks
+                        </Typography>
+                    </Paper>
+                    <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '320px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '150px' }}>
+                        <Image src={twoo.src} height={200} width={250} alt='image' style={{ marginTop: '-150px' }} />
+                        <Typography align = 'center' fontSize='28px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', marginBottom: '10px', marginTop: '10px' }}>
+                            6 Months Full Support
+                        </Typography>
+                        <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
+                        Calls for clarity and direct messaging with our two paths coaches
+                        </Typography>
+                    </Paper>
+                    <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '320px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '50px' }}>
+                        <Image src={threee.src} height={200} width={250} alt='image' style={{ marginTop: '-150px' }} />
+                        <Typography align = 'center' fontSize='28px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', marginBottom: '10px', marginTop: '10px' }}>
+                            6 Months Access
+                        </Typography>
+                        <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
+                        Access to the two paths program, support and updates
+                        </Typography>
+                    </Paper>
+                </Box>
             </Box>
         </Box>
     );

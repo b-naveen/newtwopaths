@@ -117,6 +117,20 @@ Your confidence in choosing to work with us is paramount, and we encourage you t
           Over time, we have honed our expertise in managing situations involving extreme sensitivity, including issues related to CIRS, Mast Cell Activation Syndrome (MCAS), and histamine problems. In cases where the body is overloaded and overly reactive, we have developed effective methods to facilitate the clearance of toxins and infections.          </Typography>
         </AccordionDetails>
       </Accordion>
+      <Accordion sx = {{width: '80vw'}}>
+        <AccordionSummary
+          expandIcon={<ArrowDropDownIcon />}
+          aria-controls="panel2-content"
+          id="panel2-header"
+        >
+          <Typography component="span">+ Do you accept payment plans</Typography>
+        </AccordionSummary>
+        <AccordionDetails>
+          <Typography>
+          Not at this time.
+          </Typography>
+        </AccordionDetails>
+      </Accordion>
       
       <Typography sx = {{fontWeight: '700', fontSize: '30px', marginTop: '30px'}}>
       Still Have questions?

@@ -140,7 +140,7 @@ function SectionEight() {
                 You are not alone.
                 </Typography>
                 <Typography align = 'center' fontSize = '24px' fontWeight={600} sx = {{width: '80vw'}}>
-                Most of our clients have been there too. At my clinic, we listen, uncover the root cause, and address real suffering, instead of just giving you band-aid solutions.
+                Most of our clients have been there too. We listen, uncover the root cause, and address real suffering, instead of just giving you band-aid solutions.
                 </Typography>
                 <Link href = 'https://calendly.com/twolifepath'>
             <Button
@@ -307,7 +307,7 @@ function SectionEight() {
                 You are not alone.
                 </Typography>
                 <Typography align = 'center' fontSize = '22px' fontWeight={600} sx = {{width: '95vw'}}>
-                Most of our clients have been there too. At my clinic, we listen, uncover the root cause, and address real suffering, instead of just giving you band-aid solutions.
+                Most of our clients have been there too. We listen, uncover the root cause, and address real suffering, instead of just giving you band-aid solutions.
                 </Typography>
                 <Link href = 'https://calendly.com/twolifepath'>
             <Button
@@ -460,7 +460,7 @@ function SectionEight() {
                 You are not alone.
                 </Typography>
                 <Typography align = 'center' fontSize = '24px' fontWeight={600} sx = {{width: '95vw'}}>
-                Most of our clients have been there too. At my clinic, we listen, uncover the root cause, and address real suffering, instead of just giving you band-aid solutions.
+                Most of our clients have been there too. We listen, uncover the root cause, and address real suffering, instead of just giving you band-aid solutions.
                 </Typography>
                 <Link href = 'https://calendly.com/twolifepath'>
             <Button

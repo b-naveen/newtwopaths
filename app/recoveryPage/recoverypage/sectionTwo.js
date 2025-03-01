@@ -85,8 +85,7 @@ function SectionTwo() {
           align="left"
           sx={{ color: "rgb(87, 87, 87)", marginTop: "10px", width: "28vw" }}
         >
-          Health is an individual journey, therefore our services are entirely
-          personalised and include any combination of the following:{" "}
+          Program benefits include the following:
         </Typography>
         </motion.div>
         <Box sx = {{display: 'flex'}}>
@@ -204,8 +203,7 @@ function SectionTwo() {
           align="center"
           sx={{ color: "rgb(87, 87, 87)", marginTop: "10px", padding: '20px'}}
         >
-          Health is an individual journey, therefore our services are entirely
-          personalised and include any combination of the following:{" "}
+          Program benefits include the following:
         </Typography>
         <Box sx = {{display: 'flex', flexDirection: 'column', justifyContent: 'flex-start', paddingRight: '20px', paddingLeft: '20px' }}>
         <Box sx={{ display: "flex", alignItems: "center", marginTop: "20px" }}>
@@ -326,8 +324,7 @@ function SectionTwo() {
           align="left"
           sx={{ color: "rgb(87, 87, 87)", marginTop: "10px", width: "28vw" }}
         >
-          Health is an individual journey, therefore our services are entirely
-          personalised and include any combination of the following:{" "}
+         Program benefits include the following:
         </Typography>
         </motion.div>
         <Box sx = {{display: 'flex'}}>

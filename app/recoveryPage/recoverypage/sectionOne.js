@@ -27,22 +27,23 @@ export default function SectionOne() {
       </Typography> */}
        
             <Box sx = {{display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', padding: '30px'}}>
-            <Typography align="center" fontSize="24px" fontWeight="500" color="rgb(8,51,57)" sx = {{width: '80vw'}}>
-            For Individuals With Chronic, Unexplained Symptoms Who Are Serious About Regaining Their Energy & Reclaiming Their lives
-            </Typography>
+            
             <Typography align = 'center' fontSize="42px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '20px', width: '80vw'}}>
-            How I Went From Hospital Bed To Spending Quality Time With Loved Ones, Traveling, And Exercising In 11 Months Using This Simple Discovery          
+            How I Went From Suffering From A Host Of Crazy Symptoms Including Visual Snow, DPDR, Tinnitus, and Panic Attacks To Travelling , Spending Time With Loved Ones and Exercising In Just 10 Months After Implementing A Tranformational Healing Program          
             </Typography>
             <Typography fontSize="36px" fontWeight="700" color="rgb(8,51,57)">
-            And how we have helped hundreds of people do the same           
+            And now we are helping many people do the same.           
              </Typography>
+             <Typography align="center" fontSize="24px" fontWeight="500" color="rgb(8,51,57)" sx = {{width: '80vw'}}>
+            For Individuals With Chronic, Unexplained Symptoms Who Are Serious About Regaining Their Energy & Reclaiming Their lives
+            </Typography>
              <Typography fontSize="20px" fontWeight="700" color="rgb(8,51,57)">
              Visual Snow Syndrome | HPPD | Lyme Disease | DPDR | Mold Toxicity | Chronic Fatigue Syndrome | Autoimmune Disorders           
              </Typography>
              <Box sx = {{marginTop: '20px'}}>
               <Paper elevation={5} sx = {{padding: '10px'}}>
              <iframe
-            src={"https://www.youtube.com/embed/NGKUZcSdtvI"}
+            src={"https://www.youtube.com/embed/rflUXLLOm6w"}
             allowFullscreen
             width="1120px"
             height="600px"
@@ -111,18 +112,21 @@ export default function SectionOne() {
             For individuals with Chronic, Unexplained Symptoms who are serious about regaining their energy & Reclaiming their lives
             </Typography> */}
             <Typography align = 'center' fontSize="26px" fontWeight="700" color="rgb(8,51,57)" sx = {{paddingBottom: '10px', width: '95vw', lineHeight: '30px'}}>
-            How I went From Hospital Bed To Spending Quality Time With Loved Ones, Traveling, And Exercising In 11 Months Using This Simple Discovery          
+            How I went from suffering from a host of crazy symptoms including  visual snow, DPDR, tinnitus, and  panic attacks to travelling , spending time with loved ones and exercising in just 10 months after implementing a tranformational healing  program          
             </Typography>
             <Typography align = 'center' fontSize="20px" fontWeight="700" color="rgb(8,51,57)" sx = {{paddingBottom: '10px'}}>
-            And How We Have Helped Hundreds Of People Do The Same           
+            And now we are helping many people do the same           
              </Typography>
+             <Typography align="center" fontSize="24px" fontWeight="500" color="rgb(8,51,57)" sx = {{width: '90vw'}}>
+            For individuals with Chronic, Unexplained Symptoms who are serious about regaining their energy & Reclaiming their lives
+            </Typography>
              <Typography align = 'justify' fontSize="16px" fontWeight="700" color="rgb(8,51,57)">
              Visual Snow Syndrome | HPPD | Lyme Disease | DPDR | Mold Toxicity | Chronic Fatigue Syndrome | Autoimmune Disorders           
              </Typography>
              <Box sx = {{marginTop: '20px'}}>
               <Paper elevation={5} sx = {{padding: '10px'}}>
              <iframe
-            src={"https://www.youtube.com/embed/NGKUZcSdtvI"}
+            src={"https://www.youtube.com/embed/rflUXLLOm6w"}
             allowFullscreen
             width="340px"
             height="190px"
@@ -187,22 +191,23 @@ export default function SectionOne() {
       </Typography> */}
        
             <Box sx = {{display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', padding: '10px'}}>
-            <Typography align="center" fontSize="24px" fontWeight="500" color="rgb(8,51,57)" sx = {{width: '90vw'}}>
-            For individuals with Chronic, Unexplained Symptoms who are serious about regaining their energy & Reclaiming their lives
-            </Typography>
+            
             <Typography align = 'center' fontSize="42px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '20px', width: '90vw'}}>
-            How I went from hospital bed to spending quality time with loved ones, traveling, and exercising in 11 months using this Simple Discovery          
+            How I went from suffering from a host of crazy symptoms including  visual snow, DPDR, tinnitus, and  panic attacks to travelling , spending time with loved ones and exercising in just 10 months after implementing a tranformational healing  program          
             </Typography>
             <Typography align = 'center' fontSize="36px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px'}}>
-            And how we have helped hundreds of people do the same           
+            And now we are helping many people do the same          
              </Typography>
+             <Typography align="center" fontSize="24px" fontWeight="500" color="rgb(8,51,57)" sx = {{width: '90vw'}}>
+            For individuals with Chronic, Unexplained Symptoms who are serious about regaining their energy & Reclaiming their lives
+            </Typography>
              <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)" sx = {{width: '90vw'}}>
              Visual Snow Syndrome | HPPD | Lyme Disease | DPDR | Mold Toxicity | Chronic Fatigue Syndrome | Autoimmune Disorders           
              </Typography>
              <Box sx = {{marginTop: '20px'}}>
               <Paper elevation={5} sx = {{padding: '10px'}}>
              <iframe
-            src={"https://www.youtube.com/embed/NGKUZcSdtvI"}
+            src={"https://www.youtube.com/embed/rflUXLLOm6w"}
             allowFullscreen
             width="750px"
             height="400px"
