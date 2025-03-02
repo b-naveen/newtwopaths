@@ -313,7 +313,7 @@ function SectionFive() {
           </Paper>
           </motion.div>
         </Box>
-        <Link href = 'https://calendly.com/twolifepath'>
+        <Link href = '/questionnaire'>
             <Button
               variant="outlined"
               sx={{
@@ -660,7 +660,7 @@ function SectionFive() {
       </Paper>
       </motion.div>
     </Box>
-    <Link href = 'https://calendly.com/twolifepath'>
+    <Link href = '/questionnaire'>
             <Button
               variant="outlined"
               sx={{
@@ -1004,7 +1004,7 @@ function SectionFive() {
       </Paper>
       </motion.div>
     </Box>
-    <Link href = 'https://calendly.com/twolifepath'>
+    <Link href = '/questionnaire'>
             <Button
               variant="outlined"
               sx={{

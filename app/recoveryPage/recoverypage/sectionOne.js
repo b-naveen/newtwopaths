@@ -51,7 +51,7 @@ export default function SectionOne() {
           />
           </Paper>
           </Box>
-            <Link href = 'https://calendly.com/twolifepath'>
+            <Link href = '/questionnaire'>
             <Button
               variant="outlined"
               sx={{
@@ -134,7 +134,7 @@ export default function SectionOne() {
           />
           </Paper>
           </Box>
-            <Link href = 'https://calendly.com/twolifepath'>
+            <Link href = '/questionnaire'>
             <Button
               variant="outlined"
               sx={{
@@ -215,7 +215,7 @@ export default function SectionOne() {
           />
           </Paper>
           </Box>
-            <Link href = 'https://calendly.com/twolifepath'>
+            <Link href = '/questionnaire'>
             <Button
               variant="outlined"
               sx={{
