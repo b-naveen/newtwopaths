@@ -86,6 +86,8 @@ let navigate;
 
 if(pathname === "/recoveryPage"){
   navigate = null
+}else if (pathname === "/questionnaire"){
+  navigate = null
 }else {
   navigate = (
     <React.Fragment>
