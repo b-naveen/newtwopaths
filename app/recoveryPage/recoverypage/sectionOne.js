@@ -34,7 +34,7 @@ export default function SectionOne() {
             <Typography fontSize="36px" fontWeight="700" color="rgb(8,51,57)">
             And now we are helping many people do the same.           
              </Typography>
-             <Typography align="center" fontSize="24px" fontWeight="500" color="rgb(8,51,57)" sx = {{width: '80vw'}}>
+                <Typography align='center' fontSize='30px' fontWeight={700} color='rgb(8,51,57)' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '2px transparent', paddingTop: '10px' }}>
             For Individuals With Chronic, Unexplained Symptoms Who Are Serious About Regaining Their Energy & Reclaiming Their lives
             </Typography>
              <Typography fontSize="20px" fontWeight="700" color="rgb(8,51,57)">
@@ -111,14 +111,14 @@ export default function SectionOne() {
             {/* <Typography align="center" fontSize="20px" fontWeight="500" color="rgb(8,51,57)" sx = {{width: '95vw'}}>
             For individuals with Chronic, Unexplained Symptoms who are serious about regaining their energy & Reclaiming their lives
             </Typography> */}
-            <Typography align = 'center' fontSize="26px" fontWeight="700" color="rgb(8,51,57)" sx = {{paddingBottom: '10px', width: '95vw', lineHeight: '30px'}}>
+            <Typography align = 'center' fontSize="26px" fontWeight="700" color="rgb(8,51,57)" sx = {{paddingBottom: '20px', width: '95vw', lineHeight: '30px'}}>
             How I went from suffering from a host of crazy symptoms including  visual snow, DPDR, tinnitus, and  panic attacks to travelling , spending time with loved ones and exercising in just 10 months after implementing a tranformational healing  program          
             </Typography>
-            <Typography align = 'center' fontSize="20px" fontWeight="700" color="rgb(8,51,57)" sx = {{paddingBottom: '10px'}}>
+            <Typography align = 'center' fontSize="22px" fontWeight="700" color="rgb(8,51,57)" sx = {{paddingBottom: '20px'}}>
             And now we are helping many people do the same           
              </Typography>
-             <Typography align="center" fontSize="24px" fontWeight="500" color="rgb(8,51,57)" sx = {{width: '90vw'}}>
-            For individuals with Chronic, Unexplained Symptoms who are serious about regaining their energy & Reclaiming their lives
+             <Typography align='center' fontSize='24px' fontWeight={700} color='rgb(8,51,57)' sx={{ paddingBottom: '20px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '2px transparent', paddingTop: '10px' }}>
+            For Individuals With Chronic, Unexplained Symptoms Who Are Serious About Regaining Their Energy & Reclaiming Their lives
             </Typography>
              <Typography align = 'justify' fontSize="16px" fontWeight="700" color="rgb(8,51,57)">
              Visual Snow Syndrome | HPPD | Lyme Disease | DPDR | Mold Toxicity | Chronic Fatigue Syndrome | Autoimmune Disorders           
@@ -198,8 +198,8 @@ export default function SectionOne() {
             <Typography align = 'center' fontSize="36px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px'}}>
             And now we are helping many people do the same          
              </Typography>
-             <Typography align="center" fontSize="24px" fontWeight="500" color="rgb(8,51,57)" sx = {{width: '90vw'}}>
-            For individuals with Chronic, Unexplained Symptoms who are serious about regaining their energy & Reclaiming their lives
+             <Typography align='center' fontSize='30px' fontWeight={700} color='rgb(8,51,57)' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '2px transparent', paddingTop: '10px' }}>
+            For Individuals With Chronic, Unexplained Symptoms Who Are Serious About Regaining Their Energy & Reclaiming Their lives
             </Typography>
              <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)" sx = {{width: '90vw'}}>
              Visual Snow Syndrome | HPPD | Lyme Disease | DPDR | Mold Toxicity | Chronic Fatigue Syndrome | Autoimmune Disorders           

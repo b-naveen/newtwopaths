@@ -91,8 +91,8 @@ function SectionNine() {
                             Live Coaching with Jay
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        Live coaching with jay 2x per weex for 6 weeks
-                        </Typography>
+                        Jay will be in your corner throughout the program
+                                                </Typography>
                     </Paper>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '400px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                         <Image src={twoo.src} height={200} width={300} alt='image' style={{ marginTop: '-150px' }} />
@@ -189,7 +189,7 @@ function SectionNine() {
                             Live Coaching with Jay
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        Live coaching with jay 2x per weex for 6 weeks
+                        Jay will be in your corner throughout the program
                         </Typography>
                     </Paper>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '450px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '150px' }}>
@@ -287,7 +287,7 @@ function SectionNine() {
                             Live Coaching with Jay
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        Live coaching with jay 2x per weex for 6 weeks
+                        Jay will be in your corner throughout the program
                         </Typography>
                     </Paper>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '320px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '150px' }}>

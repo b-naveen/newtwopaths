@@ -60,10 +60,29 @@ function SectionSeven() {
         <Typography fontSize="40px" fontWeight="300" color="rgb(8,51,57)">
         Listen To Our Patients
             </Typography>
-            <Typography align = 'center' fontSize="60px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '20px'}}>
+            <Typography align = 'center' fontSize="60px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '0px'}}>
             Program Testimonials
             </Typography>
             </Box>
+            <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block'} }}>
+            <Typography align = 'center' fontSize = '22px' sx = {{marginBottom: '20px'}}>
+          How James used the program to Heal Visual Snow 
+          </Typography>
+ <iframe src="https://drive.google.com/file/d/1-4p410sLEwUPCdhZizSJhx2pAcyBo6JY/preview" width="940" height="580" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
+        </Box>
+        <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none'} }}>
+        <Typography align = 'center' fontSize = '22px' sx = {{marginBottom: '20px'}}>
+          How James used the program to Heal Visual Snow 
+          </Typography>
+ <iframe src="https://drive.google.com/file/d/1-4p410sLEwUPCdhZizSJhx2pAcyBo6JY/preview" width="740" height="440" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
+        </Box>
+        <Box sx={{ display: { xs: 'block', sm: 'none'} }}>
+          <Typography align = 'center' fontSize = '22px' sx = {{marginBottom: '20px'}}>
+          How James used the program to Heal Visual Snow 
+          </Typography>
+ <iframe src="https://drive.google.com/file/d/1-4p410sLEwUPCdhZizSJhx2pAcyBo6JY/preview" width="370" height="240" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
+        </Box>
+
         {/* <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}> */}
         <AliceCarousel
     mouseTracking
