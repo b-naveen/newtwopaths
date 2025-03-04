@@ -94,8 +94,8 @@ function SectionOne() {
                         <Typography align = 'center' fontSize='30px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', marginBottom: '10px', marginTop: '10px' }}>
                             Live Coaching with Jay
                         </Typography>
-                        <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        One personal call with Sanjay a month.
+                        <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '25px', paddingRight: '25px'}}>
+                        One consultancy call with Jay a month, providing accountability and support during your continued transformation
                                                 </Typography>
                     </Paper>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '400px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -104,7 +104,7 @@ function SectionOne() {
                             Monthly Support
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        Calls for clarity and direct messaging with our two paths coaches
+                        Monthly tips support from our two paths coaches.
                         </Typography>
                     </Paper>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '400px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -193,7 +193,7 @@ function SectionOne() {
                             Live Coaching with Jay
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        One personal call with Sanjay a month.
+                        One consultancy  call with Jay a month, providing accountability and support during your continued transformation
                         </Typography>
                     </Paper>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '450px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '150px' }}>
@@ -202,7 +202,7 @@ function SectionOne() {
                             Monthly Support
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        Calls for clarity and direct messaging with our two paths coaches
+                        Monthly tips support from our two paths coaches.
                         </Typography>
                     </Paper>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '450px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -291,7 +291,7 @@ function SectionOne() {
                             Live Coaching with Jay
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        One personal call with Sanjay a month.
+                        One consultancy  call with Jay a month , providing accountability and support during your continued transformation
                         </Typography>
                     </Paper>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '320px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '150px' }}>
@@ -300,7 +300,7 @@ function SectionOne() {
                             Monthly Support
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        Calls for clarity and direct messaging with our two paths coaches
+                        Monthly tips support from our two paths coaches.
                         </Typography>
                     </Paper>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '320px', height: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '50px' }}>

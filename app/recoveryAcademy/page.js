@@ -90,7 +90,7 @@ function RecoveryAcademy() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                One consultancy  call with Sanjay a month , providing accountability and support during your continued transformation
+                One consultancy  call with Sanjay a month.
               </Typography>
             </Box>
                         
@@ -128,7 +128,7 @@ function RecoveryAcademy() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Monthly tips support from our two paths coaches.
+                Monthly tips/support from our two paths coaches.
               </Typography>
             </Box>
             <Box
@@ -300,8 +300,8 @@ function RecoveryAcademy() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                One consultancy  call with Sanjay a month , providing accountability and support during your continued transformation.
-              </Typography>
+                One consultancy  call with Sanjay a month.
+                              </Typography>
             </Box>
             
             
@@ -338,7 +338,7 @@ function RecoveryAcademy() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Monthly tips support from our two paths coaches.
+                Monthly tips/support from our two paths coaches.
               </Typography>
             </Box>
             <Box
@@ -511,8 +511,8 @@ function RecoveryAcademy() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                One consultancy  call with Sanjay a month , providing accountability and support during your continued transformation
-              </Typography>
+                One consultancy  call with Sanjay a month.
+                             </Typography>
             </Box>
             <Box
               sx={{
@@ -528,7 +528,7 @@ function RecoveryAcademy() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Monthly tips support from our two paths coaches.
+                Monthly tips/support from our two paths coaches.
               </Typography>
             </Box>
             
