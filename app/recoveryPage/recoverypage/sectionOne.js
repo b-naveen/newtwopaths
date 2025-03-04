@@ -112,7 +112,7 @@ export default function SectionOne() {
             For individuals with Chronic, Unexplained Symptoms who are serious about regaining their energy & Reclaiming their lives
             </Typography> */}
             <Typography align = 'center' fontSize="26px" fontWeight="700" color="rgb(8,51,57)" sx = {{paddingBottom: '20px', width: '95vw', lineHeight: '30px'}}>
-            How I went from suffering from a host of crazy symptoms including  visual snow, DPDR, tinnitus, and  panic attacks to travelling , spending time with loved ones and exercising in just 10 months after implementing a tranformational healing  program          
+            How I Went From Suffering From A Host Of Crazy Symptoms Including Visual Snow, DPDR, Tinnitus, and Panic Attacks To Travelling , Spending Time With Loved Ones and Exercising In Just 10 Months After Implementing A Tranformational Healing Program          
             </Typography>
             <Typography align = 'center' fontSize="22px" fontWeight="700" color="rgb(8,51,57)" sx = {{paddingBottom: '20px'}}>
             And now we are helping many people do the same           
@@ -193,7 +193,7 @@ export default function SectionOne() {
             <Box sx = {{display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', padding: '10px'}}>
             
             <Typography align = 'center' fontSize="42px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px', paddingBottom: '20px', width: '90vw'}}>
-            How I went from suffering from a host of crazy symptoms including  visual snow, DPDR, tinnitus, and  panic attacks to travelling , spending time with loved ones and exercising in just 10 months after implementing a tranformational healing  program          
+            How I Went From Suffering From A Host Of Crazy Symptoms Including Visual Snow, DPDR, Tinnitus, and Panic Attacks To Travelling , Spending Time With Loved Ones and Exercising In Just 10 Months After Implementing A Tranformational Healing Program          
             </Typography>
             <Typography align = 'center' fontSize="36px" fontWeight="700" color="rgb(8,51,57)" sx = {{lineHeight: '50px'}}>
             And now we are helping many people do the same          

@@ -52,19 +52,24 @@ function SectionNine() {
                         <Typography align='center' fontSize='30px' fontWeight={700} color='white' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent' }}>
                             Using Our System, You will:
                         </Typography>
-                        <Typography align='center' color='white' fontSize={20}>
-                            Understand exactly what caused you to be where you are today so you can avoid this situation again in the future.
+                        <Typography align='left' color='white' fontSize={20}>
+                        <br></br>
+                            1. Understand exactly what caused you to be where you are today so you can avoid this situation again in the future.
                             <br></br>
-                            Discover a step-by-step recovery process designed to help you confidently improve month over month, regardless of where you&apos;re at today. We want to help you work towards this goal if you&apos;re not there already.
                             <br></br>
-                            Learn how to shift your body towards parasympathetic mode - the ultimate healing state of the body.
+                            2. Discover a step-by-step recovery process designed to help you confidently improve month over month, regardless of where you&apos;re at today. We want to help you work towards this goal if you&apos;re not there already.
                             <br></br>
-                            Learn the tools required to manage overwhelming symptoms such as the brain retraining , a simple brain retraining technique to combat anxiety and negative thoughts (an exercise that take split seconds) and easy-to-do daily activities for your specific situation.
                             <br></br>
-                            Learn the fundemental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
+                            3. Learn how to shift your body towards parasympathetic mode - the ultimate healing state of the body.
                             <br></br>
-                            Learn how to manage the emotional rollercoaster that comes with this illness following a proven recovery path that has been the foundation for many people&apos;s recoveries from all around the world.
-
+                            <br></br>
+                            4. Learn the tools required to manage overwhelming symptoms such as the brain retraining , a simple brain retraining technique to combat anxiety and negative thoughts (an exercise that take split seconds) and easy-to-do daily activities for your specific situation.
+                            <br></br>
+                            <br></br>
+                            5. Learn the fundemental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
+                            <br></br>
+                            <br></br>
+                            6. Learn how to manage the emotional rollercoaster that comes with this illness following a proven recovery path that has been the foundation for many people&apos;s recoveries from all around the world.
 
 
                         </Typography>
@@ -111,19 +116,24 @@ function SectionNine() {
                         <Typography align='center' fontSize='30px' fontWeight={700} color='white' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent' }}>
                             Using Our System, You will:
                         </Typography>
-                        <Typography align='center' color='white' fontSize={20}>
-                            Understand exactly what caused you to be where you are today so you can avoid this situation again in the future.
+                        <Typography align='left' color='white' fontSize={20}>
+                        <br></br>
+                            1. Understand exactly what caused you to be where you are today so you can avoid this situation again in the future.
                             <br></br>
-                            Discover a step-by-step recovery process designed to help you confidently improve month over month, regardless of where you&apos;re at today. We want to help you work towards this goal if you&apos;re not there already.
                             <br></br>
-                            Learn how to shift your body towards parasympathetic mode - the ultimate healing state of the body.
+                            2. Discover a step-by-step recovery process designed to help you confidently improve month over month, regardless of where you&apos;re at today. We want to help you work towards this goal if you&apos;re not there already.
                             <br></br>
-                            Learn the tools required to manage overwhelming symptoms such as the brain retraining , a simple brain retraining technique to combat anxiety and negative thoughts (an exercise that take split seconds) and easy-to-do daily activities for your specific situation.
                             <br></br>
-                            Learn the fundemental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
+                            3. Learn how to shift your body towards parasympathetic mode - the ultimate healing state of the body.
                             <br></br>
-                            Learn how to manage the emotional rollercoaster that comes with this illness following a proven recovery path that has been the foundation for many people&apos;s recoveries from all around the world.
-
+                            <br></br>
+                            4. Learn the tools required to manage overwhelming symptoms such as the brain retraining , a simple brain retraining technique to combat anxiety and negative thoughts (an exercise that take split seconds) and easy-to-do daily activities for your specific situation.
+                            <br></br>
+                            <br></br>
+                            5. Learn the fundemental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
+                            <br></br>
+                            <br></br>
+                            6. Learn how to manage the emotional rollercoaster that comes with this illness following a proven recovery path that has been the foundation for many people&apos;s recoveries from all around the world.
 
 
                         </Typography>
@@ -170,18 +180,24 @@ function SectionNine() {
                         <Typography align='center' fontSize='30px' fontWeight={700} color='white' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent' }}>
                             Using Our System, You will:
                         </Typography>
-                        <Typography align='center' color='white' fontSize={20}>
-                            Understand exactly what caused you to be where you are today so you can avoid this situation again in the future.
+                        <Typography color='white' fontSize={20}>
+                        <br></br>
+                            1. Understand exactly what caused you to be where you are today so you can avoid this situation again in the future.
                             <br></br>
-                            Discover a step-by-step recovery process designed to help you confidently improve month over month, regardless of where you&apos;re at today. We want to help you work towards this goal if you&apos;re not there already.
                             <br></br>
-                            Learn how to shift your body towards parasympathetic mode - the ultimate healing state of the body.
+                            2. Discover a step-by-step recovery process designed to help you confidently improve month over month, regardless of where you&apos;re at today. We want to help you work towards this goal if you&apos;re not there already.
                             <br></br>
-                            Learn the tools required to manage overwhelming symptoms such as the brain retraining , a simple brain retraining technique to combat anxiety and negative thoughts (an exercise that take split seconds) and easy-to-do daily activities for your specific situation.
                             <br></br>
-                            Learn the fundemental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
+                            3. Learn how to shift your body towards parasympathetic mode - the ultimate healing state of the body.
                             <br></br>
-                            Learn how to manage the emotional rollercoaster that comes with this illness following a proven recovery path that has been the foundation for many people&apos;s recoveries from all around the world.
+                            <br></br>
+                            4. Learn the tools required to manage overwhelming symptoms such as the brain retraining , a simple brain retraining technique to combat anxiety and negative thoughts (an exercise that take split seconds) and easy-to-do daily activities for your specific situation.
+                            <br></br>
+                            <br></br>
+                            5. Learn the fundemental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
+                            <br></br>
+                            <br></br>
+                            6. Learn how to manage the emotional rollercoaster that comes with this illness following a proven recovery path that has been the foundation for many people&apos;s recoveries from all around the world.
 
 
 

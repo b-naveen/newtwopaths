@@ -65,22 +65,29 @@ function SectionSeven() {
             </Typography>
             </Box>
             <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block'} }}>
-            <Typography align = 'center' fontSize = '22px' sx = {{marginBottom: '20px'}}>
+              <Paper elevation={5} sx ={{width: '80vw', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', padding: '30px', borderRadius: '30px',background: "#e6ffe6", marginBottom: '50px'}}>
+                        <Typography align='center' fontSize='30px' fontWeight={700} color='rgb(8,51,57)' sx={{ paddingBottom: '30px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '2px transparent' }}>
           How James used the program to Heal Visual Snow 
           </Typography>
+          
  <iframe src="https://drive.google.com/file/d/1-4p410sLEwUPCdhZizSJhx2pAcyBo6JY/preview" width="940" height="580" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
+ </Paper>
         </Box>
         <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none'} }}>
-        <Typography align = 'center' fontSize = '22px' sx = {{marginBottom: '20px'}}>
+        <Paper elevation={5} sx ={{width: '95vw', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', padding: '30px', borderRadius: '30px',background: "#e6ffe6", marginBottom: '50px'}}>
+                        <Typography align='center' fontSize='30px' fontWeight={700} color='rgb(8,51,57)' sx={{ paddingBottom: '30px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '2px transparent' }}>
           How James used the program to Heal Visual Snow 
           </Typography>
  <iframe src="https://drive.google.com/file/d/1-4p410sLEwUPCdhZizSJhx2pAcyBo6JY/preview" width="740" height="440" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
+ </Paper>
         </Box>
         <Box sx={{ display: { xs: 'block', sm: 'none'} }}>
-          <Typography align = 'center' fontSize = '22px' sx = {{marginBottom: '20px'}}>
+        <Paper elevation={5} sx ={{width: '95vw', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', padding: '30px', borderRadius: '30px',background: "#e6ffe6", marginBottom: '50px'}}>
+                        <Typography align='center' fontSize='30px' fontWeight={700} color='rgb(8,51,57)' sx={{ paddingBottom: '30px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '2px transparent' }}>
           How James used the program to Heal Visual Snow 
           </Typography>
- <iframe src="https://drive.google.com/file/d/1-4p410sLEwUPCdhZizSJhx2pAcyBo6JY/preview" width="370" height="240" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
+ <iframe src="https://drive.google.com/file/d/1-4p410sLEwUPCdhZizSJhx2pAcyBo6JY/preview" width="340" height="240" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
+ </Paper>
         </Box>
 
         {/* <Box sx = {{display: 'flex', justifyContent: 'center', alignItems: 'center', paddingLeft: '40px'}}> */}

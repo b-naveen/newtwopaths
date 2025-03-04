@@ -135,7 +135,7 @@ Your confidence in choosing to work with us is paramount, and we encourage you t
       <Typography sx = {{fontWeight: '700', fontSize: '30px', marginTop: '30px'}}>
       Still Have questions?
       </Typography>
-      <Link href = 'https://calendly.com/twolifepath'>
+      <Link href = '/questionnaire'>
             <Button
               variant="outlined"
               sx={{
