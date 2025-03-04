@@ -131,6 +131,20 @@ Your confidence in choosing to work with us is paramount, and we encourage you t
           </Typography>
         </AccordionDetails>
       </Accordion>
+      <Accordion sx = {{width: '80vw'}}>
+        <AccordionSummary
+          expandIcon={<ArrowDropDownIcon />}
+          aria-controls="panel2-content"
+          id="panel2-header"
+        >
+          <Typography component="span">+ Disclaimer:-</Typography>
+        </AccordionSummary>
+        <AccordionDetails>
+          <Typography>
+           I have done my due diligence to get medical scans and tests, and have received no explanation, diagnosis, or treatment plan that explains my health situation. I have followed doctors and specialists recommendations up to this point. I am taking part in TwoPaths methods because I have not seen results working with other medical professionals and I wish to explore an alternative approach working with TwoPaths Recovery Program.
+          </Typography>
+        </AccordionDetails>
+      </Accordion>
       
       <Typography sx = {{fontWeight: '700', fontSize: '30px', marginTop: '30px'}}>
       Still Have questions?
