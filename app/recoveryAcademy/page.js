@@ -90,27 +90,10 @@ function RecoveryAcademy() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                A personal one on one call with Sanjay every month
+                One consultancy  call with Sanjay a month , providing accountability and support during your continued transformation
               </Typography>
             </Box>
-            <Box
-              sx={{
-                display: "flex",
-                marginTop: "10px",
-                alignItems: "center",
-                justifyContent: "flex-start",
-              }}
-            >
-              <FiberManualRecordIcon />
-              <Typography
-                fontSize={18}
-                fontWeight={400}
-                sx={{ marginLeft: "10px" }}
-              >
-                Access to the Two Paths members area{" "}
-              </Typography>
-            </Box>
-            
+                        
             
             <Box
               sx={{
@@ -129,6 +112,23 @@ function RecoveryAcademy() {
                 Access to our GLOBAL database of doctors and medical specialists
                 who operate INDEPENDENT of governments and pharmaceutical
                 company influence
+              </Typography>
+            </Box>
+            <Box
+              sx={{
+                display: "flex",
+                marginTop: "10px",
+                alignItems: "center",
+                justifyContent: "flex-start",
+              }}
+            >
+              <FiberManualRecordIcon />
+              <Typography
+                fontSize={18}
+                fontWeight={400}
+                sx={{ marginLeft: "10px" }}
+              >
+                Monthly tips support from our two paths coaches.
               </Typography>
             </Box>
             <Box
@@ -300,24 +300,7 @@ function RecoveryAcademy() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                A personal one on one call with Sanjay every month
-              </Typography>
-            </Box>
-            <Box
-              sx={{
-                display: "flex",
-                marginTop: "10px",
-                alignItems: "center",
-                justifyContent: "flex-start",
-              }}
-            >
-              <FiberManualRecordIcon />
-              <Typography
-                fontSize={18}
-                fontWeight={400}
-                sx={{ marginLeft: "10px" }}
-              >
-                Access to the Two Paths members area{" "}
+                One consultancy  call with Sanjay a month , providing accountability and support during your continued transformation.
               </Typography>
             </Box>
             
@@ -339,6 +322,23 @@ function RecoveryAcademy() {
                 Access to our GLOBAL database of doctors and medical specialists
                 who operate INDEPENDENT of governments and pharmaceutical
                 company influence
+              </Typography>
+            </Box>
+            <Box
+              sx={{
+                display: "flex",
+                marginTop: "10px",
+                alignItems: "center",
+                justifyContent: "flex-start",
+              }}
+            >
+              <FiberManualRecordIcon />
+              <Typography
+                fontSize={18}
+                fontWeight={400}
+                sx={{ marginLeft: "10px" }}
+              >
+                Monthly tips support from our two paths coaches.
               </Typography>
             </Box>
             <Box
@@ -511,7 +511,7 @@ function RecoveryAcademy() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                A personal one on one call with Sanjay every month
+                One consultancy  call with Sanjay a month , providing accountability and support during your continued transformation
               </Typography>
             </Box>
             <Box
@@ -528,7 +528,7 @@ function RecoveryAcademy() {
                 fontWeight={400}
                 sx={{ marginLeft: "10px" }}
               >
-                Access to the Two Paths members area{" "}
+                Monthly tips support from our two paths coaches.
               </Typography>
             </Box>
             

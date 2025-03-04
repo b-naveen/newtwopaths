@@ -24,9 +24,9 @@ function SectionOne() {
                <Typography align = 'center' fontSize='50px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
                  TwoPaths Recovery Academy !
                </Typography>
-               <Typography align = 'center' fontSize='26px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
+               {/* <Typography align = 'center' fontSize='26px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
                Designed for people who have already taken part in the TwoPaths Recovery Program.
-               </Typography>
+               </Typography> */}
                
                </Box>
                <Typography color = 'white' fontSize={30} fontWeight={500} sx= {{marginLeft: '125px', marginTop: '50px', marginBottom: '10px'}}>
@@ -123,9 +123,9 @@ function SectionOne() {
             <Typography align = 'center' fontSize='50px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
                  TwoPaths Recovery Academy !
                </Typography>
-               <Typography align = 'center' fontSize='26px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
+               {/* <Typography align = 'center' fontSize='26px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
                Designed for people who have already taken part in the TwoPaths Recovery Program.
-               </Typography>
+               </Typography> */}
                </Box>
                <Typography color = 'white' fontSize={30} fontWeight={500} sx= {{marginLeft: '20px', marginTop: '50px', marginBottom: '10px'}}>
                 What you get...
@@ -221,9 +221,9 @@ function SectionOne() {
             <Typography align = 'center' fontSize='40px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
                  TwoPaths Recovery Academy !
                </Typography>
-               <Typography align = 'center' fontSize='24px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
+               {/* <Typography align = 'center' fontSize='24px' fontWeight={700} color='white' sx={{ background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent', padding: '0px' }}>
                Designed for people who have already taken part in the TwoPaths Recovery Program.
-               </Typography>
+               </Typography> */}
                </Box>
                <Typography color = 'white' fontSize={30} fontWeight={500} sx= {{marginLeft: '20px', marginTop: '50px', marginBottom: '10px'}}>
                 What you get...
