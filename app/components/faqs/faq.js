@@ -164,7 +164,7 @@ Your confidence in choosing to work with us is paramount, and we encourage you t
             </Button>
             </Link>
             <Typography align = 'center' sx = {{padding: '50px'}}>
-            Disclaimer: I have done my due diligence to get medical scans and tests, and have received no explanation, diagnosis, or treatment plan that explains my health situation. I have followed doctors' and specialists' recommendations up to this point. I am taking part in TwoPaths methods because I have not seen results working with other medical professionals and I wish to explore an alternative approach working with TwoPaths Recovery Program.
+            Disclaimer: I have done my due diligence to get medical scans and tests, and have received no explanation, diagnosis, or treatment plan that explains my health situation. I have followed doctors and specialists recommendations up to this point. I am taking part in TwoPaths methods because I have not seen results working with other medical professionals and I wish to explore an alternative approach working with TwoPaths Recovery Program.
             </Typography>
     </Box>
   );
