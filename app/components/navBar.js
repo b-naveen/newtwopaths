@@ -88,7 +88,10 @@ if(pathname === "/recoveryPage"){
   navigate = null
 }else if (pathname === "/questionnaire"){
   navigate = null
-}else {
+}else if (pathname === "/recoveryAcademy"){
+  navigate = null
+}
+else {
   navigate = (
     <React.Fragment>
     <CssBaseline />

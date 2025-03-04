@@ -8,10 +8,14 @@ import FiberManualRecordIcon from "@mui/icons-material/FiberManualRecord";
 import Link from "next/link";
 import CountUp from "react-countup";
 import newBadge from "/public/images/newBadge.PNG";
+import SectionOne from "./sectionOne"
+import greenBack from "/public/images/problems/green.png"
+
 
 function RecoveryAcademy() {
   return (
-    <Box>
+    <Box sx = {{backgroundImage: `url(${greenBack.src})`}}>
+        <SectionOne/>
     <Box sx={{ display: { xs: 'none', lg: 'block', xl: 'block' } }}>
     <Box sx={{ display: "flex", justifyContent:'center' }}>
       <Box sx={{ width: "90vw" }}>
@@ -20,11 +24,13 @@ function RecoveryAcademy() {
             background: "#e6ffe6",
             padding: "50px",
             borderRadius: "30px",
-            margin: "50px",
+            // margin: "50px",
             display: "flex",
             flexDirection: "column",
             justifyContent: "cente",
             alignItems: "center",
+            marginTop: '-50px',
+            marginBottom: '50px'
           }}
         >
             <Box sx = {{display: 'flex', justifyContent: 'center', width: '90vw'}}>
@@ -433,7 +439,7 @@ function RecoveryAcademy() {
 
       <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none' } }}>
       <Box sx={{ display: "flex", flexDirection: 'column' }}>
-      <Box sx={{ marginTop: '20px'}}>
+      <Box sx={{ marginTop: '-300px'}}>
         <Paper
           sx={{
             background: "#e6ffe6",

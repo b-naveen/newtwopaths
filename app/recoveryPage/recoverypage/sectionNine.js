@@ -17,14 +17,17 @@ function SectionNine() {
                 </Typography>
                 <Box sx={{ display: 'flex', padding: '50px', justifyContent: 'center', alignItems: 'center' }}>
 
-                    <Paper elevation={10} sx={{ width: '64vw', flexDirection: 'column', background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', padding: '30px', borderRadius: '10px', display: 'flex', margin: '30px' }}>
+                    <Paper elevation={10} sx={{ width: '60vw', flexDirection: 'column', background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', padding: '30px', borderRadius: '10px', display: 'flex', margin: '30px' }}>
                         <Typography align='center' fontSize='30px' fontWeight={700} color='white' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent' }}>
                             How long is the program?
                         </Typography>
-                        <Typography align='center' color='white' fontSize={20}>
+                        <Typography align='justify' color='white' fontSize={20}>
+                        <br></br>
                             The program is 6 months long incorperating 5 phases of a transformational program
                             <br></br>
+                            <br></br>
                             In addition, there are regular individual check-in calls with the teamwhere we help you stay on track and give you specific advice for your specific situation.
+                            <br></br>
                             <br></br>
                             You&apos;ll have access to , check-in calls, direct messaging , core program and bonus modules
 
@@ -34,12 +37,16 @@ function SectionNine() {
                         <Typography align='center' fontSize='30px' fontWeight={700} color='white' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent' }}>
                             Why does it exist?
                         </Typography>
-                        <Typography align='center' color='white' fontSize={20}>
+                        <Typography align='justify' color='white' fontSize={20}>
+                        <br></br>
                             We created this Recovery Program because there simply wasn&apos;t a solution out there focused  on aspects of FUNCTIONAL MEDICINE  and NERVOUS SYSTEM WORK
+                            <br></br>
                             <br></br>
                             We understood that brainretraining /nervous system work  was a small part of the solution &apos;you cant brainretrain heavy metals out of the brain&apos; !
                             <br></br>
+                            <br></br>
                             We wanted to give people a solid foundation for health and not just temporary bandaids.
+                            <br></br>
                             <br></br>
                             This is the ULTIMATE reset for BODY and MIND
 
@@ -87,10 +94,13 @@ function SectionNine() {
                         <Typography align='center' fontSize='30px' fontWeight={700} color='white' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent' }}>
                             How long is the program?
                         </Typography>
-                        <Typography align='center' color='white' fontSize={20}>
+                        <Typography align='justify' color='white' fontSize={20}>
+                        <br></br>
                             The program is 6 months long incorperating 5 phases of a transformational program
                             <br></br>
+                            <br></br>
                             In addition, there are regular individual check-in calls with the teamwhere we help you stay on track and give you specific advice for your specific situation.
+                            <br></br>
                             <br></br>
                             You&apos;ll have access to , check-in calls, direct messaging , core program and bonus modules
 
@@ -100,12 +110,16 @@ function SectionNine() {
                         <Typography align='center' fontSize='30px' fontWeight={700} color='white' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent' }}>
                             Why does it exist?
                         </Typography>
-                        <Typography align='center' color='white' fontSize={20}>
+                        <Typography align='justify' color='white' fontSize={20}>
+                        <br></br>
                             We created this Recovery Program because there simply wasn&apos;t a solution out there focused  on aspects of FUNCTIONAL MEDICINE  and NERVOUS SYSTEM WORK
+                            <br></br>
                             <br></br>
                             We understood that brainretraining /nervous system work  was a small part of the solution.. &apos;you cant brainretrain heavy metals out of the brain&apos; !
                             <br></br>
+                            <br></br>
                             We wanted to give people a solid foundation for health and not just temporary bandaids.
+                            <br></br>
                             <br></br>
                             This is the ULTIMATE reset for BODY and MIND
 
@@ -151,25 +165,32 @@ function SectionNine() {
                         <Typography align='center' fontSize='30px' fontWeight={700} color='white' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent' }}>
                             How long is the program?
                         </Typography>
-                        <Typography align='center' color='white' fontSize={20}>
+                        <Typography align='justify' color='white' fontSize={20} sx = {{}}>
+                        <br></br>
                             The program is 6 months long incorperating 5 phases of a transformational program
+                            <br></br>
                             <br></br>
                             In addition, there are regular individual check-in calls with the teamwhere we help you stay on track and give you specific advice for your specific situation.
                             <br></br>
+                            <br></br>
                             You&apos;ll have access to , check-in calls, direct messaging , core program and bonus modules
-
+                            <br></br>
                         </Typography>
                     </Paper>
                     <Paper elevation={10} sx={{ flexDirection: 'column', background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', padding: '20px', borderRadius: '10px', display: 'flex', marginTop: '30px' }}>
                         <Typography align='center' fontSize='30px' fontWeight={700} color='white' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent' }}>
                             Why does it exist?
                         </Typography>
-                        <Typography align='center' color='white' fontSize={20}>
+                        <Typography align='justify' color='white' fontSize={20}>
+                        <br></br>
                             We created this Recovery Program because there simply wasn&apos;t a solution out there focused  on aspects of FUNCTIONAL MEDICINE  and NERVOUS SYSTEM WORK
                             <br></br>
-                            We understood that brainretraining /nervous system work  was a small part of the solution.. &apos;you cant brainretrain heavy metals out of the brain&apos; !
+                            <br></br>
+                            We understood that brain retraining /nervous system work  was a small part of the solution.. &apos;you cant brainretrain heavy metals out of the brain&apos; !
+                            <br></br>
                             <br></br>
                             We wanted to give people a solid foundation for health and not just temporary bandaids.
+                            <br></br>
                             <br></br>
                             This is the ULTIMATE reset for BODY and MIND
 
@@ -180,7 +201,7 @@ function SectionNine() {
                         <Typography align='center' fontSize='30px' fontWeight={700} color='white' sx={{ paddingBottom: '10px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '4px transparent' }}>
                             Using Our System, You will:
                         </Typography>
-                        <Typography color='white' fontSize={20}>
+                        <Typography align = 'justify' color='white' fontSize={20}>
                         <br></br>
                             1. Understand exactly what caused you to be where you are today so you can avoid this situation again in the future.
                             <br></br>
