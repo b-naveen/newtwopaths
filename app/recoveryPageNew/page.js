@@ -16,7 +16,7 @@
     const SectionSix = dynamic(() => import('./recoverypage/sectionSix'), { ssr: false })
     const SectionSeven = dynamic(() => import('./recoverypage/sectionSeven'), { ssr: false })
 
-    function RecoveryProgram() {
+    function RecoveryProgramNew() {
         return (
             <Box>
             <SectionOne/>
@@ -37,4 +37,4 @@
         )
     }
 
-    export default RecoveryProgram
+    export default RecoveryProgramNew
