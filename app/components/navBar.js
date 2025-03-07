@@ -84,7 +84,7 @@ if(scroll === true){
 
 let navigate;
 
-if(pathname === "/recoveryPage"){
+if(pathname === "/recoveryPrograme"){
   navigate = null
 }else if (pathname === "/questionnaire"){
   navigate = null

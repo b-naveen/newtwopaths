@@ -40,7 +40,7 @@ export default function SectionOne() {
              <Typography fontSize="20px" fontWeight="700" color="rgb(8,51,57)">
              Visual Snow Syndrome | HPPD | Lyme Disease | DPDR | Mold Toxicity | Chronic Fatigue Syndrome | Autoimmune Disorders           
              </Typography>
-             <Box sx = {{marginTop: '20px'}}>
+             {/* <Box sx = {{marginTop: '20px'}}>
               <Paper elevation={5} sx = {{padding: '10px'}}>
              <iframe
             src={"https://www.youtube.com/embed/rflUXLLOm6w"}
@@ -50,7 +50,7 @@ export default function SectionOne() {
             allow="autoplay"
           />
           </Paper>
-          </Box>
+          </Box> */}
             <Link href = '/questionnaire'>
             <Button
               variant="outlined"
@@ -123,7 +123,7 @@ export default function SectionOne() {
              <Typography align = 'justify' fontSize="16px" fontWeight="700" color="rgb(8,51,57)">
              Visual Snow Syndrome | HPPD | Lyme Disease | DPDR | Mold Toxicity | Chronic Fatigue Syndrome | Autoimmune Disorders           
              </Typography>
-             <Box sx = {{marginTop: '20px'}}>
+             {/* <Box sx = {{marginTop: '20px'}}>
               <Paper elevation={5} sx = {{padding: '10px'}}>
              <iframe
             src={"https://www.youtube.com/embed/rflUXLLOm6w"}
@@ -133,7 +133,7 @@ export default function SectionOne() {
             allow="autoplay"
           />
           </Paper>
-          </Box>
+          </Box> */}
             <Link href = '/questionnaire'>
             <Button
               variant="outlined"
@@ -204,7 +204,7 @@ export default function SectionOne() {
              <Typography fontSize="22px" fontWeight="700" color="rgb(8,51,57)" sx = {{width: '90vw'}}>
              Visual Snow Syndrome | HPPD | Lyme Disease | DPDR | Mold Toxicity | Chronic Fatigue Syndrome | Autoimmune Disorders           
              </Typography>
-             <Box sx = {{marginTop: '20px'}}>
+             {/* <Box sx = {{marginTop: '20px'}}>
               <Paper elevation={5} sx = {{padding: '10px'}}>
              <iframe
             src={"https://www.youtube.com/embed/rflUXLLOm6w"}
@@ -214,7 +214,7 @@ export default function SectionOne() {
             allow="autoplay"
           />
           </Paper>
-          </Box>
+          </Box> */}
             <Link href = '/questionnaire'>
             <Button
               variant="outlined"
