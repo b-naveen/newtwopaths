@@ -28,11 +28,8 @@ function Premium() {
             alignItems: "center",
           }}
         >
-            <Box sx = {{display: 'flex', justifyContent: 'flex-start', width: '90vw'}}>
           
-          <Image src={newBadge.src} height={150} width={200} alt="img" style = {{marginLeft: '50px', marginBottom: '-120px'}}/>
           
-          </Box>
           <Image src={logo.src} height={80} width={80} alt="img" />
           <Typography fontSize={40} fontWeight={700}>
             Premium Package
@@ -172,6 +169,9 @@ function Premium() {
               }}
             >
               <FiberManualRecordIcon />
+              <Typography fontSize = '20px' fontWeight={900} color = 'red'  sx={{ marginLeft: "10px" }}>
+                New Feature:
+              </Typography>
               <Typography
                 fontSize={18}
                 fontWeight={400}
@@ -294,11 +294,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
             alignItems: "center",
           }}
         >
-           <Box sx = {{display: 'flex', justifyContent: 'flex-start', width: '80vw'}}>
-                    
-                    <Image src={newBadge.src} height={80} width={150} alt="img" style = {{marginLeft: '-40px', marginBottom: '-120px'}}/>
-                    
-                    </Box>
+          
           <Image src={logo.src} height={80} width={80} alt="img" style = {{marginTop: '50px'}}/>
           <Typography align = 'center' fontSize={35} fontWeight={700}>
             Premium Package
@@ -438,6 +434,10 @@ The $250 consultation fee will be applied to the Premium Package if you move for
               }}
             >
               <FiberManualRecordIcon />
+              <Box>
+              <Typography fontSize = '20px' fontWeight={900} color = 'red'  sx={{ marginLeft: "10px" }}>
+                New Feature:
+              </Typography>
               <Typography
                 fontSize={18}
                 fontWeight={400}
@@ -445,6 +445,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
               >
                 Access to the TwoPaths Recovery Academy for 6 months
               </Typography>
+              </Box>
             </Box>
             {/* <Box
               sx={{
@@ -562,11 +563,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
             alignItems: "center",
           }}
         >
-          <Box sx = {{display: 'flex', justifyContent: 'flex-start', width: '90vw'}}>
-                    
-                    <Image src={newBadge.src} height={150} width={200} alt="img" style = {{marginLeft: '20px', marginBottom: '-120px'}}/>
-                    
-                    </Box>
+         
           <Image src={logo.src} height={80} width={80} alt="img" />
           <Typography fontSize={40} fontWeight={700}>
             Premium Package
@@ -706,6 +703,9 @@ The $250 consultation fee will be applied to the Premium Package if you move for
               }}
             >
               <FiberManualRecordIcon />
+              <Typography fontSize = '20px' fontWeight={900} color = 'red'  sx={{ marginLeft: "10px" }}>
+                New Feature:
+              </Typography>
               <Typography
                 fontSize={18}
                 fontWeight={400}

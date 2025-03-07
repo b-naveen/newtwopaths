@@ -250,7 +250,7 @@ function SectionEleven() {
                 fontWeight="300"
                 color="white"
               >
-                We dont tell you this will all be resolved by Brainretraining 
+                We dont tell you this will all be resolved by Brain Retraining 
               </Typography>
             </Box>
           
@@ -500,7 +500,7 @@ function SectionEleven() {
                 fontWeight="300"
                 color="white"
               >
-                We dont tell you this will all be resolved by Brainretraining 
+                We dont tell you this will all be resolved by Brain Retraining 
               </Typography>
             </Box>
           
@@ -752,7 +752,7 @@ function SectionEleven() {
                 fontWeight="300"
                 color="white"
               >
-                We dont tell you this will all be resolved by Brainretraining 
+                We dont tell you this will all be resolved by Brain Retraining 
               </Typography>
             </Box>
           

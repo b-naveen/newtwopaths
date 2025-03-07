@@ -38,7 +38,7 @@ function SectionNine() {
                        The CORE tried and tested Two Paths Recovery Program
                         </Typography>
                         <Typography color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        8 Phases of a comprehensive transformational system based on the principals of Functional medicine with easy to follow video modules
+                        8 Phases of a comprehensive transformational system based on the principals of Functional Medicine with easy to follow video modules
                         </Typography>
                         </Box>
                     </Paper>
@@ -136,7 +136,7 @@ function SectionNine() {
                        The CORE tried and tested Two Paths Recovery Program
                         </Typography>
                         <Typography color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        8 Phases of a comprehensive transformational system based on the principals of Functional medicine with easy to follow video modules
+                        8 Phases of a comprehensive transformational system based on the principals of Functional Medicine with easy to follow video modules
                         </Typography>
                         </Box>
                     </Paper>
@@ -234,7 +234,7 @@ function SectionNine() {
                        The CORE tried and tested Two Paths Recovery Program
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingBottom: '20px'}}>
-                        8 Phases of a comprehensive transformational system based on the principals of Functional medicine with easy to follow video modules
+                        8 Phases of a comprehensive transformational system based on the principals of Functional Medicine with easy to follow video modules
                         </Typography>
                         </Box>
                     </Paper>

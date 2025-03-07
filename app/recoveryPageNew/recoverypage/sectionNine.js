@@ -85,7 +85,7 @@ function SectionNine() {
                                 }} />
                                 <Typography align='left' color='white' fontSize={20}>
 
-                                    We understood that brainretraining /nervous system work  was a small part of the solution &apos;you cant brainretrain heavy metals out of the brain&apos; !
+                                    We understood that brain retraining /nervous system work  was a small part of the solution &apos;you can&apos;t brain retrain heavy metals out of the brain&apos; !
                                 </Typography>
 
                             </Box>
@@ -273,7 +273,7 @@ function SectionNine() {
                                 }} />
                                 <Typography align='left' color='white' fontSize={20}>
 
-                                    We understood that brainretraining /nervous system work  was a small part of the solution &apos;you cant brainretrain heavy metals out of the brain&apos; !
+                                    We understood that brain retraining /nervous system work  was a small part of the solution &apos;you can&apos;t brain retrain heavy metals out of the brain&apos; !
                                 </Typography>
 
                             </Box>
@@ -461,7 +461,7 @@ function SectionNine() {
                                 }} />
                                 <Typography align='left' color='white' fontSize={20}>
 
-                                    We understood that brain retraining /nervous system work  was a small part of the solution &apos;you cant brainretrain heavy metals out of the brain&apos; !
+                                    We understood that brain retraining /nervous system work  was a small part of the solution &apos;you can&apos;t brain retrain heavy metals out of the brain&apos; !
                                 </Typography>
 
                             </Box>

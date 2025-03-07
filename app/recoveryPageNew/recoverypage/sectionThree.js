@@ -128,7 +128,7 @@ function SectionThree() {
           Whats My Secret?
         </Typography>
         <Typography fontSize={18} fontWeight={300} color="rgb(87, 87, 87)">
-        Our Two Life Paths Recovery plan- the easiest, fastest and affordable way to end chronic disease symptoms and get your health and life back on track.
+        Our Two Life Paths Recovery plan is the easiest, fastest and affordable way to end chronic disease symptoms and get your health and life back on track.
 
 My plan will show you how. And the best part is, it’s easily accessible from the comfort of your home—with plenty of support so you’ll know you’re doing the right things to achieve best results. This will save you years of frustration and thousands of dollars.
         </Typography>
@@ -256,7 +256,7 @@ My plan will show you how. And the best part is, it’s easily accessible from t
       Whats My Secret?
     </Typography>
     <Typography fontSize={18} fontWeight={300} color="rgb(87, 87, 87)">
-    Our Two Life Paths Recovery plan- the easiest, fastest and affordable way to end chronic disease symptoms and get your health and life back on track.
+    Our Two Life Paths Recovery plan is the easiest, fastest and affordable way to end chronic disease symptoms and get your health and life back on track.
 
 My plan will show you how. And the best part is, it’s easily accessible from the comfort of your home—with plenty of support so you’ll know you’re doing the right things to achieve best results. This will save you years of frustration and thousands of dollars.
     </Typography>
@@ -384,7 +384,7 @@ My plan will show you how. And the best part is, it’s easily accessible from t
       Whats My Secret?
     </Typography>
     <Typography fontSize={18} fontWeight={300} color="rgb(87, 87, 87)">
-    Our Two Life Paths Recovery plan- the easiest, fastest and affordable way to end chronic disease symptoms and get your health and life back on track.
+    Our Two Life Paths Recovery plan is the easiest, fastest and affordable way to end chronic disease symptoms and get your health and life back on track.
 
 My plan will show you how. And the best part is, it’s easily accessible from the comfort of your home—with plenty of support so you’ll know you’re doing the right things to achieve best results. This will save you years of frustration and thousands of dollars.
     </Typography>

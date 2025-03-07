@@ -173,7 +173,7 @@ function SectionEight() {
               See if our Recovery Program can solve your chronic symptoms
               </Typography>
               <Typography>
-              We will build your personal roadmap to thriving health using our proven recovery system(10 spots/month)
+              We will build your personal roadmap to thriving health using our proven recovery system (10 spots/month)
               </Typography>
             </Button>
             </Link>
@@ -339,7 +339,7 @@ function SectionEight() {
               See if our Recovery Program can solve your chronic symptoms
               </Typography>
               <Typography>
-              We will build your personal roadmap to thriving health using our proven recovery system(10 spots/month)
+              We will build your personal roadmap to thriving health using our proven recovery system (10 spots/month)
               </Typography>
             </Button>
             </Link>
@@ -492,7 +492,7 @@ function SectionEight() {
               See if our Recovery Program can solve your chronic symptoms
               </Typography>
               <Typography>
-              We will build your personal roadmap to thriving health using our proven recovery system(10 spots/month)
+              We will build your personal roadmap to thriving health using our proven recovery system (10 spots/month)
               </Typography>
             </Button>
             </Link>
