@@ -71,7 +71,7 @@ function Premium() {
                 OAT testing{" "}
               </Typography>
             </Box>
-            <Box
+            {/* <Box
               sx={{
                 display: "flex",
                 marginTop: "10px",
@@ -87,7 +87,7 @@ function Premium() {
               >
                 Access to the Two Paths members area for 1 year{" "}
               </Typography>
-            </Box>
+            </Box> */}
             <Box
               sx={{
                 display: "flex",
@@ -336,7 +336,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 OAT testing{" "}
               </Typography>
             </Box>
-            <Box
+            {/* <Box
               sx={{
                 display: "flex",
                 marginTop: "10px",
@@ -352,7 +352,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
               >
                 Access to the Two Paths members area for 1 year{" "}
               </Typography>
-            </Box>
+            </Box> */}
             <Box
               sx={{
                 display: "flex",
@@ -605,7 +605,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
                 OAT testing{" "}
               </Typography>
             </Box>
-            <Box
+            {/* <Box
               sx={{
                 display: "flex",
                 marginTop: "10px",
@@ -621,7 +621,7 @@ The $250 consultation fee will be applied to the Premium Package if you move for
               >
                 Access to the Two Paths members area for 1 year{" "}
               </Typography>
-            </Box>
+            </Box> */}
             <Box
               sx={{
                 display: "flex",

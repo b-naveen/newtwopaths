@@ -71,7 +71,7 @@ function Standard() {
                 12 weeks step-by-step plan to recovery
               </Typography>
             </Box>
-            <Box
+            {/* <Box
               sx={{
                 display: "flex",
                 marginTop: "10px",
@@ -87,7 +87,7 @@ function Standard() {
               >
                 Access to the Two Paths members area (6 months){" "}
               </Typography>
-            </Box>
+            </Box> */}
             <Box
               sx={{
                 display: "flex",
@@ -283,7 +283,7 @@ function Standard() {
                 12 weeks step-by-step plan to recovery
               </Typography>
             </Box>
-            <Box
+            {/* <Box
               sx={{
                 display: "flex",
                 marginTop: "10px",
@@ -299,7 +299,7 @@ function Standard() {
               >
                 Access to the Two Paths members area (6 months){" "}
               </Typography>
-            </Box>
+            </Box> */}
             <Box
               sx={{
                 display: "flex",
@@ -498,7 +498,7 @@ function Standard() {
                 12 weeks step-by-step plan to recovery
               </Typography>
             </Box>
-            <Box
+            {/* <Box
               sx={{
                 display: "flex",
                 marginTop: "10px",
@@ -514,7 +514,7 @@ function Standard() {
               >
                 Access to the Two Paths members area (6 months){" "}
               </Typography>
-            </Box>
+            </Box> */}
             <Box
               sx={{
                 display: "flex",
