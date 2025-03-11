@@ -41,7 +41,7 @@ function RecoveryAcademyNew() {
             Recovery Academy
           </Typography>
           <Typography fontSize={40} fontWeight={700}>
-            €129/month
+            €149/month
           </Typography>
          
           <Typography
@@ -191,7 +191,7 @@ function RecoveryAcademyNew() {
           style={{ fontSize: "24px", fontWeight: 500, color: "red", marginLeft: '10px' }}
         /> */}
       </Box>
-                <Link href="https://buy.stripe.com/00g7uZ1085Fj0VObIJ">
+                <Link href="https://buy.stripe.com/14k4iN4ck7NrbAs003">
 
           <Button
             variant="outlined"
@@ -401,7 +401,7 @@ function RecoveryAcademyNew() {
           style={{ fontSize: "24px", fontWeight: 500, color: "red", marginLeft: '10px' }}
         /> */}
       </Box>
-          <Link href="https://buy.stripe.com/00g7uZ1085Fj0VObIJ">
+          <Link href="https://buy.stripe.com/14k4iN4ck7NrbAs003">
           <Button
             variant="outlined"
             sx={{
@@ -612,7 +612,7 @@ function RecoveryAcademyNew() {
           style={{ fontSize: "24px", fontWeight: 500, color: "red", marginLeft: '10px' }}
         /> */}
       </Box>
-          <Link href="/https://buy.stripe.com/00g7uZ1085Fj0VObIJ">
+          <Link href="https://buy.stripe.com/14k4iN4ck7NrbAs003">
           <Button
             variant="outlined"
             sx={{
