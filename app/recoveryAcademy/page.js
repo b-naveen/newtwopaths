@@ -251,7 +251,7 @@ function RecoveryAcademyNew() {
             Recovery Academy
           </Typography>
           <Typography fontSize={40} fontWeight={700}>
-            €129/month
+            €149/month
           </Typography>
           
           <Typography
@@ -462,7 +462,7 @@ function RecoveryAcademyNew() {
             Recovery Academy
           </Typography>
           <Typography fontSize={40} fontWeight={700}>
-            €129/month
+            €149/month
           </Typography>
          
           <Typography
