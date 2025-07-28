@@ -142,7 +142,7 @@ function SectionFive() {
               color="rgb(8,51,57)"
               sx={{ marginTop: "-15px", marginBottom: "10px" }}
             >
-               Jay Bawa
+               Sanjay Bawa
             </Typography>
             <div className={styles.img2About}>
               <Image
@@ -251,7 +251,7 @@ function SectionFive() {
                 color="rgb(8,51,57)"
                 sx={{ marginTop: "-15px", marginBottom: "10px" }}
               >
-                Jay Bawa
+                Sanjay Bawa
               </Typography>
               <Typography fontSize={26} fontWeight={700} color="green">
                 Founder, TwoPaths

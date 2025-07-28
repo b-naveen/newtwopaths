@@ -7,6 +7,9 @@ import testi3 from "/public/images/testi3.jpg";
 import testi4 from "/public/images/testi4.jpg";
 import testi5 from "/public/images/testi5.jpg";
 import testi6 from "/public/images/dana.jpg";
+import testi7 from "/public/images/testi7.jpg";
+import testi8 from "/public/images/testi8.jpg";
+
 import Image from "next/image";
 import PlayArrowIcon from "@mui/icons-material/PlayArrow";
 import { useScroll, useTransform, motion, useAnimation } from "framer-motion";
@@ -17,6 +20,10 @@ const video3 = "https://www.youtube.com/embed/9HneQvoPMxQ"
 const video4 = "https://www.youtube.com/embed/Ub2NlP6f_nE"
 const video5 = "https://www.youtube.com/embed/RyVf18ssHAU"
 const video6 = "https://www.youtube.com/embed/MsO3OFTsYR8"
+const video7 = "https://www.youtube.com/embed/z17RJPvvMYM?si=sbMOVzWXTQkc5AeM"
+const video8 = "https://www.youtube.com/embed/yK2_4euGbCQ?si=-o-reLqebk8x5GB4"
+
+
 
 function SectionTwo() {
   const [video, setVideo] = useState(
@@ -67,7 +74,7 @@ function SectionTwo() {
         Find out how Humanli has helped countless individuals regain control of
         their life.{" "}
       </Typography> */}
-      <Box sx={{ display: "flex" }}>
+      <Box sx={{ display: "flex", alignItems: 'center' }}>
       <motion.div
                   initial="hidden"
                   whileInView="visible"
@@ -271,6 +278,64 @@ function SectionTwo() {
                 />
               </IconButton>
             </Paper>
+            
+            
+          </Box>
+          <Box sx={{ display: "flex" }}>
+            <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi8.src} height={200} width={200} />
+              <IconButton
+                onClick={() => changeVideo(video8)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+            <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi7.src} height={180} width={200} />
+              <IconButton
+                onClick={() => changeVideo(video7)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+            
+            
           </Box>
         </Box>
         </motion.div>
@@ -512,6 +577,60 @@ function SectionTwo() {
               <Image src={testi6.src} height={140} width={140} />
               <IconButton
                 onClick={() => changeVideo(video6)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+          </Box>
+          <Box sx={{ display: "flex" }}>
+            <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi8.src}height={140} width={140} />
+              <IconButton
+                onClick={() => changeVideo(video8)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+            <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi7.src} height={140} width={140} />
+              <IconButton
+                onClick={() => changeVideo(video7)}
                 aria-label="delete"
                 sx={{
                   position: "absolute",
@@ -778,6 +897,61 @@ function SectionTwo() {
                 />
               </IconButton>
             </Paper>
+          </Box>
+            <Box sx={{ display: "flex" }}>
+          <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi7.src} height={200} width={200} />
+              <IconButton
+                onClick={() => changeVideo(video7)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+            <Paper
+            elevation={9}
+              sx={{
+                position: "relative",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                borderRadius: "30px",
+                overflow: "hidden",
+                margin: "10px",
+              }}
+            >
+              <Image src={testi8.src} height={200} width={200} />
+              <IconButton
+                onClick={() => changeVideo(video8)}
+                aria-label="delete"
+                sx={{
+                  position: "absolute",
+                  color: "black",
+                }}
+              >
+                <PlayArrowIcon
+                  style={{ height: "120px", width: "120px", zIndex: "1000" }}
+                />
+              </IconButton>
+            </Paper>
+           
           </Box>
         </Box>
         </motion.div>

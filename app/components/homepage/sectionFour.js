@@ -124,7 +124,7 @@ function SectionFour() {
                     }}
                   >
                     <iframe
-                      src="https://www.youtube.com/embed/m_E5ff99YFw?showinfo=0&iv_load_policy=3&controls=0"
+                      src="https://www.youtube.com/embed/z17RJPvvMYM?si=UTY4RMnZGf-LHVk0"
                       allowFullScreen
                       width="500px"
                       height="280px"
@@ -152,7 +152,7 @@ function SectionFour() {
                     }}
                   >
                     <iframe
-                      src="https://www.youtube.com/embed/MYSi6Omd280?showinfo=0&iv_load_policy=3&controls=0"
+                      src="https://www.youtube.com/embed/yK2_4euGbCQ?si=-o-reLqebk8x5GB4"
                       allowFullScreen
                       width="500px"
                       height="280px"
@@ -311,7 +311,7 @@ function SectionFour() {
                   }}
                 >
                   <iframe
-                    src="https://www.youtube.com/embed/m_E5ff99YFw?showinfo=0&iv_load_policy=3&controls=0"
+                    src="https://www.youtube.com/embed/z17RJPvvMYM?si=UTY4RMnZGf-LHVk0"
                     allowFullScreen
                     width="350px"
                     height="200px"
@@ -366,7 +366,7 @@ function SectionFour() {
                   }}
                 >
                   <iframe
-                    src="https://www.youtube.com/embed/MYSi6Omd280?showinfo=0&iv_load_policy=3&controls=0"
+                    src="https://www.youtube.com/embed/yK2_4euGbCQ?si=-o-reLqebk8x5GB4"
                     allowFullScreen
                     width="350px"
                     height="200px"
@@ -496,7 +496,7 @@ function SectionFour() {
                   }}
                 >
                   <iframe
-                    src="https://www.youtube.com/embed/m_E5ff99YFw?showinfo=0&iv_load_policy=3&controls=0"
+                    src="https://www.youtube.com/embed/z17RJPvvMYM?si=UTY4RMnZGf-LHVk0"
                     allowFullScreen
                     width="500px"
                     height="280px"
@@ -551,7 +551,7 @@ function SectionFour() {
                   }}
                 >
                   <iframe
-                    src="https://www.youtube.com/embed/MYSi6Omd280?showinfo=0&iv_load_policy=3&controls=0"
+                    src="https://www.youtube.com/embed/yK2_4euGbCQ?si=-o-reLqebk8x5GB4"
                     allowFullScreen
                     width="500px"
                     height="280px"

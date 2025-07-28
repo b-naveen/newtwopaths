@@ -70,7 +70,7 @@ function SectionSeven() {
           How James used the program to Heal Visual Snow 
           </Typography>
           
- <iframe src="https://drive.google.com/file/d/1-4p410sLEwUPCdhZizSJhx2pAcyBo6JY/preview" width="940" height="580" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
+ <iframe src="https://www.youtube.com/embed/z17RJPvvMYM?si=ij13AWuuy0eZ-3iX" width="940" height="580" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
  </Paper>
         </Box>
         <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none'} }}>
