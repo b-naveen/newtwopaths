@@ -70,7 +70,7 @@ function SectionSeven() {
           How James used the program to Heal Visual Snow 
           </Typography>
           
- <iframe src="https://www.youtube.com/embed/z17RJPvvMYM?si=ij13AWuuy0eZ-3iX" width="940" height="580" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
+ <iframe src="https://www.youtube.com/embed/yK2_4euGbCQ?si=loAyKio5O217NsTO" width="940" height="580" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
  </Paper>
         </Box>
         <Box sx={{ display: { xs: 'none', sm: 'block', md: 'block', lg: 'none'} }}>
@@ -78,7 +78,7 @@ function SectionSeven() {
                         <Typography align='center' fontSize='30px' fontWeight={700} color='rgb(8,51,57)' sx={{ paddingBottom: '30px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '2px transparent' }}>
           How James used the program to Heal Visual Snow 
           </Typography>
- <iframe src="https://drive.google.com/file/d/1-4p410sLEwUPCdhZizSJhx2pAcyBo6JY/preview" width="740" height="440" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
+ <iframe src="https://www.youtube.com/embed/yK2_4euGbCQ?si=loAyKio5O217NsTO" width="740" height="440" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
  </Paper>
         </Box>
         <Box sx={{ display: { xs: 'block', sm: 'none'} }}>
@@ -86,7 +86,7 @@ function SectionSeven() {
                         <Typography align='center' fontSize='30px' fontWeight={700} color='rgb(8,51,57)' sx={{ paddingBottom: '30px', background: 'green', WebkitBackgroundClip: 'text', WebkitTextStroke: '2px transparent' }}>
           How James used the program to Heal Visual Snow 
           </Typography>
- <iframe src="https://drive.google.com/file/d/1-4p410sLEwUPCdhZizSJhx2pAcyBo6JY/preview" width="340" height="240" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
+ <iframe src="https://www.youtube.com/embed/yK2_4euGbCQ?si=loAyKio5O217NsTO" width="340" height="240" allow="autoplay" style = {{marginBottom: '50px'}}></iframe>
  </Paper>
         </Box>
 
