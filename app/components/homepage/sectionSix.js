@@ -28,7 +28,7 @@ function SectionSix() {
             </Typography>
             </Box>
             <Box sx = {{width: '40vw', display: 'flex', flexDirection: 'column',  justifyContent: 'center'}}>
-            <Link href = 'https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70'>
+            <Link href = 'https://a027769f.sibforms.com/serve/MUIFAOYVznz5bYKPEAlbd9ajGIUZe2IjBP4kRCvtEdYI8rQWc8EY3W3OE0M7BGqsliDP49nozWHluWamsE6g_H0xvpCbIvMjeFFbz4SkY0nNhSF4VFMnOQX2clyznGCQrEwc07am2f5TYXdqLKe2VJFNVe8wnkhRih7TIByfo8Ccx2GKyPEyJu_PuqVL2t7M4T0orsM-L_WQkpd6'>
             <Button
               variant="outlined"
               sx={{
@@ -82,7 +82,7 @@ function SectionSix() {
             Get the Editor’s picks of the week delivered straight to your inbox!
             </Typography>
             </Box>
-            <Link href = 'https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70'>
+            <Link href = 'https://a027769f.sibforms.com/serve/MUIFAOYVznz5bYKPEAlbd9ajGIUZe2IjBP4kRCvtEdYI8rQWc8EY3W3OE0M7BGqsliDP49nozWHluWamsE6g_H0xvpCbIvMjeFFbz4SkY0nNhSF4VFMnOQX2clyznGCQrEwc07am2f5TYXdqLKe2VJFNVe8wnkhRih7TIByfo8Ccx2GKyPEyJu_PuqVL2t7M4T0orsM-L_WQkpd6'>
 
             <Button
               variant="outlined"
@@ -137,7 +137,7 @@ function SectionSix() {
             </Typography>
             </Box>
             <Box sx = {{width: '40vw', display: 'flex', flexDirection: 'column',  justifyContent: 'center'}}>
-            <Link href = 'https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70'>
+            <Link href = 'https://a027769f.sibforms.com/serve/MUIFAOYVznz5bYKPEAlbd9ajGIUZe2IjBP4kRCvtEdYI8rQWc8EY3W3OE0M7BGqsliDP49nozWHluWamsE6g_H0xvpCbIvMjeFFbz4SkY0nNhSF4VFMnOQX2clyznGCQrEwc07am2f5TYXdqLKe2VJFNVe8wnkhRih7TIByfo8Ccx2GKyPEyJu_PuqVL2t7M4T0orsM-L_WQkpd6'>
 
             <Button
               variant="outlined"

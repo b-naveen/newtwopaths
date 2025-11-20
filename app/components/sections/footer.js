@@ -87,7 +87,7 @@ function Footer() {
                     
                 </Grid2>
                 <Grid2 size = {3} sx = {{justifyContent: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-                <Link href="https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70">
+                <Link href="https://a027769f.sibforms.com/serve/MUIFAOYVznz5bYKPEAlbd9ajGIUZe2IjBP4kRCvtEdYI8rQWc8EY3W3OE0M7BGqsliDP49nozWHluWamsE6g_H0xvpCbIvMjeFFbz4SkY0nNhSF4VFMnOQX2clyznGCQrEwc07am2f5TYXdqLKe2VJFNVe8wnkhRih7TIByfo8Ccx2GKyPEyJu_PuqVL2t7M4T0orsM-L_WQkpd6">
                     <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
                         Join Our Newsletter
                     </Button>
@@ -215,7 +215,7 @@ function Footer() {
                 </Grid2>
 
                 <Grid2 size = {3} sx = {{justifyContent: 'center', marginTop: '20px', display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-                <Link href="https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70">
+                <Link href="https://a027769f.sibforms.com/serve/MUIFAOYVznz5bYKPEAlbd9ajGIUZe2IjBP4kRCvtEdYI8rQWc8EY3W3OE0M7BGqsliDP49nozWHluWamsE6g_H0xvpCbIvMjeFFbz4SkY0nNhSF4VFMnOQX2clyznGCQrEwc07am2f5TYXdqLKe2VJFNVe8wnkhRih7TIByfo8Ccx2GKyPEyJu_PuqVL2t7M4T0orsM-L_WQkpd6">
                     <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
                         Join Our Newsletter
                     </Button>
@@ -338,7 +338,7 @@ function Footer() {
                     
                 </Grid2>
                 <Grid2 size = {3} sx = {{justifyContent: 'center', marginTop: '20px', display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-                <Link href="https://twolifepath.us11.list-manage.com/subscribe?u=84f52981ef596e6a2ca1361d4&id=478db0da70">
+                <Link href="https://a027769f.sibforms.com/serve/MUIFAOYVznz5bYKPEAlbd9ajGIUZe2IjBP4kRCvtEdYI8rQWc8EY3W3OE0M7BGqsliDP49nozWHluWamsE6g_H0xvpCbIvMjeFFbz4SkY0nNhSF4VFMnOQX2clyznGCQrEwc07am2f5TYXdqLKe2VJFNVe8wnkhRih7TIByfo8Ccx2GKyPEyJu_PuqVL2t7M4T0orsM-L_WQkpd6">
                     <Button variant = 'contained' size='large' sx = {{backgroundColor: 'red'}}>
                         Join Our Newsletter
                     </Button>
