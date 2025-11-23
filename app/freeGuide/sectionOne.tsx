@@ -146,6 +146,28 @@ function SectionOne({ }: Props) {
               onSubmit={async (values, { resetForm }) => {
                 setButtonDisabled(true);
                 try {
+                  // Send data to your Next.js API route
+                  const response = await fetch('/api/brevo', {
+                    method: 'POST',
+                    headers: {
+                      'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(values),
+                  });
+
+                  if (response.ok) {
+                    alert('Contact created successfully!');
+                    // Optionally reset the form
+                  } else {
+                    alert('Error creating contact.');
+                  }
+                } catch (error) {
+                  console.error('Submission error:', error);
+                  alert('An error occurred during submission.');
+                } finally {
+                  setSubmitting(false);
+                }
+                try {
                   const response = await fetch("/api/subscribe", {
                     method: "POST",
                     headers: {

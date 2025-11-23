@@ -559,7 +559,7 @@ function SectionSix() {
                 },
               }}
             >
-              Schedule a Free Call
+              Get in Touch
             </Button> */}
     </Box>
     </Box>
@@ -608,7 +608,7 @@ function SectionSix() {
                 },
               }}
             >
-              Schedule a Free Call
+              Get in Touch
             </Button> */}
     </Box>
     </Box>
@@ -658,7 +658,7 @@ function SectionSix() {
                 },
               }}
             >
-              Schedule a Free Call
+              Get in Touch
             </Button> */}
     </Box>
     </Box>

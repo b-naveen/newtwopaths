@@ -74,7 +74,7 @@ export default function SectionOne() {
                 },
               }}
             >
-              Schedule a Free Call
+              Get in Touch
             </Button>
             </Link>
             </Box>
@@ -153,7 +153,7 @@ export default function SectionOne() {
                 },
               }}
             >
-              Schedule a Free Call
+              Get in Touch
             </Button>
             </Link>
 
@@ -261,7 +261,7 @@ export default function SectionOne() {
                 },
               }}
             >
-              Schedule a Free Call
+              Get in Touch
             </Button>
             </Link>
             
