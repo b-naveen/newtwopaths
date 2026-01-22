@@ -6,7 +6,7 @@ import person from "/public/images/sanjay5.png";
 import brain from "/public/images/problems/brain.jpg"
 import fatiuge from "/public/images/problems/fatiuge.jpg"
 import dis from "/public/images/problems/dis.jpeg"
-import anxitey from "/public/images/problems/anxitey.jpeg"
+import Anxiety from "/public/images/problems/Anxiety.jpeg"
 import sleep from "/public/images/problems/sleep.jpg"
 import visual from "/public/images/problems/visual.jpg"
 import tinnitus from "/public/images/problems/tinnitus.jpg"
@@ -50,7 +50,7 @@ function SectionEight() {
             >
                 <Box sx={{ backdropFilter: 'blur(2px)', height: '250px', width: '320px', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
                     <Typography fontSize = '45px' fontWeight = '900' color="#e6ffe6" >
-                        Disaccociation
+                        Disassociation
                     </Typography>
                 </Box>
             </Box> <Box sx={{
@@ -64,11 +64,11 @@ function SectionEight() {
             >
                 <Box sx={{ backdropFilter: 'blur(2px)', height: '250px', width: '320px', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
                     <Typography align = 'center' fontSize = '45px' fontWeight = '900' color="#e6ffe6" >
-                        Anxitey and Depression
+                        Anxiety and Depression
                     </Typography>
                 </Box>
             </Box> <Box sx={{
-                backgroundImage: `url(${anxitey.src})`,
+                backgroundImage: `url(${Anxiety.src})`,
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
                 height: "250px",
@@ -201,7 +201,7 @@ function SectionEight() {
             >
                 <Box sx={{ backdropFilter: 'blur(2px)', height: '150px', width: '100vw', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
                     <Typography fontSize = '45px' fontWeight = '900' color="#e6ffe6" >
-                        Disaccociation
+                        Disassociation
                     </Typography>
                 </Box>
             </Box> <Box sx={{
@@ -215,7 +215,7 @@ function SectionEight() {
             >
                 <Box sx={{ backdropFilter: 'blur(2px)', height: '150px', width: '100vw', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
                     <Typography align = 'center' fontSize = '45px' fontWeight = '900' color="#e6ffe6" >
-                        Anxitey and Depression
+                        Anxiety and Depression
                     </Typography>
                 </Box>
             </Box>
@@ -235,7 +235,7 @@ function SectionEight() {
                 </Box>
             </Box>
              <Box sx={{
-                backgroundImage: `url(${anxitey.src})`,
+                backgroundImage: `url(${Anxiety.src})`,
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
                 height: "150px",
@@ -367,7 +367,7 @@ function SectionEight() {
             >
                 <Box sx={{ backdropFilter: 'blur(2px)', height: '250px', width: '380px', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
                     <Typography fontSize = '45px' fontWeight = '900' color="#e6ffe6" >
-                        Disaccociation
+                        Disassociation
                     </Typography>
                 </Box>
             </Box> <Box sx={{
@@ -381,14 +381,14 @@ function SectionEight() {
             >
                 <Box sx={{ backdropFilter: 'blur(2px)', height: '250px', width: '380px', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
                     <Typography align = 'center' fontSize = '45px' fontWeight = '900' color="#e6ffe6" >
-                        Anxitey and Depression
+                        Anxiety and Depression
                     </Typography>
                 </Box>
             </Box>
             </Box>
             <Box sx={{display: 'flex'}}>
              <Box sx={{
-                backgroundImage: `url(${anxitey.src})`,
+                backgroundImage: `url(${Anxiety.src})`,
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
                 height: "250px",
