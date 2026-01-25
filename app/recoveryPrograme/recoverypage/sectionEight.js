@@ -6,7 +6,7 @@ import person from "/public/images/sanjay5.png";
 import brain from "/public/images/problems/brain.jpg"
 import fatiuge from "/public/images/problems/fatiuge.jpg"
 import dis from "/public/images/problems/dis.jpeg"
-import Anxiety from "/public/images/problems/Anxiety.jpeg"
+import Anxiety from "/public/images/problems/anxitey.jpeg"
 import sleep from "/public/images/problems/sleep.jpg"
 import visual from "/public/images/problems/visual.jpg"
 import tinnitus from "/public/images/problems/tinnitus.jpg"
