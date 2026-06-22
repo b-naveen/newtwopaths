@@ -60,7 +60,7 @@ function SectionFour() {
           <br></br>
           <br></br>
           This is the ONLY system available that addresses BOTH Nervous system
-          disregulation AND functional medicine principals to offer a COMPLETE
+          disregulation AND functional medicine principles to offer a COMPLETE
           solution! This is the SURVIVAL kit we need in todayâ€™s chaotic world.
           YOUR HEALTH IS BY FAR YOUR GREATEST ASSET!
           <br></br>
@@ -86,7 +86,7 @@ function SectionFour() {
 <br></br>
 <br></br>
 
-Doctors are no more than big pharma sales representatives.
+Doctors are trained to manage symptoms, not uncover root causes..
 <br></br>
 <br></br>
 
@@ -161,7 +161,7 @@ Well, enough is enough! Itâ€™s time to take healing back into your own hands. Iâ
           <br></br>
           <br></br>
           This is the ONLY system available that addresses BOTH Nervous system
-          disregulation AND functional medicine principals to offer a COMPLETE
+          disregulation AND functional medicine principles to offer a COMPLETE
           solution! This is the SURVIVAL kit we need in todayâ€™s chaotic world.
           YOUR HEALTH IS BY FAR YOUR GREATEST ASSET!
           <br></br>
@@ -187,7 +187,7 @@ Well, enough is enough! Itâ€™s time to take healing back into your own hands. Iâ
 <br></br>
 <br></br>
 
-Doctors are no more than big pharma sales representatives.
+Doctors are trained to manage symptoms, not uncover root causes..
 <br></br>
 <br></br>
 
@@ -261,7 +261,7 @@ Well, enough is enough! Itâ€™s time to take healing back into your own hands. Iâ
           <br></br>
           <br></br>
           This is the ONLY system available that addresses BOTH Nervous system
-          disregulation AND functional medicine principals to offer a COMPLETE
+          disregulation AND functional medicine principles to offer a COMPLETE
           solution! This is the SURVIVAL kit we need in todayâ€™s chaotic world.
           YOUR HEALTH IS BY FAR YOUR GREATEST ASSET!
           <br></br>
@@ -287,7 +287,7 @@ Well, enough is enough! Itâ€™s time to take healing back into your own hands. Iâ
 <br></br>
 <br></br>
 
-Doctors are no more than big pharma sales representatives.
+Doctors are trained to manage symptoms, not uncover root causes..
 <br></br>
 <br></br>
 

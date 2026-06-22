@@ -30,7 +30,7 @@ function SectionNine() {
                                     marginRight: "10px",
                                 }} />
                                 <Typography align='left' color='white' fontSize={20}>
-                                    The program is six months long incorperating five phases of a transformational program
+                                    The program is six months long incorporating five phases of a transformational program
                                 </Typography>
                             </Box>
                             <Box sx={{ display: 'flex', marginTop: '20px', alignItems: 'center' }}>
@@ -178,7 +178,7 @@ function SectionNine() {
                                 }} />
                                 <Typography align='left' color='white' fontSize={20}>
 
-                                    Learn the fundemental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
+                                    Learn the fundamental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
 
                                 </Typography>
                             </Box>
@@ -218,7 +218,7 @@ function SectionNine() {
                                     marginRight: "10px",
                                 }} />
                                 <Typography align='left' color='white' fontSize={20}>
-                                    The program is six months long incorperating five phases of a transformational program
+                                    The program is six months long incorporating five phases of a transformational program
                                 </Typography>
                             </Box>
                             <Box sx={{ display: 'flex', marginTop: '20px', alignItems: 'center' }}>
@@ -366,7 +366,7 @@ function SectionNine() {
                                 }} />
                                 <Typography align='left' color='white' fontSize={20}>
 
-                                    Learn the fundemental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
+                                    Learn the fundamental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
 
                                 </Typography>
                             </Box>
@@ -406,7 +406,7 @@ function SectionNine() {
                                     marginRight: "10px",
                                 }} />
                                 <Typography align='left' color='white' fontSize={20}>
-                                    The program is six months long incorperating five phases of a transformational program
+                                    The program is six months long incorporating five phases of a transformational program
                                 </Typography>
                             </Box>
                             <Box sx={{ display: 'flex', marginTop: '20px', alignItems: 'center' }}>
@@ -554,7 +554,7 @@ function SectionNine() {
                                 }} />
                                 <Typography align='left' color='white' fontSize={20}>
 
-                                    Learn the fundemental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
+                                    Learn the fundamental concepts and tools of Functional Medicine , to help clean the &apos;dirty fishtank&apos;
 
                                 </Typography>
                             </Box>

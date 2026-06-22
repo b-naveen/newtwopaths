@@ -38,13 +38,13 @@ function SectionNine() {
                        The CORE tried and tested Two Paths Recovery Program
                         </Typography>
                         <Typography color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        8 Phases of a comprehensive transformational system based on the principals of Functional Medicine with easy to follow video modules
+                        8 Phases of a comprehensive transformational system based on the principles of Functional Medicine with easy to follow video modules
                         </Typography>
                         </Box>
                     </Paper>
                     </Box>
                     <Typography color = 'white' fontSize={30} fontWeight={500} sx= {{marginLeft: '125px', marginTop: '50px'}}>
-                In addition you recieve...
+                In addition you receive...
                </Typography>
                 <Box sx={{ display: 'flex', justifyContent: 'center', alignItems: 'center', paddingTop: '30px', paddingBottom: '50px' }}>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -136,13 +136,13 @@ function SectionNine() {
                        The CORE tried and tested Two Paths Recovery Program
                         </Typography>
                         <Typography color = 'white' fontSize = '22px' sx = {{paddingLeft: '30px', paddingRight: '30px'}}>
-                        8 Phases of a comprehensive transformational system based on the principals of Functional Medicine with easy to follow video modules
+                        8 Phases of a comprehensive transformational system based on the principles of Functional Medicine with easy to follow video modules
                         </Typography>
                         </Box>
                     </Paper>
                     </Box>
                     <Typography color = 'white' fontSize={30} fontWeight={500} sx= {{marginLeft: '20px', marginTop: '50px'}}>
-                In addition you recieve...
+                In addition you receive...
                </Typography>
                 <Box sx={{ display: 'flex', justifyContent: 'center', alignItems: 'center', paddingTop: '30px', paddingBottom: '50px' }}>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '300px', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -234,13 +234,13 @@ function SectionNine() {
                        The CORE tried and tested Two Paths Recovery Program
                         </Typography>
                         <Typography align = 'center' color = 'white' fontSize = '22px' sx = {{paddingBottom: '20px'}}>
-                        8 Phases of a comprehensive transformational system based on the principals of Functional Medicine with easy to follow video modules
+                        8 Phases of a comprehensive transformational system based on the principles of Functional Medicine with easy to follow video modules
                         </Typography>
                         </Box>
                     </Paper>
                     </Box>
                     <Typography color = 'white' fontSize={30} fontWeight={500} sx= {{marginLeft: '20px', marginTop: '50px'}}>
-                In addition you recieve...
+                In addition you receive...
                </Typography>
                 <Box sx={{ display: 'flex', justifyContent: 'center', alignItems: 'center', paddingTop: '30px', paddingBottom: '50px', flexDirection: 'column' }}>
                     <Paper elevation={10} sx={{ flexDirection: 'column',background: 'linear-gradient(250deg, rgba(0,41,36,1) 4%, rgba(0,71,63,1) 100%)', width: '90vw', margin: '10px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>

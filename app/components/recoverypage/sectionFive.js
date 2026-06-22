@@ -156,7 +156,7 @@ function SectionFive() {
                 fontWeight="300"
                 color="rgb(87, 87, 87)"
               >
-                Regualte blood pressure and cholesterol
+                Regulate blood pressure and cholesterol
               </Typography>
             </Box>
             <Box
@@ -307,7 +307,7 @@ function SectionFive() {
                 fontWeight="300"
                 color="rgb(87, 87, 87)"
               >
-                Reduce pain and inflamation
+                Reduce pain and inflammation
               </Typography>
             </Box>
           </Paper>
@@ -504,7 +504,7 @@ function SectionFive() {
             fontWeight="300"
             color="rgb(87, 87, 87)"
           >
-            Regualte blood pressure and cholesterol
+            Regulate blood pressure and cholesterol
           </Typography>
         </Box>
         <Box
@@ -654,7 +654,7 @@ function SectionFive() {
             fontWeight="300"
             color="rgb(87, 87, 87)"
           >
-            Reduce pain and inflamation
+            Reduce pain and inflammation
           </Typography>
         </Box>
       </Paper>
@@ -847,7 +847,7 @@ function SectionFive() {
             fontWeight="300"
             color="rgb(87, 87, 87)"
           >
-            Regualte blood pressure and cholesterol
+            Regulate blood pressure and cholesterol
           </Typography>
         </Box>
         <Box
@@ -998,7 +998,7 @@ function SectionFive() {
             fontWeight="300"
             color="rgb(87, 87, 87)"
           >
-            Reduce pain and inflamation
+            Reduce pain and inflammation
           </Typography>
         </Box>
       </Paper>

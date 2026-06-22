@@ -16,7 +16,7 @@ export default function AccordionExpandIcon() {
       </Typography>
       <Accordion sx = {{width: '80vw'}}>
         <AccordionSummary
-          expandIcon={<ArrowDownwardIcon />}
+          expandIcon={<ArrowDropDownIcon />}
           aria-controls="panel1-content"
           id="panel1-header"
         >

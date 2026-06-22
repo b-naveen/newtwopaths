@@ -50,7 +50,7 @@ function SectionEight() {
             >
                 <Box sx={{ backdropFilter: 'blur(2px)', height: '250px', width: '320px', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
                     <Typography fontSize = '45px' fontWeight = '900' color="#e6ffe6" >
-                        Disassociation
+                        Dissociation
                     </Typography>
                 </Box>
             </Box> <Box sx={{
@@ -201,7 +201,7 @@ function SectionEight() {
             >
                 <Box sx={{ backdropFilter: 'blur(2px)', height: '150px', width: '100vw', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
                     <Typography fontSize = '45px' fontWeight = '900' color="#e6ffe6" >
-                        Disassociation
+                        Dissociation
                     </Typography>
                 </Box>
             </Box> <Box sx={{
@@ -367,7 +367,7 @@ function SectionEight() {
             >
                 <Box sx={{ backdropFilter: 'blur(2px)', height: '250px', width: '380px', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
                     <Typography fontSize = '45px' fontWeight = '900' color="#e6ffe6" >
-                        Disassociation
+                        Dissociation
                     </Typography>
                 </Box>
             </Box> <Box sx={{
